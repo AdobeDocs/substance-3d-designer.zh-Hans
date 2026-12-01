@@ -21,7 +21,7 @@ ht-degree: 0%
 
 Designer支持将Adobe Illustrator文件(`.ai`)的画板提取到[位图资源](../../resources/bitmap-resource/bitmap-resource.md)中。
 
-[画板](https://helpx.adobe.com/illustrator/desktop/create-manage-artboards/add-edit-artboards/introduction-to-artboards.html)是Illustrator文件中的各个画布。 每个画板都被提取到一个单独的位图资源中。
+[画板](https://helpx.adobe.com/cn/illustrator/desktop/create-manage-artboards/add-edit-artboards/introduction-to-artboards.html)是Illustrator文件中的各个画布。 每个画板都被提取到一个单独的位图资源中。
 
 </td>
 </tr>

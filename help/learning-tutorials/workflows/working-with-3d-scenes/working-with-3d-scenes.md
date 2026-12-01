@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/substance-3d-designer/working-with-3d-scenes.html"
+helpx_url: "https://helpx.adobe.com/cn/substance-3d-designer/working-with-3d-scenes.html"
 breadcrumb-title: ""
 description: 了解如何在Substance 3D Designer中导入、编辑和使用3D场景以预览和测试您的材料。
 helpx_creative_field: ""
@@ -21,7 +21,7 @@ ht-degree: 0%
 
 ![使用3D场景](working-with-3d-scenes.resources/workingWith3DScenes.png "使用3D场景"){zoomable="yes"}
 
-Designer允许您加载[3D场景](../../essentials/glossary/glossary.md#0-9)以处理上下文中的材料。 可在[此处](https://experienceleague.adobe.com/en/docs/substance-3d/general-knowledge/ecosystem/import-and-export-formats)找到3D场景支持的文件格式列表。
+Designer允许您加载[3D场景](../../essentials/glossary/glossary.md#0-9)以处理上下文中的材料。 可在[此处](https://experienceleague.adobe.com/zh-hans/docs/substance-3d/general-knowledge/ecosystem/import-and-export-formats)找到3D场景支持的文件格式列表。
 
 在上下文中工作涉及[覆盖](overriding-scene-materials/overriding-scene-materials.md)场景的[材料](../../essentials/glossary/glossary.md#m)之一，以将其替换为Designer中创作的材料。\
 您可以从头开始使用Designer中提供的任何Substance图形模板，或从3D 场景材料中[提取值和纹理](extracting-materials/extracting-materials.md)作为起点。

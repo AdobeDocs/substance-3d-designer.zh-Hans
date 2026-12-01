@@ -21,7 +21,7 @@ ht-degree: 0%
 
 Designer支持将Adobe Photoshop文件(`.psd`)的画布和图层提取到[位图资源](../../resources/bitmap-resource/bitmap-resource.md)中。
 
-[图层](https://helpx.adobe.com/photoshop/desktop/create-manage-layers/get-started-layers/layers-overview.html)是Photoshop文件中图稿的单个组件。 每个图层都被提取到一个单独的位图资源中。
+[图层](https://helpx.adobe.com/cn/photoshop/desktop/create-manage-layers/get-started-layers/layers-overview.html)是Photoshop文件中图稿的单个组件。 每个图层都被提取到一个单独的位图资源中。
 
 </td>
 </tr>
