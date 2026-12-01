@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/cn/substance-3d-designer/home.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/home.html"
 breadcrumb-title: ""
 description: 了解如何使用Substance 3D Designer通过基于节点的工作流程创建程序化的材料、纹理和3D资源。
 helpx_creative_field: ""
@@ -11,24 +11,24 @@ title: Substance 3D Designer用户指南
 user-guide-description: ""
 user-guide-title: ""
 hold: true
-source-git-commit: 2932a9f9faa178cfeb1391fcf6701568c87d1302
+source-git-commit: 6327072f1c7ba5ef620b4feacd7df766f133adff
 workflow-type: tm+mt
-source-wordcount: '345'
-ht-degree: 49%
+source-wordcount: '267'
+ht-degree: 37%
 ---
 
 # Substance 3D Designer用户指南
 
-![Substance 3D Designer主窗口](home.resources/ds-main-window.png "Substance 3D Designer主窗口")
+![Substance 3D Designer主窗口](home.resources/ds-main-window.png "Substance 3D Designer主窗口"){zoomable="yes"}
 
 <table style="border: 0; table-layout: fixed;">
 <tr style="border: 0;">
-<td width="15%" style="border: 0;" valign="top">
+<td width="10%" style="border: 0;" valign="top">
 
 ![Substance 3D Designer图标](../assets/icons/ds-icon.png)
 
 </td>
-<td width="85%" style="border: 0;" valign="top">
+<td width="90%" style="border: 0;" valign="top">
 
 [Substance 3D Designer](https://www.adobe.com/cn/products/substance3d-designer.html)是一种材料创作软件，可让您使用&#x200B;**节点图形**&#x200B;从程序化的模式和噪声中&#x200B;**生成纹理**。 它还包括用于可视化3D场景和&#x200B;**烘焙纹理**&#x200B;的强大解决方案。
 
@@ -36,13 +36,9 @@ ht-degree: 49%
 </tr>
 </table>
 
-如果您在 Designer 中遇到了不熟悉的词汇或概念， 转到我们的[词汇表](../learning-tutorials/essentials/glossary/glossary.md)以了解相关信息。
-
-如果您在本手册中遇到任何没有回答的问题，请随时在我们的[社区支持论坛](https://community.adobe.com/t5/substance-3d-designer/ct-p/ct-substance-3d-designer)中提问。 如果您想了解有关 PBR 的更多信息，您还可以下载我们的[基于物理的渲染指南](https://substance3d.adobe.com/cn/tutorials/courses/the-pbr-guide-part-1)。
-
 <table style="border: 0; table-layout: fixed;">
 <tr style="border: 0;">
-<td width="50%" style="border: 0;" valign="top">
+<td style="border: 0;" valign="top">
 
 [![home-before-you-start-card.png](home.resources/home-before-you-start-card.png)](../before-you-start/before-you-start.md)
 
@@ -52,7 +48,7 @@ ht-degree: 49%
 * [工作流程概述](../before-you-start/workflow-overview/workflow-overview.md)
 
 </td>
-<td width="50%" style="border: 0;" valign="top">
+<td style="border: 0;" valign="top">
 
 [![学习中心](home.resources/home-learning-hub-card.png)](../learning-tutorials/learning-hub.md)
 
@@ -69,13 +65,13 @@ ht-degree: 49%
 
 <table style="border: 0; table-layout: fixed;">
 <tr style="border: 0;">
-<td width="50%" style="border: 0;" valign="top">
+<td style="border: 0;" valign="top">
 
 [![接口](home.resources/home-interface-card.png)](../interface/interface.md)
 
 <table style="border: 0; table-layout: fixed;">
 <tr style="border: 0;">
-<td width="50%" style="border: 0;" valign="top">
+<td style="border: 0;" valign="top">
 
 * [主屏幕](../interface/home-screen/home-screen.md)
 * [排列工作区](../interface/customizing-your-wor/customizing-your-workspace.md)
@@ -85,7 +81,7 @@ ht-degree: 49%
 * [图形视图](../interface/the-graph-view/the-graph-view.md)
 
 </td>
-<td width="50%" style="border: 0;" valign="top">
+<td style="border: 0;" valign="top">
 
 * [库](../interface/the-library/the-library.md)
 * [属性](../interface/properties/properties.md)
@@ -99,13 +95,13 @@ ht-degree: 49%
 </table>
 
 </td>
-<td width="50%" style="border: 0;" valign="top">
+<td style="border: 0;" valign="top">
 
 [![图形](home.resources/home-substance-graphs-card.png)](../compositing-graphs/substance-compositing-graphs.md)
 
 <table style="border: 0; table-layout: fixed;">
 <tr style="border: 0;">
-<td width="50%" style="border: 0;" valign="top">
+<td style="border: 0;" valign="top">
 
 * [关键概念](../learning-tutorials/essentials/key-concepts/substance-graph-key-concepts.md)
 * [创建图形](../compositing-graphs/creating-compositing-gra/creating-a-substance-compositing-graph.md)
@@ -115,7 +111,7 @@ ht-degree: 49%
 * [输出大小](../compositing-graphs/output-size/output-size.md)
 
 </td>
-<td width="50%" style="border: 0;" valign="top">
+<td style="border: 0;" valign="top">
 
 * [值](../compositing-graphs/values-compositing-graphs/values-in-substance-compositing-graphs.md)
 * [发布到SBSAR](../compositing-graphs/publishing-asset-files/publishing-substance-3d-asset-files-sbsar.md)
@@ -134,7 +130,7 @@ ht-degree: 49%
 
 <table style="border: 0; table-layout: fixed;">
 <tr style="border: 0;">
-<td width="50%" style="border: 0;" valign="top">
+<td style="border: 0;" valign="top">
 
 [![资源](home.resources/home-resources-card.png)](../resources/resources.md)
 
@@ -147,7 +143,7 @@ ht-degree: 49%
 * [依赖项中的警告](../resources/warnings-from-dep/warnings-from-dependencies.md)
 
 </td>
-<td width="50%" style="border: 0;" valign="top">
+<td style="border: 0;" valign="top">
 
 [![管道和项目配置](home.resources/home-pipeline-project-config-card.png)](../pipeline-and-project-con/pipeline-and-project-configuration.md)
 
@@ -163,7 +159,7 @@ ht-degree: 49%
 
 <table style="border: 0; table-layout: fixed;">
 <tr style="border: 0;">
-<td width="50%" style="border: 0;" valign="top">
+<td style="border: 0;" valign="top">
 
 [![技术问题](home.resources/home-technical-issues-card.png)](../technical-issues/technical-issues.md)
 
@@ -177,7 +173,7 @@ ht-degree: 49%
 * [用户界面问题](../technical-issues/user-interface-issues/user-interface-issues.md)
 
 </td>
-<td width="50%" style="border: 0;" valign="top">
+<td style="border: 0;" valign="top">
 
 ![我们的社区](home.resources/home-our-community-card.png)
 

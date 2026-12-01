@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/cn/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/node-library/spline-paths-tools/working-with-path-and-spline-tools.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/node-library/spline-paths-tools/working-with-path-and-spline-tools.html"
 breadcrumb-title: ""
 description: 了解如何使用路径和样条曲线工具在图形中创建程序化图案和有机形状。
 helpx_creative_field: ""
@@ -11,7 +11,7 @@ title: 使用路径样条曲线工具
 user-guide-description: ""
 user-guide-title: ""
 hold: true
-source-git-commit: f9d18a20cc884fa5d010504bbd081d0f89c9f268
+source-git-commit: 6327072f1c7ba5ef620b4feacd7df766f133adff
 workflow-type: tm+mt
 source-wordcount: '1544'
 ht-degree: 0%
@@ -85,7 +85,7 @@ ht-degree: 0%
 
 当将这两个设置中的任何一个更改为推荐状态时，您应该会注意到性能的大幅提升。
 
-![库中的路径工具](working-with-path-and-spline-tools.resources/PathsTools.jpg "库中的路径工具")
+![库中的路径工具](working-with-path-and-spline-tools.resources/PathsTools.jpg "库中的路径工具"){align="center" width="80%" zoomable="yes"}
 
 ## 路径工具
 
@@ -96,7 +96,7 @@ ht-degree: 0%
 或者，可以使用[蒙版到路径](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/mask-to-paths/mask-to-paths.md)灰度图像从节点中提取路径。\
 这是当前生成复杂形状的唯一方法，它允许您利用[图形节点](../../../compositing-graphs/nodes-reference-for-com/nodes-reference-for-substance-compositing-graphs.md)的整个库来生成最终将转换为路径的形状。
 
-![路径生成节点](working-with-path-and-spline-tools.resources/paths_generation.png "路径生成节点"){width="600px"}
+![路径生成节点](working-with-path-and-spline-tools.resources/paths_generation.png "路径生成节点"){align="center" width="80%" zoomable="yes"}
 
 ### 编辑路径
 
@@ -136,7 +136,7 @@ ht-degree: 0%
 
 <b>蒙版>路径蒙版>样条路径</b>
 
-![样条路径](working-with-path-and-spline-tools.resources/paths_to_spline.png "样条路径")
+![样条路径](working-with-path-and-spline-tools.resources/paths_to_spline.png "样条路径"){align="center" width="80%" zoomable="yes"}
 
 ### 路径格式规范
 
@@ -145,7 +145,7 @@ ht-degree: 0%
 
 您可以使用此规范生成您自己的节点，并充分利用[路径顶点处理器](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-vertex-processor/paths-vertex-processor.md)节点。
 
-![库中的样条曲线工具](working-with-path-and-spline-tools.resources/SplineTools.jpg "库中的样条曲线工具")
+![库中的样条曲线工具](working-with-path-and-spline-tools.resources/SplineTools.jpg "库中的样条曲线工具"){align="center" width="80%" zoomable="yes"}
 
 ## 样条曲线工具
 
@@ -184,7 +184,7 @@ ht-degree: 0%
 
 这会影响需要合并样条的节点，如[样条桥（列表）](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-bridge-list/spline-bridge-list.md)、[样条桥映射器](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-bridge-mapper-gra/spline-bridge-mapper-grayscale.md)和[样条合并列表](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-merge-list/spline-merge-list.md)。
 
-![添加具有链接创建模式的样条](working-with-path-and-spline-tools.resources/splines_link_modes.gif "添加具有链接创建模式的样条")
+![添加具有链接创建模式的样条](working-with-path-and-spline-tools.resources/splines_link_modes.gif "添加具有链接创建模式的样条"){align="center" width="80%" zoomable="yes"}
 
 ### 样条输入和输出
 
@@ -211,7 +211,7 @@ ht-degree: 0%
 </td>
 <td style="border: 0;" valign="top">
 
-![在样条节点上预览输出](working-with-path-and-spline-tools.resources/spline_preview_output.png "在样条节点上预览输出")
+![在样条节点上预览输出](working-with-path-and-spline-tools.resources/spline_preview_output.png "在样条节点上预览输出"){zoomable="yes"}
 
 </td>
 </tr>
@@ -219,7 +219,7 @@ ht-degree: 0%
 
 <table>
 <tr style="border: 0;">
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="75%" style="border: 0;" valign="top">
 
 ### 渲染为区段
 
@@ -228,7 +228,7 @@ ht-degree: 0%
 要将样条绘制为像素，工具集可将样条简化为沿样条轨迹绘制的直线或线段。
 
 </td>
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="25%" style="border: 0;" valign="top">
 
 ![样条渲染为段](working-with-path-and-spline-tools.resources/Spline_Segments.jpg "样条渲染为段")
 
