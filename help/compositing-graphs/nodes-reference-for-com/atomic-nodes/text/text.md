@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/cn/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/text.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/text.html"
 breadcrumb-title: ""
 description: 使用“文本”节点生成具有可自定义纹理和样式的文本字体，以创建基于文本的图案。
 helpx_creative_field: ""
@@ -10,7 +10,8 @@ helpx_tags: ""
 title: 文本
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 11ab41b58a2dfcb6dd048c55f7a6138a003a2833
+hold: true
+source-git-commit: dca782d34e74722a885501029add7863e005a53f
 workflow-type: tm+mt
 source-wordcount: '268'
 ht-degree: 1%
@@ -22,7 +23,7 @@ ht-degree: 1%
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![原子节点：文本](text.resources/comp_text_1.png "原子节点：文本"){width="100%"}
+![原子节点：文本](../atomic-nodes.resources/comp_text.png "原子节点：文本"){width="200px"}
 
 <b>进入：</b>个原子节点
 

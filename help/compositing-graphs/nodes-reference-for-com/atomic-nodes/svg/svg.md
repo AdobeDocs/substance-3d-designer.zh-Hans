@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/cn/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/svg.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/svg.html"
 breadcrumb-title: ""
 description: 使用SVG节点将SVG矢量图形作为创建可缩放图形元素的纹理导入和渲染。
 helpx_creative_field: ""
@@ -10,7 +10,8 @@ helpx_tags: ""
 title: SVG
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+hold: true
+source-git-commit: dca782d34e74722a885501029add7863e005a53f
 workflow-type: tm+mt
 source-wordcount: '425'
 ht-degree: 0%
@@ -22,7 +23,7 @@ ht-degree: 0%
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![原子节点：SVG](svg.resources/comp_svg_1.png "原子节点：SVG"){width="100%"}
+![原子节点：SVG](../atomic-nodes.resources/comp_svg.png "原子节点：SVG"){width="200px"}
 
 <b>进入：</b>个原子节点
 
@@ -57,12 +58,12 @@ ht-degree: 0%
 > 此节点依赖于外部资源，因此在使用它们时需要注意以下几点：
 > 
 > * SVG节点可以返回彩色或灰度，但即使资源是灰度矢量，颜色节点也默认为彩色。 这可能会影响图形性能和复杂性，因此请始终确保根据需要切换到“灰度”[颜色模式](#parameters)。
-> * 删除SVG节点不会删除[包](../../../../glossary/glossary.md)中的[SVG资源](../../../../resources/vector-graphics-svg-res/vector-graphics-svg-resource.md)，您必须在[资源管理器](../../../../interface/the-explorer-window/the-explorer-window.md)中手动执行此操作。
-> * SVG形状[网格化](../../../../glossary/glossary.md)为几何/多边形，然后&#x200B;*栅格化*，以便在Substance图形中用作位图。 用于这些操作的技术不支持多个矢量属性，如轮廓。 在[此处](../../../../resources/vector-graphics-svg-res/vector-graphics-svg-resource.md)了解有关这些限制的更多信息。
+> * 删除SVG节点不会删除[包](../../../../learning-tutorials/essentials/glossary/glossary.md#p)中的[SVG资源](../../../../resources/vector-graphics-svg-res/vector-graphics-svg-resource.md)，您必须在[资源管理器](../../../../interface/the-explorer-window/the-explorer-window.md)中手动执行此操作。
+> * SVG形状[网格化](../../../../learning-tutorials/essentials/glossary/glossary.md#t)为几何/多边形，然后&#x200B;*栅格化*，以便在Substance图形中用作位图。 用于这些操作的技术不支持多个矢量属性，如轮廓。 在[此处](../../../../resources/vector-graphics-svg-res/vector-graphics-svg-resource.md)了解有关这些限制的更多信息。
 
 >[!WARNING]
 >
-> SVG形状[网格化](../../../../glossary/glossary.md)为几何/多边形，然后&#x200B;*栅格化*，以便在Substance图形中用作位图。
+> SVG形状[网格化](../../../../learning-tutorials/essentials/glossary/glossary.md#t)为几何/多边形，然后&#x200B;*栅格化*，以便在Substance图形中用作位图。
 > 
 > 用于这些操作的技术不支持多个矢量属性，如轮廓。
 > 

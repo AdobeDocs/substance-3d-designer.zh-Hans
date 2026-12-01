@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/cn/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/transformation-2d.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/transformation-2d.html"
 breadcrumb-title: ""
 description: 使用变换 2D节点可将2D变换应用于纹理，包括平移、旋转和缩放。
 helpx_creative_field: ""
@@ -10,7 +10,8 @@ helpx_tags: ""
 title: 2D 变形
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+hold: true
+source-git-commit: dca782d34e74722a885501029add7863e005a53f
 workflow-type: tm+mt
 source-wordcount: '375'
 ht-degree: 5%
@@ -22,7 +23,7 @@ ht-degree: 5%
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![原子节点：变换 2D](transformation-2d.resources/comp_transformation_1.png "原子节点：变换 2D"){width="100%"}
+![原子节点：变换 2D](../atomic-nodes.resources/comp_transformation.png "原子节点：变换 2D"){width="200px"}
 
 <b>进入：</b>个原子节点
 
@@ -54,7 +55,7 @@ ht-degree: 5%
 >
 > 正在禁用拼贴
 > 
-> 将“拼贴模式”[基本参数](../../../../glossary/glossary.md)的[继承方法](../../../../glossary/glossary.md)设置为“绝对”，然后允许您将参数值设置为“无拼贴”：
+> 将“拼贴模式”[基本参数](../../../../learning-tutorials/essentials/glossary/glossary.md#b)的[继承方法](../../../../learning-tutorials/essentials/glossary/glossary.md#i)设置为“绝对”，然后允许您将参数值设置为“无拼贴”：
 > 
 > ![](transformation-2d.resources/tilingmode.png)
 
@@ -69,8 +70,8 @@ ht-degree: 5%
 | --- | --- |
 | <b>变换矩阵</b> *Float4* | 打开基础转换矩阵以直接编辑。 允许您更改旋转和缩放。 也可以通过2D 视图中的线框进行调整。   警告：它们不直接与视图相关，而是可在步骤中应用的相对调整。 |
 | <b>偏移</b> *Float2* | 定义图像的二维位移。 用于更改位置或偏移还可以通过2D 视图中的线框进行调整。   与2D 视图输出直接相关。 |
-| <b>镜像转换模式</b> *整数* | 允许您切换到手动[镜像转换](../../../../glossary/glossary.md)级别，这将使用纹理筛选减少图像中的伪影。 |
-| <b>多级渐远纹理级别</b> *整数* | 设置要使用的[镜像转换](../../../../glossary/glossary.md)级别。     *当“镜像转换模式”设置为“手动”时可用* |
+| <b>镜像转换模式</b> *整数* | 允许您切换到手动[镜像转换](../../../../learning-tutorials/essentials/glossary/glossary.md#m)级别，这将使用纹理筛选减少图像中的伪影。 |
+| <b>多级渐远纹理级别</b> *整数* | 设置要使用的[镜像转换](../../../../learning-tutorials/essentials/glossary/glossary.md#m)级别。     *当“镜像转换模式”设置为“手动”时可用* |
 | <b>遮罩颜色</b> *Float4* | 禁用变换拼贴时用作背景的颜色。 即，设置当变换的输入不覆盖输出的区域时使用的颜色。   如果使用的是RGBA颜色，则可以使其透明。 |
 | <b>筛选</b> *整数* | 设置使用的缩减像素采样方法。 当多级渐远纹理级别减少时，效果并不特别好。 |
 

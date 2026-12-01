@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/cn/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/emboss.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/emboss.html"
 breadcrumb-title: ""
 description: 使用“浮雕”节点在纹理上创建浮雕效果，以向表面细节添加深度和浮雕。
 helpx_creative_field: ""
@@ -10,7 +10,8 @@ helpx_tags: ""
 title: 浮雕效果
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 11ab41b58a2dfcb6dd048c55f7a6138a003a2833
+hold: true
+source-git-commit: dca782d34e74722a885501029add7863e005a53f
 workflow-type: tm+mt
 source-wordcount: '258'
 ht-degree: 9%
@@ -22,7 +23,7 @@ ht-degree: 9%
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![原子节点：浮雕](emboss.resources/comp_emboss_1.png "原子节点：浮雕"){width="100%"}
+![原子节点：浮雕](../atomic-nodes.resources/comp_emboss.png "原子节点：浮雕"){width="200px"}
 
 <b>进入：</b>个原子节点
 
@@ -62,7 +63,7 @@ ht-degree: 9%
 
 |  |  |
 | --- | --- |
-| <b>输入</b> *灰度/颜色*&#x200B;主要 | 提供基础的未着色颜色。 将其视为一种漫射或基色纹理。 |
+| <b>输入</b> *灰度/颜色*&#x200B;主要 | 提供基础的未着色颜色。 将其视为一种扩散色或基色纹理。 |
 | <b>强度输入</b> *灰度* | 表示用于计算表面光线的高度图。 黑是低，白色是高。 |
 
 

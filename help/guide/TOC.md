@@ -3,16 +3,46 @@ user-guide-title: Substance 3D Designer
 breadcrumb-title: Substance 3D Designer
 user-guide-description: Substance 3D Designer
 nudge: true
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: 4790fe9a3e4ad3a136dd903aac71df90bc792ef2
 workflow-type: tm+mt
-source-wordcount: '1905'
-ht-degree: 22%
+source-wordcount: '1992'
+ht-degree: 21%
 ---
 
 # Substance 3D Designer {#using}
 
 + [用户指南](/help/home/home.md)
++ {hide-from-toc}学习和教程{#learning-tutorials}
+  + [学习中心](/help/learning-tutorials/learning-hub.md)
+  + [快速入门](/help/learning-tutorials/getting-started/getting-started.md)
+  + 基本{#essentials}
+    + 关键概念{#key-concepts}
+      + [Substance 图形关键概念](/help/learning-tutorials/essentials/key-concepts/substance-graph-key-concepts.md)
+    + 最佳实践{#best-practices}
+      + [最佳实践](/help/learning-tutorials/essentials/best-practices/best-practices.md)
+      + [文件大小减少准则](/help/learning-tutorials/essentials/best-practices/filesize-reduction-gui/filesize-reduction-guidelines.md)
+      + [图形创建礼仪](/help/learning-tutorials/essentials/best-practices/graph-creation-etiquette/graph-creation-etiquette.md)
+      + [性能优化准则](/help/learning-tutorials/essentials/best-practices/performance-optimization/performance-optimization-guidelines.md)
+    + [术语表](/help/learning-tutorials/essentials/glossary/glossary.md)
+    + [示例](/help/learning-tutorials/all-samples/all-samples.md)
+  + 工作流{#workflows}
+    + [工作流程指南](/help/learning-tutorials/workflows/workflows.md)
+    + 使用3D场景{#working-with-3d-scenes}
+      + [使用3D场景](/help/learning-tutorials/workflows/working-with-3d-scenes/working-with-3d-scenes.md)
+      + [覆盖材料](/help/learning-tutorials/workflows/working-with-3d-scenes/overriding-scene-materials/overriding-scene-materials.md)
+      + [提取材料的值和纹理](/help/learning-tutorials/workflows/working-with-3d-scenes/extracting-materials/extracting-materials.md)
+      + [导出场景](/help/learning-tutorials/workflows/working-with-3d-scenes/exporting-scenes/exporting-scenes.md)
+    + [使用样条](/help/learning-tutorials/workflows/working-with-path-and-splines/working-with-path-and-spline-tools.md)
+    + [使用SDF 函数](/help/learning-tutorials/workflows/working-with-sdf-functions/working-with-sdf-functions.md)
 + [术语表](/help/glossary/glossary.md)
++ {hide-from-toc}开始之前{#before-you-start}
+  + [开始之前](/help/before-you-start/before-you-start.md)
+  + [激活和许可证](/help/before-you-start/activation-and-licenses/activation-and-licenses.md)
+  + [系统要求](/help/before-you-start/system-requirements/system-requirements.md)
+  + 概述{#overview}
+    + [概述](/help/before-you-start/overview/overview.md)
+    + [什么是包？ （.sbs文件）](/help/before-you-start/overview/what-is-a-3d-file/what-is-a-substance-3d-file.md)
+  + [工作流程概述](/help/before-you-start/workflow-overview/workflow-overview.md)
 + 快速入门{#getting-started}
   + [快速入门](/help/getting-started/getting-started.md)
   + [激活和许可证](/help/getting-started/activation-and-licenses/activation-and-licenses.md)
@@ -46,6 +76,7 @@ ht-degree: 22%
       + [取景框](/help/interface/the-graph-view/graph-items/frame/frame.md)
       + [注释](/help/interface/the-graph-view/graph-items/comment/comment.md)
       + [固定](/help/interface/the-graph-view/graph-items/navigation-pin/navigation-pin.md)
+  + {hide-from-toc}[键盘快捷键](/help/interface/shortcuts/shortcuts.md)
   + 库{#library}
     + [库](/help/interface/the-library/the-library.md)
     + [管理自定义内容和过滤器](/help/interface/the-library/managing-custom-content/managing-custom-content-and-filters.md)
@@ -75,6 +106,8 @@ ht-degree: 22%
     + [矢量图形-SVG资源](/help/resources/vector-graphics-svg-res/vector-graphics-svg-resource.md)
     + [矢量编辑工具](/help/resources/vector-graphics-svg-res/vector-editing-tools/vector-editing-tools.md)
   + [3D 场景资源](/help/resources/3d-scene-resource/3d-scene-resource.md)
+  + {hide-from-toc}[正在导入Photoshop文件](/help/resources/psd-resource/psd-resource.md)
+  + {hide-from-toc}[正在导入Illustrator文件](/help/resources/ai-artboard-resource/ai-artboard-resource.md)
   + [AxF — 外观交换格式](/help/resources/axf-appearance-exchange/axf-appearance-exchange-format.md)
   + [字体资源](/help/resources/font-resource/font-resource.md)
   + [依赖项中的警告](/help/resources/warnings-from-dep/warnings-from-dependencies.md)
@@ -764,6 +797,7 @@ ht-degree: 22%
 + 发行说明{#release-notes}
   + [发行说明](/help/release-notes/release-notes.md)
   + [所有更改](/help/release-notes/all-changes/all-changes.md)
+  + {hide-from-toc}[版本16.1](/help/release-notes/version-16-1/version-16-1.md)
   + [版本16.0](/help/release-notes/version-16-0/version-16-0.md)
   + [版本15.1](/help/release-notes/version-15-1/version-15-1.md)
   + [版本15.0](/help/release-notes/version-15-0/version-15-0.md)

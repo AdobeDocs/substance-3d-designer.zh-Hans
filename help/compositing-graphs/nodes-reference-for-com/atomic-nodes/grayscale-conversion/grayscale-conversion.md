@@ -1,7 +1,7 @@
 ---
-helpx_url: "https://helpx.adobe.com/cn/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/grayscale-conversion.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/grayscale-conversion.html"
 breadcrumb-title: ""
-description: 使用“灰度转换”节点，通过各种转换方法将彩色纹理转换为灰度。
+description: 使用灰度转换节点通过各种转换方法将彩色纹理转换为灰度。
 helpx_creative_field: ""
 helpx_description: Designer > Substance compositing graphs > Nodes reference for Substance compositing graphs > Atomic nodes > Grayscale conversion
 helpx_experience_level: ""
@@ -10,7 +10,8 @@ helpx_tags: ""
 title: 灰度转换
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 11ab41b58a2dfcb6dd048c55f7a6138a003a2833
+hold: true
+source-git-commit: dca782d34e74722a885501029add7863e005a53f
 workflow-type: tm+mt
 source-wordcount: '278'
 ht-degree: 7%
@@ -22,9 +23,9 @@ ht-degree: 7%
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![原子节点：灰度转换](grayscale-conversion.resources/comp_grayscaleconversion_1.png "原子节点：灰度转换"){width="100%"}
+![原子节点：灰度转换](../atomic-nodes.resources/comp_grayscaleconversion.png "原子节点：灰度转换"){width="200px"}
 
-<b>在：</b>个原子节点中
+<b>进入：</b>个原子节点
 
 </td>
 <td style="border: 0; width:66.66%; vertical-align:top" width="66.66%" valign="top">
@@ -57,9 +58,9 @@ ht-degree: 7%
 
 |  |  |
 | --- | --- |
-| <b>通道粗细</b> *浮点4* | 设置灰度转换中每个RGBA通道的权重。   默认情况下，会跨RGB声道执行偶数拆分。 |
-| <b>拼合Alpha</b> *布尔值* | 设置Alpha对最终灰度结果的行为，因为灰度值不能包含Alpha信息。   在&#x200B;*True*&#x200B;时，灰度转换将乘以输入图像的Alpha通道 |
-| <b>背景值</b> *浮动* | 设置输入具有Alpha蒙版时的基本背景值。 即，确定将哪些像素视为透明。   *当“拼合Alpha”设置为“True”时可用。* |
+| <b>通道粗细</b> *Float4* | 设置灰度转换中每个RGBA通道的权重。   默认情况下，会跨RGB声道执行偶数拆分。 |
+| <b>拼合Alpha</b> *布尔值* | 设置Alpha对最终灰度结果的行为，因为灰度值不能包含Alpha信息。   在&#x200B;*True*&#x200B;时，灰度转换将乘以输入图像的Alpha 通道 |
+| <b>背景值</b> *Float* | 设置输入具有Alpha蒙版时的基本背景值。 即，确定将哪些像素视为透明。   *当“拼合Alpha”设置为“True”时可用。* |
 
 ## 输入连接器
 

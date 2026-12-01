@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/cn/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/channel-shuffle.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/channel-shuffle.html"
 breadcrumb-title: ""
 description: 使用“通道随机混合”节点重新排列纹理中的颜色通道，以创建颜色效果和通道交换。
 helpx_creative_field: ""
@@ -10,7 +10,8 @@ helpx_tags: ""
 title: 通道随机混合
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 11ab41b58a2dfcb6dd048c55f7a6138a003a2833
+hold: true
+source-git-commit: dca782d34e74722a885501029add7863e005a53f
 workflow-type: tm+mt
 source-wordcount: '267'
 ht-degree: 7%
@@ -22,7 +23,7 @@ ht-degree: 7%
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![原子节点：通道随机混合](channel-shuffle.resources/comp_shuffle.png "原子节点：通道随机混合"){width="100%"}
+![原子节点：通道随机混合](../atomic-nodes.resources/comp_shuffle.png "原子节点：通道随机混合"){width="200px"}
 
 <b>进入：</b>个原子节点
 

@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/cn/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/pixel-processor.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/pixel-processor.html"
 breadcrumb-title: ""
 description: 使用自定义像素处理器来处理高级纹理操作，可以使用“表达式”节点处理各个像素。
 helpx_creative_field: ""
@@ -10,9 +10,10 @@ helpx_tags: ""
 title: 像素处理器
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+hold: true
+source-git-commit: dca782d34e74722a885501029add7863e005a53f
 workflow-type: tm+mt
-source-wordcount: '353'
+source-wordcount: '359'
 ht-degree: 1%
 ---
 
@@ -22,7 +23,7 @@ ht-degree: 1%
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![原子节点：像素处理器](pixel-processor.resources/comp_pixelprocessor_1.png "原子节点：像素处理器"){width="100%"}
+![原子节点：像素处理器](../atomic-nodes.resources/comp_pixelprocessor.png "原子节点：像素处理器"){width="200px"}
 
 <b>进入：</b>个原子节点
 
@@ -51,18 +52,16 @@ ht-degree: 1%
 
 该像素处理器类似于[值处理器](../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/value-processor/value-processor.md)，它仅运行于单值，与像素处理器相比可提供很好的优化。
 
-对于习惯于在基于节点的编辑器中创建[着色器](../../../../glossary/glossary.md)函数的任何人，该像素处理器应提供熟悉的环境。
-
+对于习惯于在基于节点的编辑器中创建[着色器](../../../../learning-tutorials/essentials/glossary/glossary.md#s)函数的任何人，该像素处理器应提供熟悉的环境。
 
 >[!TIP]
 >
-> 在本文档的[示例图形](../../../../compositing-graphs/sample-compositing-graphs/sample-substance-compositing-graphs.md)部分中，提供了一个用于演示简单使用像素处理器节点的带注释的项目文件。
+> 有关像素处理器和[Substance函数图形](../../../../function-graphs/the-function-graph/the-function-graph.md)的入门，请参阅下面的[示例项目](#sample-projects)部分。
+> 使用这类图形并执行数学运算对于从该节点中取出任何内容都是强制性的。
+>
+> [值处理器](../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/value-processor/value-processor.md)节点也是了解的好起点。
 > 
-> [值处理器](../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/value-processor/value-processor.md)节点是了解[Substance函数图形](../../../../function-graphs/the-function-graph/the-function-graph.md)的良好起点。
-> 
-> 此外，还要考虑到使用这种图形并执行数学运算对于从这个节点中取出任何东西都是必需的。
-> 
-> 我们还建议熟悉[UV](../../../../glossary/glossary.md)、[纹理采样](../../../../glossary/glossary.md)和矢量的概念。
+> 我们还建议熟悉[UV](../../../../learning-tutorials/essentials/glossary/glossary.md#u)、[纹理采样](../../../../learning-tutorials/essentials/glossary/glossary.md#t)和矢量的概念。
 
 
 ## 参数
@@ -70,7 +69,7 @@ ht-degree: 1%
 |  |  |
 | --- | --- |
 | <b>颜色模式</b> *布尔值* | 在灰度图像和彩色输出图像之间切换。 |
-| <b>每像素函数</b> *Float/Float4* | 输出图像中每个像素计算的[函数图形](../../../../function-graphs/the-function-graph/the-function-graph.md)Substance。   使用设置为<b>$pos</b>Float的[Get节点2](../../../../function-graphs/nodes-reference-for-fun/atomic-function-nodes/get-nodes/get-nodes.md)可访问当前像素的[规范化](../../../../glossary/glossary.md)位置。 |
+| <b>每像素函数</b> *Float/Float4* | 输出图像中每个像素计算的[函数图形](../../../../function-graphs/the-function-graph/the-function-graph.md)Substance。   使用设置为<b>$pos</b>Float的[Get节点2](../../../../function-graphs/nodes-reference-for-fun/atomic-function-nodes/get-nodes/get-nodes.md)可访问当前像素的[规范化](../../../../learning-tutorials/essentials/glossary/glossary.md#n)位置。 |
 
 ## 输入连接器
 
@@ -82,3 +81,13 @@ ht-degree: 1%
 ## 示例
 
 *即将推出。*
+
+
+## 示例项目
+
+<table style="border: 0">
+{{sample-pixel-processor}}
+{{sample-pixel-processor-convolution}}
+{{sample-pixel-processor-loop}}
+{{sample-functions-in-sbs-图形}}
+</table>
