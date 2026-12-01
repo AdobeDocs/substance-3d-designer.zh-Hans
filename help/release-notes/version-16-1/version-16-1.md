@@ -66,7 +66,7 @@ ht-degree: 0%
 
 [MaterialX](https://materialx.org/)是用于表示丰富材料和外观开发内容的开放标准，在DCC、游戏引擎和渲染器中广泛受到支持，并且可通过USD移植。
 
-在Designer 16.0](../version-16-0/version-16-0.md#openpbr-support)中引入了[OpenPBR支持之后，您现在可以&#x200B;**将您的Substance图形导出为MaterialX材料**。 在Designer中创作一次材料，然后只需单击几下即可将其导入到任何MaterialX管道中。
+在Designer 16.0[&#128279;](../version-16-0/version-16-0.md#openpbr-support)中引入了OpenPBR支持之后，您现在可以&#x200B;**将您的Substance图形导出为MaterialX材料**。 在Designer中创作一次材料，然后只需单击几下即可将其导入到任何MaterialX管道中。
 
 <img style="display: block; margin: auto; margin-top: 32px; margin-bottom: 32px" src="./version-16-1.resources/version-16-1-materialx-render.png" alt="从Designer导出为MaterialX并在其他应用程序中渲染的材料" />
 
