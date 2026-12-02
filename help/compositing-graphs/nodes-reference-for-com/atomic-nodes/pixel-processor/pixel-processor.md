@@ -89,5 +89,5 @@ ht-degree: 1%
 {{sample-pixel-processor}}
 {{sample-pixel-processor-convolution}}
 {{sample-pixel-processor-loop}}
-{{sample-functions-in-sbs-图形}}
+{{sample-functions-in-sbs-graphs}}
 </table>
