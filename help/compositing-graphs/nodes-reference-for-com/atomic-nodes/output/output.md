@@ -10,7 +10,8 @@ helpx_tags: ""
 title: 输出
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 11ab41b58a2dfcb6dd048c55f7a6138a003a2833
+hold: true
+source-git-commit: dca782d34e74722a885501029add7863e005a53f
 workflow-type: tm+mt
 source-wordcount: '793'
 ht-degree: 0%
@@ -22,7 +23,7 @@ ht-degree: 0%
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![原子节点：输出](output.resources/comp_output_1.png "原子节点：输出"){width="100%"}
+![原子节点：输出](../atomic-nodes.resources/comp_output.png "原子节点：输出"){width="200px"}
 
 <b>进入：</b>个原子节点
 

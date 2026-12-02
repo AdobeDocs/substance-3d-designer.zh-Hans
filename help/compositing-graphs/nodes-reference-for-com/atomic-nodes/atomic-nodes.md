@@ -10,10 +10,11 @@ helpx_tags: ""
 title: 原子节点
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c460f605a97021efd2143941c28a977e12452299
+hold: true
+source-git-commit: dca782d34e74722a885501029add7863e005a53f
 workflow-type: tm+mt
 source-wordcount: '353'
-ht-degree: 12%
+ht-degree: 13%
 ---
 
 # 原子节点
@@ -22,11 +23,11 @@ ht-degree: 12%
 
 [库](../../../interface/the-library/the-library.md)中的所有其他图形节点都是根据原子节点构建的，前提是您将其分解到最低级别。
 
-<table>
+<table style="table-layout:fixed">
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
-[![原子节点：位图](atomic-nodes.resources/comp_bitmap_1.png)](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/bitmap/bitmap.md)
+[![原子节点：位图](atomic-nodes.resources/comp_bitmap.png)](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/bitmap/bitmap.md)
 
 [位图](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/bitmap/bitmap.md)
 
@@ -62,7 +63,7 @@ ht-degree: 12%
 </tr>
 </table>
 
-<table>
+<table style="table-layout:fixed">
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
@@ -102,7 +103,7 @@ ht-degree: 12%
 </tr>
 </table>
 
-<table>
+<table style="table-layout:fixed">
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
@@ -142,7 +143,7 @@ ht-degree: 12%
 </tr>
 </table>
 
-<table>
+<table style="table-layout:fixed">
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
@@ -182,7 +183,7 @@ ht-degree: 12%
 </tr>
 </table>
 
-<table>
+<table style="table-layout:fixed">
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
@@ -193,7 +194,7 @@ ht-degree: 12%
 </td>
 <td style="border: 0;" valign="top">
 
-[![原子节点：通道随机排布](atomic-nodes.resources/comp_shuffle_1.png)](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/channel-shuffle/channel-shuffle.md)
+[![原子节点：通道随机混合](atomic-nodes.resources/comp_shuffle.png)](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/channel-shuffle/channel-shuffle.md)
 
 [通道随机混合](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/channel-shuffle/channel-shuffle.md)
 
@@ -214,7 +215,7 @@ ht-degree: 12%
 </td>
 <td style="border: 0;" valign="top">
 
-[![原子节点：转换2D](atomic-nodes.resources/comp_transformation.png)](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/transformation-2d/transformation-2d.md)
+[![原子节点：变换 2D](atomic-nodes.resources/comp_transformation.png)](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/transformation-2d/transformation-2d.md)
 
 [2D 变形](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/transformation-2d/transformation-2d.md)
 
@@ -222,7 +223,7 @@ ht-degree: 12%
 </tr>
 </table>
 
-<table>
+<table style="table-layout:fixed">
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
@@ -247,43 +248,39 @@ ht-degree: 12%
 </td>
 <td style="border: 0;" valign="top">
 
-
-
 </td>
 <td style="border: 0;" valign="top">
-
-
 
 </td>
 </tr>
 </table>
 
-## 放置原子节点
+## 置入原子节点
 
-有多种方法可在Substance图中创建原子节点：
+有几种方法可以在图形中创建原子节点：
 
-### <b>节点调板</b>
+### 节点调板
 
-![](atomic-nodes.resources/atomic-bar.png)
+![](atomic-nodes.resources/node-palette.png)
 
-该节点调板位于[“图形视图”工具栏](../../../interface/the-graph-view/the-graph-view.md)中，便于访问原子节点：只需单击一个节点或在图表中拖动它。
+该节点调板位于[图形视图工具栏](../../../interface/the-graph-view/the-graph-view.md)中，可让您轻松访问原子节点：只需单击某个节点或将其拖入图形即可。
 
 使用此按钮切换调色板： ![](atomic-nodes.resources/node-palette-toggle.png)
 
-### <b>节点菜单</b>
+### 节点菜单
 
-在图形视图中按&#x200B;*空格键*&#x200B;或&#x200B;*Tab*&#x200B;可显示可搜索的节点列表，默认情况下列出所有原子节点。
+按图形视图中的&#x200B;*空格键*&#x200B;或&#x200B;*Tab*&#x200B;可显示节点的可搜索列表，并默认列出所有原子节点。
 
 通过搜索字段，您可以浏览[库中的所有其他节点](../../../compositing-graphs/nodes-reference-for-com/node-library/node-library.md)，包括[您自己的内容](../../../interface/the-library/managing-custom-content/managing-custom-content-and-filters.md)（如果已添加）。
 
-### <b>图形上下文菜单</b>
+### 图形上下文菜单
 
-右键单击图形并转到“添加节点”子菜单以访问原子节点列表。
+右键单击图形并转到“添加原子节点”子菜单以访问节点列表。
 
-### <b>库</b>
+### 库
 
-[库](../../../interface/the-library/the-library.md)的“原子节点”类别承载所有原子节点。 可以将它们拖放到Substance图中。
+[库](../../../interface/the-library/the-library.md)的“原子节点”类别承载所有原子节点。 可以将它们拖放到图形中。
 
-### <b>键盘快捷键</b>
+### 键盘快捷键
 
-您可以定义[自己的键盘快捷键](../../../interface/preferences-window/preferences-window.md)以立即在图表中创建任何节点，包括原子节点。
+您可以定义[自己的键盘快捷键](../../../interface/preferences-window/preferences-window.md)以立即在图形中创建任何节点，包括原子节点。

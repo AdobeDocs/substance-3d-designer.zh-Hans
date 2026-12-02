@@ -10,9 +10,10 @@ helpx_tags: ""
 title: FX-Map
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+hold: true
+source-git-commit: dca782d34e74722a885501029add7863e005a53f
 workflow-type: tm+mt
-source-wordcount: '321'
+source-wordcount: '331'
 ht-degree: 1%
 ---
 
@@ -22,7 +23,7 @@ ht-degree: 1%
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![原子节点：FX-Map](fx-map.resources/fxmap.png "原子节点：FX-Map"){width="100%"}
+![原子节点：FX-Map](../atomic-nodes.resources/comp_fxmaps.png "原子节点：FX-Map"){width="200px"}
 
 <b>进入：</b>个原子节点
 
@@ -65,7 +66,7 @@ FX-Map可以反复复制和细分输入的图像或图案，并借助参数和�
 | <b>背景</b> *Float/Float4* | 设置要合成结果的背景起始颜色。 |
 | <b>渲染区域</b> *Float4* | 用于设置FX-Map每侧的起始像素范围，从而产生拉伸效果。 |
 | <b>拼贴区域</b> *Float4* | 可让您偏移FX-Map的拼贴距离。 |
-| <b>在外部剔除</b> *布尔值* | 通过[剔除](../../../../glossary/glossary.md)超出正常范围的图案来执行优化。 |
+| <b>在外部剔除</b> *布尔值* | 通过[剔除](../../../../learning-tutorials/essentials/glossary/glossary.md#c)超出正常范围的图案来执行优化。 |
 | <b>粗糙度</b> *Float* | 用作深度和不透明度乘数。 它对FX-map混合过程应用偏置。 |
 | <b>全局不透明度</b> *Float* | 设置FX映射输出的全局不透明度。 |
 
@@ -84,3 +85,10 @@ FX-Map可以反复复制和细分输入的图像或图案，并借助参数和�
 ## 示例
 
 ![](fx-map.resources/image2015-9-10-17-28-32.png)
+
+## 示例项目
+
+<table style="border: 0">
+{{sample-fx-maps-grid}}
+{{sample-fx-maps-noise}}
+</table>

@@ -10,7 +10,8 @@ helpx_tags: ""
 title: 混合
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+hold: true
+source-git-commit: dca782d34e74722a885501029add7863e005a53f
 workflow-type: tm+mt
 source-wordcount: '329'
 ht-degree: 8%
@@ -22,7 +23,7 @@ ht-degree: 8%
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![原子节点：混合](blend.resources/comp_blend_1.png "原子节点：混合"){width="100%"}
+![原子节点：混合](../atomic-nodes.resources/comp_blend.png "原子节点：混合"){width="200px"}
 
 <b>进入：</b>个原子节点
 
@@ -58,9 +59,9 @@ ht-degree: 8%
 |  |  |
 | --- | --- |
 | <b>不透明度</b> *Float* | 前景图层的不透明度正在混合到背景中。 它独立于不透明度输入工作，并充当其附加乘数。 |
-| <b>混合模式</b> *整数* [静态](../../../../glossary/glossary.md) | 设置要使用的混合操作。   请参阅有关混合模式的[专用页面](../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/blend/blending-modes-des/blending-modes-description.md)。 |
-| <b>Alpha 值混合处理</b> *整数* [静态](../../../../glossary/glossary.md) | 确定颜色输入具有Alpha 通道时的混合行为：<ul data-preserve-html="true"> <li data-preserve-html="true">使用源 Alpha</li> <li data-preserve-html="true">忽略 Alpha</li> <li data-preserve-html="true">直接 Alpha 混合</li> <li data-preserve-html="true">预乘Alpha 值混合处理</li> </ul> |
-| <b>裁剪区域</b> *Float4* [静态](../../../../glossary/glossary.md) | 允许设置自定义裁剪区域，其行为类似于其他不透明度蒙版。 任何裁剪区域只显示背景。 |
+| <b>混合模式</b> *整数* [静态](../../../../learning-tutorials/essentials/glossary/glossary.md#s) | 设置要使用的混合操作。   请参阅有关混合模式的[专用页面](../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/blend/blending-modes-des/blending-modes-description.md)。 |
+| <b>Alpha 值混合处理</b> *整数* [静态](../../../../learning-tutorials/essentials/glossary/glossary.md#s) | 确定颜色输入具有Alpha 通道时的混合行为：<ul data-preserve-html="true"> <li data-preserve-html="true">使用源 Alpha</li> <li data-preserve-html="true">忽略 Alpha</li> <li data-preserve-html="true">直接 Alpha 混合</li> <li data-preserve-html="true">预乘Alpha 值混合处理</li> </ul> |
+| <b>裁剪区域</b> *Float4* [静态](../../../../learning-tutorials/essentials/glossary/glossary.md#s) | 允许设置自定义裁剪区域，其行为类似于其他不透明度蒙版。 任何裁剪区域只显示背景。 |
 
 ## 输入连接器
 

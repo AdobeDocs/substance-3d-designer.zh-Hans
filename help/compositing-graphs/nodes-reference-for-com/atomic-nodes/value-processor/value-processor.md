@@ -10,9 +10,10 @@ helpx_tags: ""
 title: 值处理器
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 11ab41b58a2dfcb6dd048c55f7a6138a003a2833
+hold: true
+source-git-commit: dca782d34e74722a885501029add7863e005a53f
 workflow-type: tm+mt
-source-wordcount: '156'
+source-wordcount: '170'
 ht-degree: 3%
 ---
 
@@ -22,7 +23,7 @@ ht-degree: 3%
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![原子节点：值处理器](value-processor.resources/comp_valueprocessor_1.png "原子节点：值处理器"){width="100%"}
+![原子节点：值处理器](../atomic-nodes.resources/comp_valueprocessor.png "原子节点：值处理器"){width="200px"}
 
 <b>进入：</b>个原子节点
 
@@ -49,8 +50,9 @@ ht-degree: 3%
 >[!TIP]
 >
 > 此节点是了解[Substance函数图形](../../../../function-graphs/the-function-graph/the-function-graph.md)的良好起点。
-> 
 > 此外，还要考虑到使用这种图形并执行数学运算对于从这个节点中取出任何东西都是必需的。
+> 
+> [像素处理器](../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/pixel-processor/pixel-processor.md)节点页提供了使用函数图形的有用示例项目。
 
 
 ## 参数

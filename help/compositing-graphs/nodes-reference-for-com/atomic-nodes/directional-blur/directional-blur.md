@@ -10,7 +10,8 @@ helpx_tags: ""
 title: 定向模糊
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+hold: true
+source-git-commit: dca782d34e74722a885501029add7863e005a53f
 workflow-type: tm+mt
 source-wordcount: '200'
 ht-degree: 8%
@@ -22,7 +23,7 @@ ht-degree: 8%
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![原子节点：方向模糊](directional-blur.resources/comp_dirmotionblur_1.png "原子节点：方向模糊"){width="100%"}
+![原子节点：方向模糊](../atomic-nodes.resources/comp_dirmotionblur.png "原子节点：方向模糊"){width="200px"}
 
 <b>进入：</b>个原子节点
 
@@ -83,7 +84,7 @@ ht-degree: 8%
 
 |  |  |
 | --- | --- |
-| <b>输入</b> *灰度/颜色* [主要](../../../../glossary/glossary.md) | 要处理的图像。 |
+| <b>输入</b> *灰度/颜色* [主要](../../../../learning-tutorials/essentials/glossary/glossary.md#p) | 要处理的图像。 |
 
 
 ## 示例
