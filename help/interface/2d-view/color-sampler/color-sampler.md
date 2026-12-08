@@ -1,6 +1,6 @@
 ---
-helpx_url: "https://helpx.adobe.com/cn/substance-3d-designer/interface/2d-view/color-sampler.html"
-breadcrumb-title: ''
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/interface/2d-view/color-sampler.html"
+breadcrumb-title: ""
 description: 使用2D 视图中的Color Sampler工具从纹理中取样颜色，以实现精确的颜色匹配。
 helpx_creative_field: ""
 helpx_description: Designer > Interface > 2D view > Color sampler tool
@@ -8,15 +8,13 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: 颜色取样器工具
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: c7bf2522b15bef308d1471ca234c6619091f95fc
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: d570940b578528008f7924aa66dc339fb468e76a
 workflow-type: tm+mt
 source-wordcount: '406'
 ht-degree: 0%
-
 ---
-
 
 # 颜色取样器工具
 
@@ -62,7 +60,7 @@ ht-degree: 0%
 
 <table>
 <tr style="border: 0;">
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="70.00%" style="border: 0;" valign="top">
 
 信息分为三种类型和两种格式。
 
@@ -74,7 +72,7 @@ ht-degree: 0%
   整数/浮点
 
 </td>
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="30.00%" style="border: 0;" valign="top">
 
 ![采样信息](color-sampler.resources/color-sampler-information.png "采样信息"){zoomable="yes"}
 
@@ -82,11 +80,11 @@ ht-degree: 0%
 </tr>
 </table>
 
-此值取决于图像使用的位深度。 在Substance图中，位深度由<b>输出格式</b>控制 [基本参数](../../../compositing-graphs/graph-parameters/graph-parameters.md)。
+此值取决于图像使用的位深度。 在图形中，位深度由<b>输出格式</b>控制 [基本参数](../../../compositing-graphs/graph-parameters/graph-parameters.md)。
 
 可用的位深度包括：
 
-* <b>8位整数：</b>介于0到255之间的256整数值。
+* <b>8位整数：</b> 256个0到255之间的整数值。
 * <b>16位整数：</b>介于0到65,535之间的65,536整数值。
 * <b>HDR低精度（16位）</b>：使用16位编码的浮点值。
 * <b>HDR高精度（32位）</b>：使用32位编码的浮点值。 这是Designer中可用的最高精度。

@@ -1,10 +1,9 @@
 ---
-hold: true
 title: 版本16.1
 description: 查看Substance 3D Designer版本16.1的发行说明，了解新增功能、改进和错误修复。
-source-git-commit: 2edba2729962f6fcca089e1657a65f15931c4e51
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
-source-wordcount: '1724'
+source-wordcount: '1737'
 ht-degree: 0%
 ---
 
@@ -12,7 +11,7 @@ ht-degree: 0%
 
 此16.1版本提供了全新的图形设计，提高了可读性；提供了原生MaterialX导出以在任何兼容的管道中使用您的材料；并导入了Illustrator文件以直接在图形中重用您的矢量图稿。 它还为位图引入了新的大小调整选项。
 
-*发行日期：11月20日*
+*发行日期：2026年12月8日*
 
 <img src="./version-16-1.resources/version-16-1-banner.png" alt="Substance 3D Designer版本16.1横幅" style="margin-top: 32px; margin-bottom: 32px">
 
@@ -66,7 +65,7 @@ ht-degree: 0%
 
 [MaterialX](https://materialx.org/)是用于表示丰富材料和外观开发内容的开放标准，在DCC、游戏引擎和渲染器中广泛受到支持，并且可通过USD移植。
 
-在Designer 16.0[&#128279;](../version-16-0/version-16-0.md#openpbr-support)中引入了OpenPBR支持之后，您现在可以&#x200B;**将您的Substance图形导出为MaterialX材料**。 在Designer中创作一次材料，然后只需单击几下即可将其导入到任何MaterialX管道中。
+在Designer 16.0](../version-16-0/version-16-0.md#openpbr-support)中引入了[OpenPBR支持之后，您现在可以&#x200B;**将您的Substance图形导出为MaterialX材料**。 在Designer中创作一次材料，然后只需单击几下即可将其导入到任何MaterialX管道中。
 
 <img style="display: block; margin: auto; margin-top: 32px; margin-bottom: 32px" src="./version-16-1.resources/version-16-1-materialx-render.png" alt="从Designer导出为MaterialX并在其他应用程序中渲染的材料" />
 
@@ -185,7 +184,7 @@ SVG资源的[矢量编辑工具](../../resources/vector-graphics-svg-res/vector-
 
 ### 16.1.0
 
-*（11月20日发布）*
+*（2026年12月8日发布）*
 
 ### 已添加
 
@@ -194,6 +193,7 @@ SVG资源的[矢量编辑工具](../../resources/vector-graphics-svg-res/vector-
 * [3D 视图]将“GPU 路径追踪”重命名为“GPU路径跟踪器”
 * [位图]向位图节点添加调整大小选项（调整大小模式、对齐方式、填充颜色）
 * [Bitmap]更新位图节点参数说明
+* [引擎]更新至版本9.7.0
 * [导出]将图形导出为MaterialX
 * [导出]隐藏色彩空间组合框
 * [导出]将“批处理”选项卡重命名为“批处理纹理”
@@ -223,7 +223,7 @@ SVG资源的[矢量编辑工具](../../resources/vector-graphics-svg-res/vector-
 * [属性]使用新的图形渲染器生成3D 视图图标
 * [属性]将“NormalXYZ”色彩空间属性重命名为“DirectX/OpenGL”
 * [搜索]使搜索工具始终在图形中可见
-* [SVG]添加修饰构造笔词汇并重构形状和路径修饰符
+* [SVG]转换小工具的游标反馈
 * [SVG]增强的路径生成器
 * [SVG]增强的形状生成器
 * [SVG]完全支持锁定形状的长宽比
@@ -252,6 +252,7 @@ SVG资源的[矢量编辑工具](../../resources/vector-graphics-svg-res/vector-
 * [导入]缩览图在“选择图像”对话框中不居中（仅限macOS）
 * [库]计算图形缩略图时的随机崩溃
 * [PSD]扩展名为。PSD（大写）的文件无法导入为.psd
+* [资源]将包链接为资源还会链接其内容
 * [搜索]修复模糊搜索问题
 * [SVG]形状和路径绘制预览会忽略当前的填充颜色和描边颜色
 * [UI] “增效工具管理器”对话框没有标题栏，无法移动（仅限macOS）

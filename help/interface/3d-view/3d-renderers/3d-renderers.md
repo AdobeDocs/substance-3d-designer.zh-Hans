@@ -1,6 +1,6 @@
 ---
-helpx_url: "https://helpx.adobe.com/cn/substance-3d-designer/interface/3d-view/3d-renderers.html"
-breadcrumb-title: ''
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/interface/3d-view/3d-renderers.html"
+breadcrumb-title: ""
 description: 在3D视图中的栅格化渲染器和路径跟踪器渲染器之间进行选择，以获得不同的预览品质和性能。
 helpx_creative_field: ""
 helpx_description: Designer > Interface > 3D view > 3D renderers
@@ -8,21 +8,19 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: 3D渲染器
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: c7bf2522b15bef308d1471ca234c6619091f95fc
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 8c00de634e31b4f71866b51f65904f33d032fe70
 workflow-type: tm+mt
-source-wordcount: '1632'
+source-wordcount: '1638'
 ht-degree: 7%
-
 ---
-
 
 # 3D渲染器
 
 该3D 视图提供四个渲染器：
 
-* 两个版本的Adobe内部3D渲染器：支持阴影的实时可视化的栅格化程序，以及用于精确渲染阴影、反射、复杂材料属性等的GPU 路径追踪。
+* Adobe内部3D渲染器的两个版本：支持阴影的实时可视化的栅格化程序，以及用于准确渲染阴影、反射、复杂材料属性等的GPU路径跟踪器。
 * 两个已弃用的第三方渲染器：OpenGL和NVIDIAIray。
 
 >[!NOTE]
@@ -43,7 +41,7 @@ ht-degree: 7%
     </td>
     <td>
       <img src="3d-renderers.resources/3dRendererPathtracer-2.jpg" alt="3dRendererPathtracer-2">
-      <br><i>GPU 路径追踪</i>
+      <br><i>GPU路径跟踪器</i>
     </td>
   </tr>
 </table>
@@ -73,7 +71,7 @@ Adobe的3D渲染器是从地面开始构建，以支持现代技术，例如[Mat
 
 >[!TIP]
 >
-> 在项目设置[&#128279;](../../../interface/preferences-window/project-settings/project-settings.md)的“3D视图”部分中启动新3D 视图时，您可以选择默认使用的渲染器。
+> 在项目设置](../../../interface/preferences-window/project-settings/project-settings.md)的[“3D视图”部分中启动新3D 视图时，您可以选择默认使用的渲染器。
 
 <a name="rasterizer"></a>
 
@@ -178,7 +176,7 @@ Adobe的标准化着色器。 确保所有Adobe的Substance 3D应用程序之间
 
 <b>镶嵌+位移</b> — 细分几何形状并沿其法线位移顶点。
 
-该Adobe Standard Material已在我们文档的[此部分](https://experienceleague.adobe.com/zh-hans/docs/substance-3d/general-knowledge/asm/adobe-standard-material)中详细记录。
+该Adobe Standard Material已在我们文档的[此部分](https://experienceleague.adobe.com/en/docs/substance-3d/general-knowledge/asm/adobe-standard-material)中详细记录。
 
 +++
 
@@ -272,25 +270,25 @@ Adobe的标准化着色器。 确保所有Adobe的Substance 3D应用程序之间
 
 +++
 
-+++ Specular光泽度
++++ 光泽度
 
-用于Specular光泽度模型的标准PBR材料。 使用扩散、Specular和光泽度通道。
+光泽度模型的标准PBR材料。 使用Diffuse、Specular和光泽度声道。
 
 有两种技术可用于可视化Height：
 
-<b>视差遮蔽</b> — 通过局部UV变形和遮蔽来伪造Height位移而不修改几何形状。
+<b>视差遮蔽</b> — 不通过局部Height变形和遮蔽修改几何形状而伪造UV位移。
 
-<b>镶嵌+位移</b> — 细分几何并沿其法线位移顶点。
+<b>镶嵌+位移</b> — 细分几何形状并沿其法线位移顶点。
 
 +++
 
 +++ 未照明
 
-未照亮的调试着色器可在没有任何光照的情况下可视化纹理贴图。 仅使用“颜色”通道。
+无照明的调试着色器，可在没有任何光照的情况下显示纹理映射。 仅使用“颜色”通道。
 
 +++
 
-Designer还为您提供了使用GLSLFX文件[&#128279;](../../../interface/3d-view/glslfx-shaders/glslfx-shaders.md)为OpenGL渲染器配置自己的着色器的可能性。
+Designer还为您提供了使用GLSLFX文件](../../../interface/3d-view/glslfx-shaders/glslfx-shaders.md)为OpenGL渲染器[配置自己的着色器的可能性。
 
 >[!IMPORTANT]
 > 

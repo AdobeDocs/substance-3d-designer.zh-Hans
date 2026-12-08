@@ -1,6 +1,6 @@
 ---
-helpx_url: "https://helpx.adobe.com/cn/substance-3d-designer/interface/customizing-your-workspace.html"
-breadcrumb-title: ''
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/interface/customizing-your-workspace.html"
+breadcrumb-title: ""
 description: 了解如何在Substance 3D Designer中自定义工作区以优化工作流程和版面首选项。
 helpx_creative_field: ""
 helpx_description: Designer > Interface > Customizing your workspace
@@ -8,27 +8,25 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: 自定义工作区
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 9297416d538a70b80b8be3b2d23a3c442a79a23b
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 5dace66171739a8e00f6272f2698c3e293365bb1
 workflow-type: tm+mt
 source-wordcount: '820'
 ht-degree: 0%
-
 ---
-
 
 # 自定义工作区
 
 此页面介绍了在[Adobe Substance 3D Designer](https://www.adobe.com/cn/products/substance3d-designer.html)用户界面中排列面板，并利用其功能增强您的工作流程的方法。
 
-<table>
-<tr style="border: 0;">
-<td width="100.00%" style="border: 0;" valign="top">
-
 ## Windows菜单
 
 此菜单允许您管理Designer的主要用户界面元素。 每个选项在[此页面](../the-main-toolbar/the-main-toolbar.md)的<b>Windows</b>部分中关于主工具栏进行了介绍。 在这里，我们将提供与这个菜单相关的其他概念。
+
+<table style="border: 0">
+<tr style="border: 0;">
+<td width="70.00%" style="border: 0;" valign="top">
 
 ### 显示/隐藏视图
 
@@ -44,27 +42,31 @@ ht-degree: 0%
 * 如果空停放区&#x200B;*不可用*，则会创建一个&#x200B;*新停放区*&#x200B;以容纳新视图
 
 </td>
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="30.00%" style="border: 0;" valign="top">
 
-![Windows菜单](customizing-your-workspace.resources/windows-menu-1.png "Windows菜单")
+![Windows菜单](customizing-your-workspace.resources/windows-menu-1.png "Windows菜单"){zoomable="yes"}
 
 </td>
 </tr>
 </table>
 
-## 调整坞站大小
++++ 调整坞站大小
 
 可通过移动坞站的任何边缘来调整其大小。 其他坞站将动态调整大小以适合。
 
 ![调整坞站大小](customizing-your-workspace.resources/interface-customisation-resize.gif "调整坞站大小")
 
-## 移动坞站
++++
+
++++ 移动坞站
 
 可以使用其&#x200B;*标题栏*&#x200B;在主窗口周围移动任何停放。 根据停放的位置，停放将调整大小以适合。
 
 ![移动坞站](customizing-your-workspace.resources/interface-customisation-move.gif "移动坞站")
 
-## Tab键切换坞站
++++
+
++++ Tab键切换坞站
 
 坞站可能会栈叠成选项卡。 这对于以某种方式保存彼此相关的屏幕不动产或聚合视图非常有用。
 
@@ -72,7 +74,9 @@ ht-degree: 0%
 
 ![Tab键切换停靠台](customizing-your-workspace.resources/interface-customisation-tab.gif "Tab键切换停靠台")
 
-## 取消停靠
++++
+
++++ 取消停靠
 
 停放可以取消停放到&#x200B;*浮动窗口*&#x200B;中，该浮动窗口可以调整大小并移出主窗口，包括移出到另一个显示器。
 
@@ -81,9 +85,12 @@ ht-degree: 0%
 * 使用其&#x200B;*标题栏*&#x200B;移动停放区，然后将其&#x200B;*放在主窗口之外*，或放在主窗口的&#x200B;*不是停放区*&#x200B;的区域上。 您可以重新停放此停放，方法是：在主窗口&#x200B;*中将它移动到另一个停放*&#x200B;上，或者单击“<b>![](customizing-your-workspace.resources/dock-icons-redock.png)重新停放</b>”按钮；
 * 单击<b>![](customizing-your-workspace.resources/dock-icons-undock.png)取消停靠</b>按钮。 使用此方法取消停靠的停靠可以通过<b>![](customizing-your-workspace.resources/dock-icons-redock.png)重新停靠</b>按钮来&#x200B;*仅*&#x200B;重新停靠。
 
+
 ![取消固定](customizing-your-workspace.resources/interface-customisation-undock.gif "取消固定")
 
-## 最大化坞站
++++
+
++++ 最大化坞站
 
 可以最大化任何停放区以适合该区域或其&#x200B;*父窗口*：
 
@@ -116,7 +123,9 @@ ht-degree: 0%
 
 ![最大化坞站](customizing-your-workspace.resources/interface-customisation-maximise.gif "最大化坞站")
 
-## 固定坞站
++++
+
++++ 固定坞站
 
 固定停放区&#x200B;*可防止它与其他内容或其他视图一起填充*。
 
@@ -134,7 +143,9 @@ ht-degree: 0%
 
 ![固定坞站](customizing-your-workspace.resources/interface-customisation-pin.gif "固定坞站")
 
-## 关闭坞站
++++
+
++++ 关闭坞站
 
 通过单击其![](customizing-your-workspace.resources/dock-icons-close.png) <b>关闭</b>按钮，可以关闭任何停靠区。
 
@@ -145,3 +156,5 @@ ht-degree: 0%
 其显示状态也会重置，这意味着已关闭的停放可能为&#x200B;*重新打开*（例如3D视图），而已显示的停放可能为&#x200B;*已关闭*（例如，控制台、依赖关系管理器、插件创建的停放）。
 
 ![重置布局](customizing-your-workspace.resources/interface-customisation-reset.gif "重置布局")
+
++++

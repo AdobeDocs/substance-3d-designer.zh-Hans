@@ -1,11 +1,11 @@
 ---
 name: write-experience-league-markdown
 description: |
-  用于编写在Adobe Experience League上发布的Markdown内容的语法规则、自定义扩展和gotchas。 每当创建或编辑此存储库（或任何其他Experience League内容存储库）中的帮助/下的任何页面（标题、链接、图像、表格、注释/警告块、UICONTROL/DNL标签、视频嵌入、锚点和已知渲染缺陷）时，请使用此技能。 来源： https://experienceleague.adobe.com/zh-hans/docs/contributor/contributor-guide/writing-essentials/markdown
-source-git-commit: ed17c57a1aa9669a602d4523bdef20cd7d82db75
+  用于编写在Adobe Experience League上发布的Markdown内容的语法规则、自定义扩展和gotchas。 每当创建或编辑此存储库（或任何其他Experience League内容存储库）中的帮助/下的任何页面（标题、链接、图像、表格、注释/警告块、UICONTROL/DNL标签、视频嵌入、锚点和已知渲染缺陷）时，请使用此技能。 来源： https://experienceleague.adobe.com/en/docs/contributor/contributor-guide/writing-essentials/markdown
+source-git-commit: e704973ca22166966ce2b9036f60f7770be4dbed
 workflow-type: tm+mt
-source-wordcount: '1263'
-ht-degree: 4%
+source-wordcount: '1265'
+ht-degree: 5%
 ---
 
 # 书写Experience League标记
@@ -28,9 +28,9 @@ lint/link-check CI失败，或在实时站点上错误地渲染。
 * 用反斜杠（`\*`、`\_`等）转义文本特殊字符。
 * 标题/标题中的&#x200B;**和/或**&#x200B;必须写出(`and`)或编码为
   `&amp;` — 标题中的原始`&`可能会中断分析。
-* 用作文本（非实HTML）的&#x200B;**尖括号**&#x200B;必须经过编码：
+* 用作文本（非实HTML）的&#x200B;**尖括号**必须经过编码：
   `<placeholder>`→`&lt;placeholder&gt;`。
-* 从文字处理器粘贴的&#x200B;**智能引号**&#x200B;必须经过编码，不能保留为
+* 从文字处理器粘贴的&#x200B;**智能引号**必须经过编码，不能保留为
 文本卷形字符：左双`&#8220;`，右双`&#8221;`，
 撇号/右单`&#8217;`。
 
@@ -45,14 +45,13 @@ lint/link-check CI失败，或在实时站点上错误地渲染。
 
 ## 链接
 
-* 内部交叉引用必须是指向&#x200B;**&#x200B;**
+* 内部交叉引用必须是指向&#x200B;****
 目标`.md`文件： `[Overview](../../overview.md)`。
 * 外部引用必须是&#x200B;**绝对**&#x200B;个URL。
 * 将锚点添加到另一页的标题/范围：附加`#anchor-id`，例如，
-  `[Mesh](../../glossary/glossary.md#mesh)`.
+  `[loading 3D scenes](../../working-with-3d-scenes/working-with-3d-scenes.md#loading-a-scene)`.
 * 页面内锚点声明为标题（自动嵌套）或
-紧接在术语前面的显式`<span id="anchor-id"></span>` (HTML) / `{: #anchor-id}` (Markdown) —
-请参阅`help/glossary/glossary.md`，了解此存储库中使用的模式。
+紧接在术语前面的显式`<span id="anchor-id"></span>` (HTML) / `{: #anchor-id}` (Markdown)。
 * `TOC.md`节锚点在标题/列表后使用`{#section-id}`语法
 标签，例如`Getting started{#getting-started}`。
 
@@ -196,7 +195,7 @@ lint/link-check CI失败，或在实时站点上错误地渲染。
 
 * 内联代码：单个回退。
 * 带围栏的块：三重backticks，语法为可选语言
-突出显示（` `&#x200B;``python `、` ``&#x200B;`javascript `等）。
+突出显示（` ```python `、` ```javascript `等）。
 
 ## 注释/警告块
 

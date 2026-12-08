@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/cn/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/node-library/spline-paths-tools/spline-tools.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/node-library/spline-paths-tools/spline-tools.html"
 breadcrumb-title: ""
 description: 访问所有样条工具节点，以创建、处理和渲染图形中的样条。
 helpx_creative_field: ""
@@ -10,7 +10,7 @@ helpx_tags: ""
 title: 样条曲线工具
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: c430e734c4e1174e6e2be3d59d2eca894de84264
 workflow-type: tm+mt
 source-wordcount: '181'
 ht-degree: 1%
@@ -26,7 +26,7 @@ ht-degree: 1%
 
 >[!TIP]
 >
-> 我们建议了解[使用路径和样条曲线工具](../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/working-with-path-and-spl/working-with-path-and-spline-tools.md)以充分利用工具集。
+> 我们建议了解[使用路径和样条曲线工具](../../../../../learning-tutorials/workflows/working-with-path-and-splines/working-with-path-and-spline-tools.md)以充分利用工具集。
 
 ## 节点列表
 

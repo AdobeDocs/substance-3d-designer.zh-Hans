@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/cn/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/fx-map.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/fx-map.html"
 breadcrumb-title: ""
 description: 使用FX-Map节点将函数图形应用于用于创建程序化图案和效果的纹理。
 helpx_creative_field: ""
@@ -10,10 +10,9 @@ helpx_tags: ""
 title: FX-Map
 user-guide-description: ""
 user-guide-title: ""
-hold: true
-source-git-commit: dca782d34e74722a885501029add7863e005a53f
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
-source-wordcount: '331'
+source-wordcount: '341'
 ht-degree: 1%
 ---
 
@@ -58,7 +57,7 @@ FX-Map可以反复复制和细分输入的图像或图案，并借助参数和�
 > 建议在尝试使用FX-Map节点之前，熟悉软件的各个方面，并且不必为参数创建[数学函数](../../../../function-graphs/function-graphs.md)。
 
 
-请记住，与其他节点不同，FX-Map的大多数行为并非由参数决定，而是通过编辑其内部的FX-Map函数[&#128279;](../../../../function-graphs/fxmaps/fxmaps.md)来。
+请记住，与其他节点不同，FX-Map的大多数行为并非由参数决定，而是通过编辑其内部的FX-Map函数](../../../../function-graphs/fxmaps/fxmaps.md)来[。
 
 |  |  |
 | --- | --- |
@@ -84,11 +83,18 @@ FX-Map可以反复复制和细分输入的图像或图案，并借助参数和�
 
 ## 示例
 
-![](fx-map.resources/image2015-9-10-17-28-32.png)
+![](fx-map.resources/fxmap_example.png)
 
 ## 示例项目
 
 <table style="border: 0">
-{{sample-fx-maps-grid}}
-{{sample-fx-maps-noise}}
+{{sample-fx-maps-网格}}
+{{sample-fx-maps-噪声}}
+</table>
+
+## 示例项目
+
+<table style="border: 0">
+{{sample-fx-maps-网格}}
+{{sample-fx-maps-噪声}}
 </table>

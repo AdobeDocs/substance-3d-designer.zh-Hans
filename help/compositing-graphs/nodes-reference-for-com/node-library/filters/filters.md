@@ -1,6 +1,6 @@
 ---
-helpx_url: "https://helpx.adobe.com/cn/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/node-library/filters.html"
-breadcrumb-title: ''
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/node-library/filters.html"
+breadcrumb-title: ""
 description: 访问Substance 3D Designer中的滤镜节点，将效果、调整、变换和处理操作应用于纹理。
 helpx_creative_field: ""
 helpx_description: Designer > Substance compositing graphs > Nodes reference for Substance compositing graphs > Node library > Filters
@@ -8,15 +8,13 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: 滤镜
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 6c55ac0f1f6da5bc5683a34a4eca174f978eac64
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 26b8fdac084dab153d72a29e520f7ede751ddfd3
 workflow-type: tm+mt
-source-wordcount: '185'
+source-wordcount: '169'
 ht-degree: 1%
-
 ---
-
 
 # 滤镜
 
@@ -41,6 +39,8 @@ ht-degree: 1%
 * [变换](../../../../compositing-graphs/nodes-reference-for-com/node-library/filters/transforms/transforms.md)\
   高级（数学）2D空间变换操作。
 
->[!NOTE]
->
-> 本文档的[示例Substance合成图形](../../../../compositing-graphs/sample-compositing-graphs/sample-substance-compositing-graphs.md)部分提供了一个演示&#x200B;*自定义*&#x200B;滤镜简单设置的项目文件。
+## 自定义滤镜的示例项目
+
+<table style="border: 0">
+{{sample-filters}}
+</table>

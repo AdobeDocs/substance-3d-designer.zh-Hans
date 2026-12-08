@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/cn/substance-3d-designer/technical-issues/3d-view-issues.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/technical-issues/3d-view-issues.html"
 breadcrumb-title: ""
 description: 解决Substance 3D Designer中的3D 视图问题，包括渲染、显示和性能问题。
 helpx_creative_field: ""
@@ -10,9 +10,9 @@ helpx_tags: ""
 title: 3D 视图问题
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: 8c00de634e31b4f71866b51f65904f33d032fe70
 workflow-type: tm+mt
-source-wordcount: '1723'
+source-wordcount: '1727'
 ht-degree: 0%
 ---
 
@@ -41,18 +41,18 @@ Substance 3D Designer不使用系统的&#x200B;*独立* GPU (<b>dGPU</b>)，而�
 
 >[!WARNING]
 >
-> 请注意，集成的GPU (iGPU) *不受支持*。 您可以在[系统要求](../../getting-started/system-requirements/system-requirements.md)页面上了解更多信息。
+> 请注意，集成的GPU (iGPU) *不受支持*。 您可以在[系统要求](../../before-you-start/system-requirements/system-requirements.md)页面上了解更多信息。
 
 ## 低性能：在高多边形网格上位移
 
 ![（错误）](3d-view-issues.resources/error.svg) **问题**
 
-在使用新的3D渲染器（栅格化器和GPU 路径追踪）时，在高多边形网格上使用位移时，3D视图可能性能较低。
+使用新的3D渲染器（栅格化器和GPU路径跟踪器）时，在高多边形网格上使用位移时，3D视图可能性能较低。
 
 ![（刻度）](3d-view-issues.resources/check.svg) **建议的步骤**
 
 3D视图中提供的曲面细分技术对网格进行了细分，以便在使用位移时提供更多细节，该技术涉及准备步骤，无论实际应用的任何曲面细分如何，该步骤都会运行。
-此部分[&#128279;](../../interface/3d-view/displacement/displacement.md#per-mesh)中的提示通过禁用场景中每个`Mesh`对象的曲面细分进程来解决性能问题。
+此部分](../../interface/3d-view/displacement/displacement.md#per-mesh)中的[提示通过禁用场景中每个`Mesh`对象的曲面细分进程来解决性能问题。
 
 ## 3D对象是扁平的
 
@@ -76,7 +76,7 @@ Substance 3D Designer不使用系统的&#x200B;*独立* GPU (<b>dGPU</b>)，而�
 
 | 在3D视图中 | 在图形视图中 |
 |:--------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 使用左侧工具栏中的&#x200B;**位移弹出窗口**。<br>在[专用页面](../../interface/3d-view/displacement/displacement.md)中了解更多信息。 | 创建[输出](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/output/output.md)节点并在其属性中设置`heightScale`用法。<br>使用常量Float节点[&#128279;](../../compositing-graphs/nodes-reference-for-com/node-library/values/constant.md#floats)为此输出提供一个值，例如，*在3D 视图中重新应用图形*。 |
+| 使用左侧工具栏中的&#x200B;**位移弹出窗口**。<br>在[专用页面](../../interface/3d-view/displacement/displacement.md)中了解更多信息。 | 创建[输出](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/output/output.md)节点并在其属性中设置`heightScale`用法。<br>使用常量Float节点](../../compositing-graphs/nodes-reference-for-com/node-library/values/constant.md#floats)为此输出提供一个值，例如，*在3D 视图中重新应用图形*。[ |
 
 {style="table-layout:fixed"}
 
@@ -102,9 +102,9 @@ Substance 3D Designer不使用系统的&#x200B;*独立* GPU (<b>dGPU</b>)，而�
 
 Designer [15.0.0](../../release-notes/version-15-0/version-15-0.md)引入了我们新的内部[3D渲染器](../../interface/3d-view/3d-renderers/3d-renderers.md)，它们使用现代技术，因此不受旧版GPU支持。
 
-根据Designer的[系统要求](../../getting-started/system-requirements/system-requirements.md)，支持的GPU包括NVIDIA RTX 20系列（图例）或更高版本。
+根据Designer的[系统要求](../../before-you-start/system-requirements/system-requirements.md)，支持的GPU包括NVIDIA RTX 20系列（图例）或更高版本。
 
-通过使用“项目设置”[&#128279;](../../interface/preferences-window/project-settings/project-settings.md)中的new选项，您可以继续默认使用OpenGL渲染器：
+通过使用“项目设置”](../../interface/preferences-window/project-settings/project-settings.md)中的[new选项，您可以继续默认使用OpenGL渲染器：
 
 1. 转到编辑>首选项>项目
 2. 选择列表中的最后一个项目文件
@@ -132,7 +132,7 @@ Designer [15.0.0](../../release-notes/version-15-0/version-15-0.md)引入了我�
 
 Designer [15.0.0](../../release-notes/version-15-0/version-15-0.md)引入了我们新的内部[3D渲染器](../../interface/3d-view/3d-renderers/3d-renderers.md)，它们使用现代技术，因此不受旧版GPU支持。
 
-根据Designer的[系统要求](../../getting-started/system-requirements/system-requirements.md)，支持的GPU包括NVIDIA RTX 20系列（图例）或更高版本。
+根据Designer的[系统要求](../../before-you-start/system-requirements/system-requirements.md)，支持的GPU包括NVIDIA RTX 20系列（图例）或更高版本。
 
 在默认设置下，如果在[项目设置](../../interface/preferences-window/project-settings/project-settings.md)中将“默认渲染器”选项设置为“默认（预定义渲染器）”，则3D 视图将自动回退到OpenGL渲染器。
 
@@ -213,13 +213,13 @@ Designer [15.0.0](../../release-notes/version-15-0/version-15-0.md)引入了我�
 
 ![（刻度）](3d-view-issues.resources/check.svg) **建议的步骤**
 
-使用新渲染器（栅格化程序和GPU 路径追踪）时，“曲面细分因子”位于这些渲染器的属性中。 在3D 视图中，转到<b>渲染器>编辑设置</b>。 该属性将列在“属性”停放区中。
+使用新渲染器（栅格化器和GPU路径跟踪器）时，会在这些渲染器的属性中找到“曲面细分因子”。 在3D 视图中，转到<b>渲染器>编辑设置</b>。 该属性将列在“属性”停放区中。
 
 >[!NOTE]
 >
 > 曲面细分范围因渲染器而异：
 > 
-> * 栅格化程序/GPU 路径追踪：将全局唯一值应用于整个场景。
+> * 栅格化程序/GPU路径跟踪器：将全局唯一值应用于整个场景。
 > * OpenGL：每个材料一个值。
 > * Iray：每个网格一个值。
 
@@ -231,7 +231,7 @@ Designer [15.0.0](../../release-notes/version-15-0/version-15-0.md)引入了我�
 
 例如，刻度2和偏差–1可将x值从`[0, 1]`调整为`[-1, 1]`，即`x * 2 - 1`。
 
-Designer不应用正常比例和偏差，除非它们由3D 网格指定。 如果缺少该信息，则在[覆盖其任何材料](../../working-with-3d-scenes/overriding-scene-mat/overriding-scene-materials.md)时，控制台中会出现警告：
+Designer不应用正常比例和偏差，除非它们由3D 网格指定。 如果缺少该信息，则在[覆盖其任何材料](../../learning-tutorials/workflows/working-with-3d-scenes/overriding-scene-materials/overriding-scene-materials.md)时，控制台中会出现警告：
 
 ```
 [SceneGraph]No 'scale' or 'bias' defined on the UsdUVTexture shader '/root/material/<materialName>' (the rendering may be incorrect)
@@ -242,7 +242,7 @@ Designer不应用正常比例和偏差，除非它们由3D 网格指定。 如�
 
 对于不久前导出为USD格式的场景：使用最新版本的USD重新导出场景，其中包含必要数据。 注意与正常刻度和偏差（如果有）相关的属性，这些属性将取决于用于导出场景的软件。
 
-在[覆盖材料](../../working-with-3d-scenes/overriding-scene-mat/overriding-scene-materials.md)时，Designer会处理网格并计算与其法线、正切和二项式相关的任何缺失数据。 如果Designer的默认缩放和偏差碰巧与网格所需的缩放和偏差相匹配，则当覆盖时网格看起来将正确无误。
+在[覆盖材料](../../learning-tutorials/workflows/working-with-3d-scenes/overriding-scene-materials/overriding-scene-materials.md)时，Designer会处理网格并计算与其法线、正切和二项式相关的任何缺失数据。 如果Designer的默认缩放和偏差碰巧与网格所需的缩放和偏差相匹配，则当覆盖时网格看起来将正确无误。
 
 ## 启动3D 视图时崩溃
 
@@ -252,7 +252,7 @@ Designer在启动3D 视图、创建项目、加载项目或手动启动3D 视图
 
 ![（刻度）](3d-view-issues.resources/check.svg) **建议的步骤**
 
-首先，确保您的系统满足Designer的[系统要求](../../getting-started/system-requirements/system-requirements.md)。
+首先，确保您的系统满足Designer的[系统要求](../../before-you-start/system-requirements/system-requirements.md)。
 
 然后，更新图形驱动程序。 您可以通过以下链接找到适用于您的GPU的最新驱动程序： [NVIDIA](https://www.nvidia.com/Download/index.aspx?lang=en-us)  | [AMD](https://www.amd.com/en/support)  | [英特尔](https://downloadcenter.intel.com/product/80939/Graphics-Drivers)
 

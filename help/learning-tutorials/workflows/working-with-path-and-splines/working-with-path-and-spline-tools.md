@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/cn/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/node-library/spline-paths-tools/working-with-path-and-spline-tools.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/node-library/spline-paths-tools/working-with-path-and-spline-tools.html"
 breadcrumb-title: ""
 description: 了解如何使用路径和样条曲线工具在图形中创建程序化图案和有机形状。
 helpx_creative_field: ""
@@ -10,8 +10,7 @@ helpx_tags: ""
 title: 使用路径样条曲线工具
 user-guide-description: ""
 user-guide-title: ""
-hold: true
-source-git-commit: 6327072f1c7ba5ef620b4feacd7df766f133adff
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
 source-wordcount: '1544'
 ht-degree: 0%
@@ -34,7 +33,7 @@ ht-degree: 0%
 
 <table>
 <tr style="border: 0;">
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="70%" style="border: 0;" valign="top">
 
 ### 节点输出
 
@@ -43,7 +42,7 @@ ht-degree: 0%
 例如，右侧的图像以[路径多边形](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-polygon/paths-polygon.md)图像输出表示。
 
 </td>
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="30%" style="border: 0;" valign="top">
 
 ![路径多边形输出](working-with-path-and-spline-tools.resources/PathsPolygon_Data.jpg "路径多边形输出")
 
@@ -57,7 +56,7 @@ ht-degree: 0%
 
 <table>
 <tr style="border: 0;">
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="70%" style="border: 0;" valign="top">
 
 ### 2D 视图交互
 
@@ -66,7 +65,7 @@ ht-degree: 0%
 例如，样条生成节点，如[样条（三次）](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-cubic/spline-cubic.md)或[样条（多边形二次）](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-poly-quadratic/spline-poly-quadratic.md)允许您移动样条的控制点。 对于路径，[路径](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/quad-transform-on-path/quad-transform-on-path.md)上的四边变换在选中时具有类似的控件。
 
 </td>
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="30%" style="border: 0;" valign="top">
 
 ![2D 视图中的样条三次](working-with-path-and-spline-tools.resources/SplineCubic-Demo.gif "2D 视图中的样条三次")
 
@@ -108,7 +107,7 @@ ht-degree: 0%
 
 <table>
 <tr style="border: 0;">
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="60%" style="border: 0;" valign="top">
 
 ### 路径预览节点
 
@@ -118,7 +117,7 @@ ht-degree: 0%
 单独的路径在预览中具有唯一的颜色，以便轻松地区分每个路径。
 
 </td>
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="40%" style="border: 0;" valign="top">
 
 ![路径预览节点](working-with-path-and-spline-tools.resources/paths_preview_node.png "路径预览节点")
 

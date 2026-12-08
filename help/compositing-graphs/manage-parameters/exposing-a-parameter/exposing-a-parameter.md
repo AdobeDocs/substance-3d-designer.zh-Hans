@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/cn/substance-3d-designer/substance-compositing-graphs/manage-parameters/exposing-a-parameter.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/manage-parameters/exposing-a-parameter.html"
 breadcrumb-title: ""
 description: 了解如何Substance 3D Designer合成图形中的参数，以使材料可自定义并可重复使用。
 helpx_creative_field: ""
@@ -10,7 +10,7 @@ helpx_tags: ""
 title: 公开参数
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: 6fd5e0c050832186f4395b8b2e99b252b47d6c4b
 workflow-type: tm+mt
 source-wordcount: '2267'
 ht-degree: 4%
@@ -20,7 +20,7 @@ ht-degree: 4%
 
 公开参数是最强大的工具之一，并且是向其他应用程序（如Substance 3D Painter、Substance 3D Sampler以及适用于Maya和3DS Max的Substance集成）开放图形的关键。
 
-本页介绍了开始公开所需的所有概念。 建议[先了解图形实例是什么](../../../compositing-graphs/creating-compositing-gra/graph-instances-sub-gra/graph-instances-sub-graphs.md)，然后再继续此页面。 另外，您还应该了解[Publish与导出的区别，以及所涉及的文件类型。](../../../getting-started/overview/overview.md)
+本页介绍了开始公开所需的所有概念。 建议[先了解图形实例是什么](../../../compositing-graphs/creating-compositing-gra/graph-instances-sub-gra/graph-instances-sub-graphs.md)，然后再继续此页面。 另外，您还应该了解[Publish与导出的区别，以及所涉及的文件类型。](../../../before-you-start/overview/overview.md)
 
 ![简化公开参数](exposing-a-parameter.resources/parameters-5.png "简化公开参数")
 
@@ -102,7 +102,7 @@ ht-degree: 4%
 | --- | --- |
 | [渐变曲线](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/gradient-map/gradient-map.md)，[曲线编辑器](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/curve/curve.md)，[字体](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/text/text.md)，[色阶直方图](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/levels/levels.md) | 需要小部件，这些小部件不可用于用户创建的参数。 |
 
-另一个重要限制与[静态参数](../../../glossary/glossary.md)有关。 这些无法在[发布的Substance 3D资源(SBSAR)](../../publishing-asset-files/publishing-substance-3d-asset-files-sbsar.md)中更改。
+另一个重要限制与[静态参数](../../../learning-tutorials/essentials/glossary/glossary.md#s)有关。 这些无法在[发布的Substance 3D资源(SBSAR)](../../publishing-asset-files/publishing-substance-3d-asset-files-sbsar.md)中更改。
 
 静态参数（相对于动态参数）在图形&#x200B;*完成*&#x200B;后&#x200B;*无法进行动态编辑*，即经过处理以便快速高效地运行其算法。 每次&#x200B;*编辑*&#x200B;或&#x200B;*发布*&#x200B;图形时，都会在Designer中执行烹饪操作。
 

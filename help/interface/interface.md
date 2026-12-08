@@ -1,6 +1,6 @@
 ---
-helpx_url: "https://helpx.adobe.com/cn/substance-3d-designer/interface.html"
-breadcrumb-title: ''
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/interface.html"
+breadcrumb-title: ""
 description: 了解Substance 3D Designer工作区界面，包括视图、面板和自定义选项。
 helpx_creative_field: ""
 helpx_description: Designer > Workspace
@@ -8,15 +8,13 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: 工作区
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 65a0ec6dc38e7595406c0c531be72ad1670dfb86
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 68f4e265ed6bfff47965698b9cee1dfe444bc5b6
 workflow-type: tm+mt
-source-wordcount: '504'
+source-wordcount: '528'
 ht-degree: 1%
-
 ---
-
 
 # 工作区
 
@@ -24,35 +22,7 @@ ht-degree: 1%
 
 Designer的默认停放布局如下：
 
-![Substance 3D Designer主窗口](interface.resources/interface-overview.jpg "Substance 3D Designer主窗口")
-
-<table>
-<tr style="border: 0;">
-<td style="border: 0;" valign="top">
-
-<b>1</b>主菜单和工具栏
-
-<b>2</b>资源管理器
-
-<b>3</b>图形视图
-
-</td>
-<td style="border: 0;" valign="top">
-
-<b>4</b>属性
-
-<b>5</b> 2D视图
-
-</td>
-<td style="border: 0;" valign="top">
-
-<b>6</b>个3D视图
-
-<b>7</b>库
-
-</td>
-</tr>
-</table>
+![Substance 3D Designer主窗口](interface.resources/interface-main-window.jpg "Substance 3D Designer主窗口")
 
 >[!NOTE]
 >
@@ -60,7 +30,7 @@ Designer的默认停放布局如下：
 > 
 > Designer从OS *获取用户界面元素*&#x200B;的特定比例。 因此，对用户界面缩放比例的任何调整都应在操作系统的显示设置中完成。
 > 
-> 为确保在Designer中正确应用显示设置，请在更改这些设置后&#x200B;*注销您的OS用户会话*&#x200B;并重新登录。
+> 对于Windows系统：为了确保在Designer中正确应用显示设置，请&#x200B;*注销*&#x200B;您的操作系统用户会话，然后在更改这些设置后重新登录。
 
 <table>
 <tr style="border: 0;">
@@ -68,12 +38,12 @@ Designer的默认停放布局如下：
 
 ## 主菜单和工具栏
 
-主工具栏可让您访问额外的菜单，如[首选项窗口](../interface/preferences-window/preferences-window.md)，并且有几个按钮可用于快速创建新的Substance图形和包。
+主工具栏可让您访问额外的菜单，如[首选项窗口](../interface/preferences-window/preferences-window.md)，并且有几个按钮可用于快速创建新的图形和包。
 
 </td>
 <td style="border: 0;" valign="top">
 
-![主菜单和工具栏](interface.resources/mainmenu-1.png "主菜单和工具栏")
+![主菜单和工具栏](interface.resources/interface-main-toolbar.png "主菜单和工具栏")
 
 </td>
 </tr>
@@ -85,38 +55,100 @@ Designer的默认停放布局如下：
 * <b>Windows：</b>用于隐藏或显示任何窗口（某些窗口默认处于隐藏状态），并将窗口布局重置回默认设置。
 * <b>帮助： </b>提供对额外信息和在线资源的访问，例如Substance学院或此文档网站。
 
+## 主菜单和工具栏
+
+![主菜单和工具栏](interface.resources/interface-main-toolbar.png "主菜单和工具栏")
+
+主工具栏是多个功能、设置和信息的访问点，例如[首选项](../interface/preferences-window/preferences-window.md)。
+
+它还提供了一些基本功能的按钮：
+* 创建新的图形
+* 加载包
+* 保存所有包
+* 使用下拉历史记录堆叠撤消和重做操作
+
+>[!NOTE]
+>
+>在&#x200B;**macOS**&#x200B;上，主菜单被移至macOS菜单栏。
+
+<table style="border: 0; table-layout: fixed">
+<tr style="border: 0;">
+<td width="50%" style="border: 0;" valign="top">
+
 ## 资源管理器
 
-[资源管理器窗口](the-explorer-window/the-explorer-window.md)是与任何类型的文件和资源交互的主要方式。 它提供了比主工具栏中的“文件”菜单更多的选项。这是开始和结束每个工作会话的位置。
+![资源管理器](interface.resources/interface-explorer.png "资源管理器"){zoomable="yes"}
 
-![资源管理器](interface.resources/explorer-4.png "资源管理器")
+资源管理器窗口是管理[包](../before-you-start/overview/what-is-a-3d-file/what-is-a-substance-3d-file.md)及其[资源](../resources/resources.md)的主要方式。 这是开始和结束每个工作会话的位置。
 
-## 图形视图
+[了解详情→](the-explorer-window/the-explorer-window.md)
 
-[图形视图停放](../interface/the-graph-view/the-graph-view.md)是Substance 3D Designer中最重要的窗口。 它显示Designer中可用的任何类型图形的节点网络（[Substance图形](../compositing-graphs/substance-compositing-graphs.md)、[Substance函数图形](../function-graphs/function-graphs.md)、[FX-Map图形](../function-graphs/fxmaps/fxmaps.md)），并允许您构建和编辑这些图形。
-
-![图形视图](interface.resources/graph-6.png "图形视图")
-
-## 属性
-
-[属性停放区](properties/properties.md)是最具技术性的窗口。 它始终与上下文相关，并且将显示可更改选定资源或节点行为的滑块、下拉菜单和其他元素。
-
-![属性](interface.resources/properties-15.jpg "属性")
-
-## 2D 视图
-
-[2D视图](../interface/2d-view/2d-view.md)是最简单的预览工具。 它与图形紧密配合使用：双击图形视图中的任何节点将在2D视图中显示可视化结果。
-
-![2D视图](interface.resources/2d-view-1.jpg "2D视图")
-
-## 3D 视图
-
-[3D视图](../interface/3d-view/3d-view.md)是最交互式、最高级的预览窗口。 与2D视图不同，它使用许多不同的输出映射来渲染完整的材质。 这意味着您将看到所有显示的通道，如“基色”、“正常”和“粗糙度”。
-
-![3D视图](interface.resources/3dview-3.jpg "3D视图")
+</td>
+<td width="50%" style="border: 0;" valign="top">
 
 ## 库
 
-默认情况下，[通过库程序坞](../interface/the-library/the-library.md)，可访问Designer库中包含的所有内容，以及[自定义内容](../interface/the-library/managing-custom-content/managing-custom-content-and-filters.md)。
+![库](interface.resources/interface-library.png "库"){zoomable="yes"}
 
-![库](interface.resources/library-3.jpg "库")
+通过库停靠，可以默认访问Designer库中包含的所有内容以及您的[自定义内容](../interface/the-library/managing-custom-content/managing-custom-content-and-filters.md)。
+
+[了解详情→](the-library/the-library.md)
+
+</td>
+</tr>
+</table>
+
+
+## 图形视图
+
+图形视图停放是Substance 3D Designer中最重要的窗口。 它显示Designer中可用的任何类型图形的节点网络（[Substance图形](../compositing-graphs/substance-compositing-graphs.md)、[Substance函数图形](../function-graphs/function-graphs.md)、[FX-Map图形](../function-graphs/fxmaps/fxmaps.md)），并允许您生成和编辑这些节点。
+
+[了解详情→](the-graph-view/the-graph-view.md)
+
+![图形视图](interface.resources/interface-graph-view.png "图形视图")
+
+<table style="border: 0; table-layout: fixed">
+<tr style="border: 0;">
+<td width="50%" style="border: 0;" valign="top">
+
+## 2D 视图
+
+该2D 视图是用于查看视口输出和位图资源的节点。 它提供了多种视图模式和检查工具。
+
+[了解详情→](2d-view/2d-view.md)
+
+![2D 视图](interface.resources/interface-2d-view.png "2D 视图"){zoomable="yes"}
+
+</td>
+<td width="50%" style="border: 0;" valign="top">
+
+## 3D 视图
+
+3D视图提供了用于预览材料的3D 场景可视化，其中包含适用于不同光照条件的可替换环境。 展示我们内部的3D渲染器。
+
+[了解详情→](3d-view/3d-view.md)
+
+![3D 视图](interface.resources/interface-3d-view.png "3D 视图"){zoomable="yes"}
+
+</td>
+</tr>
+</table>
+
+<table style="border: 0">
+<tr style="border: 0;">
+<td width="70%" style="border: 0;" valign="top">
+
+## 属性
+
+“属性”停放是一个上下文相关的属性列表，其中包含可调整的参数和原始数据，用于在资源管理器、图形视图和3D视图中检查和编辑内容的属性。
+
+[了解详情→](properties/properties.md)
+
+</td>
+<td width="30%" style="border: 0;" valign="top">
+
+![属性](interface.resources/interface-properties.png "属性"){zoomable="yes"}
+
+</td>
+</tr>
+</table>

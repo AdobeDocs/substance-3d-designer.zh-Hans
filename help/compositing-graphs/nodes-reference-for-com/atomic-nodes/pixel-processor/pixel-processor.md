@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/cn/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/pixel-processor.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/pixel-processor.html"
 breadcrumb-title: ""
 description: 使用自定义像素处理器来处理高级纹理操作，可以使用“表达式”节点处理各个像素。
 helpx_creative_field: ""
@@ -10,8 +10,7 @@ helpx_tags: ""
 title: 像素处理器
 user-guide-description: ""
 user-guide-title: ""
-hold: true
-source-git-commit: dca782d34e74722a885501029add7863e005a53f
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
 source-wordcount: '359'
 ht-degree: 1%
@@ -89,5 +88,5 @@ ht-degree: 1%
 {{sample-pixel-processor}}
 {{sample-pixel-processor-convolution}}
 {{sample-pixel-processor-loop}}
-{{sample-functions-in-sbs-graphs}}
+{{sample-functions-in-sbs-图形}}
 </table>

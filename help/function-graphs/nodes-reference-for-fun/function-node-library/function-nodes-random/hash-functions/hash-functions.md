@@ -1,35 +1,33 @@
 ---
-helpx_url: "https://helpx.adobe.com/cn/substance-3d-designer/function-graphs/nodes-reference-for-function-graphs/function-node-library/function-nodes-random/hash-functions.html"
-breadcrumb-title: ''
-description: 在函数图中使用散列函数根据输入坐标生成确定性随机值。
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/function-graphs/nodes-reference-for-function-graphs/function-node-library/function-nodes-random/hash-functions.html"
+breadcrumb-title: ""
+description: 在函数图形中使用散列函数根据输入坐标生成确定性随机值。
 helpx_creative_field: ""
 helpx_description: Designer > Function graphs > Nodes reference for function graphs > Function node library > Random > Hash
 helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: Hash函数
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 81c39001686736d41614fd59247d53e6d8438def
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 12f97d696789296c9e85fc19a5926e72fc405fbf
 workflow-type: tm+mt
-source-wordcount: '154'
-ht-degree: 1%
-
+source-wordcount: '156'
+ht-degree: 2%
 ---
-
 
 # Hash函数
 
 <table>
 <tr style="border: 0;">
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="30%" style="border: 0;" valign="top">
 
 ![哈希节点：图标](hash-functions.resources/hash-icon.png "哈希节点：图标"){width="200px"}
 
 <b>In：</b>函数>随机
 
 </td>
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="70%" style="border: 0;" valign="top">
 
 ## 描述
 
@@ -45,7 +43,7 @@ ht-degree: 1%
 
 可用的版本及其输入类型和输出类型：
 
-<table>
+<table style="border: 0">
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
@@ -72,20 +70,21 @@ ht-degree: 1%
 
 ## 输入连接器
 
-|  |  |
-| --- | --- |
-| <b>输入</b> | 用作计算伪随机输出的种子值。 |
+| 名称 | 描述 |
+| :-- | :-- |
+| **输入** | 用作计算伪随机输出的种子值。 |
 
 ## 示例
 
-<table>
+<table style="border: 0; table-layout: fixed">
 <tr style="border: 0;">
-<td style="border: 0;" valign="top">
+<td width="50%" style="border: 0;" valign="top">
 
 ![哈希14示例](hash-functions.resources/hash14-example.png "哈希14示例"){zoomable="yes"}
 
 </td>
-<td style="border: 0;" valign="top">
+<td width="50%" style="border: 0;" valign="top">
+
 
 ![哈希32示例](hash-functions.resources/hash32-example.png "哈希32示例"){zoomable="yes"}
 

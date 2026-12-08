@@ -1,24 +1,24 @@
 ---
 title: 圆环体
 description: Designer >Substance合成图形>Substance合成图形的节点参考>节点库>SDF 函数>基元>圆环
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: 12f97d696789296c9e85fc19a5926e72fc405fbf
 workflow-type: tm+mt
-source-wordcount: '158'
-ht-degree: 2%
+source-wordcount: '160'
+ht-degree: 3%
 ---
 
 # 圆环体
 
 <table>
 <tr style="border: 0;">
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="30%" style="border: 0;" valign="top">
 
 ![环面图标](./3d-sdf-torus.png "环面")
 
-<b>In：</b>SDF 函数>基元
+**In：** SDF 函数>基元
 
 </td>
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="70%" style="border: 0;" valign="top">
 
 ## 描述
 
@@ -28,17 +28,15 @@ ht-degree: 2%
 </tr>
 </table>
 
-<a name='inputs'></a>
-
 >[!INFO]
 > 
-> 要了解有关涉及SDF 函数的概念和工作流的更多信息，请转到专用页面： [使用SDF 函数](../../working-with-sdf-functions.md)
+> 要了解有关涉及SDF 函数的概念和工作流的更多信息，请转到专用页面： [使用SDF 函数](../../../../../../learning-tutorials/workflows/working-with-sdf-functions/working-with-sdf-functions.md)
 
 ## 输入
 
-|  |  |
+| 名称 | 描述 |
 | :--- | :--- |
-| <b>大半径</b> *Float* | 小圆盘沿其扫掠以形成环面的圆半径。<br><br><i>默认值： 0.5</i> |
-| <b>次径</b> *Float* | 沿主圆扫掠的圆的半径形成环面。<br><br><i>默认值： 0.2</i> |
-| <b>中心位置</b> *Float3* | 环面的世界空间位置。<br><br><i>默认值： (0， 0， 0)</i> |
-| <b>P</b> *Float3* | 变换的世界空间位置。 使用此输入可使用<b>偏移P</b>和<b>旋转P</b>节点来应用其他变换。<br><br><i>默认：未变换的世界空间位置。</i> |
+| **Radius主要** *Float* | 小圆盘沿其扫掠以形成环面的圆半径。<br><br><i>默认值： 0.5</i> |
+| **次半径** *Float* | 沿主圆扫掠的圆的半径形成环面。<br><br><i>默认值： 0.2</i> |
+| **中心位置** *Float3* | 环面的世界空间位置。<br><br><i>默认值： (0， 0， 0)</i> |
+| **P** *Float3* | 变换的世界空间位置。 使用此输入可使用<b>偏移P</b>和<b>旋转P</b>节点来应用其他变换。<br><br><i>默认：未变换的世界空间位置。</i> |

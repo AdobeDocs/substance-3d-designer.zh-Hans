@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/cn/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/levels.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/levels.html"
 breadcrumb-title: ""
 description: 使用“色阶”节点可调整纹理的亮度、对比度和色调范围，以进行颜色校正和增强。
 helpx_creative_field: ""
@@ -10,10 +10,9 @@ helpx_tags: ""
 title: 色阶
 user-guide-description: ""
 user-guide-title: ""
-hold: true
-source-git-commit: dca782d34e74722a885501029add7863e005a53f
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
-source-wordcount: '552'
+source-wordcount: '551'
 ht-degree: 3%
 ---
 
@@ -58,14 +57,14 @@ ht-degree: 3%
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
-突出显示的黄色按钮用于切换直方图（顶部）值滑块（底部）之间的界面
+使用带框架的按钮可切换直方图（顶部）值滑块（底部）之间的界面。
 
 </td>
 <td width="66.67%" style="border: 0;" valign="top">
 
-![](levels.resources/levels-2-1.png)
+![](levels.resources/button_hist.png)
 
-![](levels.resources/levels-1-1.png)
+![](levels.resources/button_sliders.png)
 
 </td>
 </tr>
@@ -88,7 +87,7 @@ ht-degree: 3%
 
 在“特定参数”标题栏中，您可以找到一些按钮，以访问直方图的便捷功能：
 
-![级别节点快速操作](levels.resources/levels-2.png "级别节点快速操作")
+![级别节点快速操作](levels.resources/specific_params.png "级别节点快速操作")
 
 <b>1 — 反转：</b>交换“Level out low”和“输出高光色阶”参数的值。
 
@@ -100,7 +99,7 @@ ht-degree: 3%
 
 直方图编辑器旨在进行可视、快速调整，其中并不真正需要精确值，并且公开参数也不重要。 通常，这是使用色阶的最为快捷简便的方式。
 
-![](levels.resources/levels-histo.gif)
+![](levels.resources/histogram_usage.gif)
 
 根据输入类型（“颜色”或“灰度”），您可以使用“直方图”上方的下拉菜单选择要修改的通道。
 

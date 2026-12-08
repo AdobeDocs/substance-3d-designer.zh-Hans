@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/cn/substance-3d-designer/getting-started/system-requirements.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/getting-started/system-requirements.html"
 breadcrumb-title: ""
 description: 查看Substance 3D Designer的系统要求，确保您的计算机满足必要的规格。
 helpx_creative_field: ""
@@ -10,8 +10,7 @@ helpx_tags: ""
 title: 系统要求
 user-guide-description: ""
 user-guide-title: ""
-hold: true
-source-git-commit: 9463bc7f8ff0056e1c1b958251f69a70873b2885
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
 source-wordcount: '873'
 ht-degree: 0%
@@ -58,7 +57,7 @@ ht-degree: 0%
 
 * 为了在舒适的条件下工作，我们建议使用分辨率大于1 Mega像素且宽于1280像素的显示器。
 * 许多Substance应用程序依靠OpenSSL 1.1.1来与RHEL8/9兼容。 对于具有较新OpenSSL版本的系统，您需要手动提供它。
-* 为了在&#x200B;**macOS 10.15 Catalina**&#x200B;上运行，仅对&#x200B;*个版本&#x200B;**2019.x**&#x200B;及更高版本进行了公证。*
+* 为了在&#x200B;**macOS 10.15 Catalina**&#x200B;上运行，仅对&#x200B;*个版本&#x200B;**2019.x**及更高版本进行了公证。*
 * 如果OpenGL 3.3上下文可用，则可以&#x200B;**远程桌面**&#x200B;连接。 它将在&#x200B;**Nvidia Quadro**&#x200B;上工作，但在Nvidia GeForce上工作&#x200B;*而不是*，因为它仅提供OpenGL 1.4上下文。 如果这是一个问题，我们建议使用替代解决方案，例如&#x200B;**VNC/Teamviewer**。
 * **Steam**&#x200B;版本用户应&#x200B;*禁用* Designer的&#x200B;**Steam叠加**，因为它可能会在活动时导致性能问题。
 
@@ -75,7 +74,7 @@ ht-degree: 0%
 >
 > **TDR（仅限Windows）**
 >
-> 在GPU上执行繁重的计算时（例如，渲染复杂图形、3D视图渲染、从3D视图中导出场景等），为获得最佳整体稳定性，强烈建议确保&#x200B;**超时检测和恢复(TDR)**&#x200B;值与我们文档的[本页](https://experienceleague.adobe.com/zh-hans/docs/substance-3d-painter/using/technical-support/technical-issues/gpu-issues/gpu-drivers-crash-with-long-computations-tdr-crash)中的建议相匹配。
+> 在GPU上执行繁重的计算时（例如，渲染复杂图形、3D视图渲染、从3D视图中导出场景等），为获得最佳整体稳定性，强烈建议确保&#x200B;**超时检测和恢复(TDR)**&#x200B;值与我们文档的[本页](https://experienceleague.adobe.com/en/docs/substance-3d-painter/using/technical-support/technical-issues/gpu-issues/gpu-drivers-crash-with-long-computations-tdr-crash)中的建议相匹配。
 
 ## 不支持的配置
 
@@ -105,7 +104,7 @@ ht-degree: 0%
 
 下表列出了运行无问题的应用程序所需的最低GPU驱动程序版本。 此列表可能会随新版本发布而发生更改。
 
-要下载新驱动程序，请参阅： [GPU具有过时的驱动程序](https://experienceleague.adobe.com/zh-hans/docs/substance-3d-painter/using/technical-support/technical-issues/gpu-issues/gpu-has-outdated-drivers)。
+要下载新驱动程序，请参阅： [GPU具有过时的驱动程序](https://experienceleague.adobe.com/en/docs/substance-3d-painter/using/technical-support/technical-issues/gpu-issues/gpu-has-outdated-drivers)。
 
 | 操作系统 | NVIDIA | AMD | Intel |
 | --- | --- | --- | --- |
@@ -122,7 +121,7 @@ ht-degree: 0%
 
 **DXR**&#x200B;需要以下最低配置：
 
-* **Windows 10**&#x200B;版本1809，有关详细信息，请参阅[此页面](https://experienceleague.adobe.com/zh-hans/docs/substance-3d/bakers/features/gpu-raytracing)
+* **Windows 10**&#x200B;版本1809，有关详细信息，请参阅[此页面](https://experienceleague.adobe.com/en/docs/substance-3d/bakers/features/gpu-raytracing)
 * **具有Pascal体系结构的GPU** (Nvidia GeForce 10XX)
 
 >[!TIP]
@@ -131,7 +130,7 @@ ht-degree: 0%
 
 ## 使用平板电脑
 
-**Windows**&#x200B;上的Tablet用户应应用以下页面中描述的设置以获得最可靠的体验： [配置笔和平板电脑](https://experienceleague.adobe.com/zh-hans/docs/substance-3d-painter/using/technical-support/configuring-pens-and-tablets)。
+**Windows**&#x200B;上的Tablet用户应应用以下页面中描述的设置以获得最可靠的体验： [配置笔和平板电脑](https://experienceleague.adobe.com/en/docs/substance-3d-painter/using/technical-support/configuring-pens-and-tablets)。
 
 ## 语言
 

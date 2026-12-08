@@ -1,35 +1,40 @@
 ---
-source-git-commit: ed17c57a1aa9669a602d4523bdef20cd7d82db75
+source-git-commit: cf20f309f28927258bf28a9cef3123650eb55c4a
 workflow-type: tm+mt
-source-wordcount: '638'
+source-wordcount: '795'
 ht-degree: 0%
 ---
 # AGENTS.md
 
-此文件为AI代理和代码助理（GitHub Copilot、Claude等）提供指导 处理此存储库中的代码时。
+此文件是AI代理和代码助理资料库指南的共享源。
 
-&#x200B;# Substance 3D Designer文档
+## Substance 3D Designer文档
 
-此存储库包含Substance 3D Designer的文档。 没有应用程序代码、生成步骤或测试套件 — 存储库&#x200B;*是*&#x200B;内容，在Markdown中编写并在[Adobe Experience League](https://experienceleague.adobe.com/docs/substance3d-designer.html?lang=en)上发布。
+此存储库包含在Markdown中编写并发布在[Adobe Experience League](https://experienceleague.adobe.com/docs/substance3d-designer.html?lang=en)上的Substance 3D Designer文档。 没有应用程序构建步骤。 内容旁边包含小型Python创作实用程序及其单元测试。
 
-&#x200B;# 存储库结构
+## 存储库结构
 
-* `help/` — 所有文档内容，按目录进行组织。
-* `help/guide/TOC.md` — 目录。 每个条目都是指向页面的Markdown文件的相对链接（根位于`/help/...`）。 `TOC.md`还包含页树元数据（`user-guide-title`、`breadcrumb-title`、`nudge`、节锚点，如`{#section-id}`）。
-* `help/assets/` — 旧版共享图像文件夹。 页面特定的媒体现在位于每页面的`<md-file-name>.resources/`同级文件夹中（请参阅下面的“文件夹/目录约定”）；只有少数未由任何页面引用的剩余图像仍然位于此处。 将新图像放入使用页面的`.resources`文件夹，而不是此处。
-* `help/glossary/glossary.md` — 单个大型术语表页面，按字母顺序排列，使用锚点范围(`<span id="term"></span>`)进行组织，用于通过`#term`片段进行交联。
+* `help/` — 文档页面、可重用的包含和媒体。
+* `help/guide/TOC.md` — 目录。 页面条目使用存储库根目录相对链接(`/help/...`)；分组条目可以是带有节锚点的纯标签。 `TOC.md`还带有页树元数据(`user-guide-title`、`breadcrumb-title`、`nudge`)。
+* `help/assets/` — 共享资源，包括图标和模板以及旧版图像。 将新的特定于页面的媒体放入使用页面的`.resources`文件夹，而不是此处；保留共享资源及其引用。
+* `help/learning-tutorials/essentials/glossary/glossary.md` — 词汇表，使用字母标题锚点（如`#a`和`#m`）按字母顺序排列。
+* `help/_includes/snippets.md` — 可重复使用的片段，包括用`{{sample-<slug>}}`引用的示例目录行。
 * `metadata.md` — 存储库级别的前台内容（云/解决方案/产品ID、`git-repo`等） 每`TOC.md`继承一次。 仅对存储库范围的元数据更改进行编辑；页面特定的元数据属于页面自己的头条。
 * `redirects.csv`、`linkcheckexclude.json`、`markdownlint_custom.json`、`pipeline.opts` — 发布pipeline配置（重定向、链接检查异常、lint规则覆盖、管道选项）。
+* `.agents/skills/` — 针对Experience League标记页面和节点引用页面的存储库本地创作技能。
+* `scripts/generate-sample.py` - Python实用程序，用于添加或替换示例片段、插入其目录引用并将其下载内容和插图复制到目录的resources文件夹中。
+* `tests/test_generate_sample.py` — 样本生成器的单元测试。
 * `fix-image-names.py` — 一次性实用程序，使用括号后缀重命名`help/assets`个图像（例如，`foo(1).png`→`foo_1.png`），并重写每个Markdown引用以匹配。 不是任何常规工作流程的一部分；仅在此类文件名再次出现时手动运行。
 
 ## 文件夹/目录约定
 
-对于`help/guide/TOC.md`中的每个条目：
-* `help/`下有一个对应的文件夹，与目录遵循相同的嵌套。
-* 该文件夹包含一个Markdown文件，该文件名为页面标题的kebab-case版本。
-* 如果页面已定制了媒体（图像、GIF、视频），则它位于名为`<md-file-name>.resources`的同级子文件夹中。
+遵循现有部分的文件夹布局，而不是从目录标签导出路径。 某些现有目录使用缩短名称或历史名称，而某些页面直接位于节文件夹中。
 
-添加或移动页面时，请同时更新`TOC.md`和文件夹布局，它们必须保持同步。
+* 新建独立页面通常使用`<page-name>/<page-name>.md`，名称为kebab大小写。
+* 节点引用页使用更严格的按节点文件夹约定，如下所述。
+* 特定于页面的媒体（图像、GIF、视频）位于`<md-file-name>.resources/`中的Markdown文件旁边。
+
+添加或移动可导航页面时，请同时更新`help/guide/TOC.md`和受影响的内部链接。 可重用的包含不是导航页。 更改现有已发布页面的路径时检查`redirects.csv`。
 
 ## 节点引用页
 
@@ -37,7 +42,7 @@ ht-degree: 0%
 
 ## 页面前页
 
-常规内容页面使用前端内容块，例如：
+保留现有页面的正文，除非该任务需要更改元数据。 较新的页面只能使用`title`和`description`；许多常规内容页面保留此旧块：
 
 ```yaml
 ---
@@ -57,20 +62,23 @@ user-guide-title: ""
 
 保持`description`准确而简洁 — 它用于SEO/搜索片段。
 
-&#x200B;# 内容创作规则
+## 内容创作规则
 
 * 英语是真理的来源；所有其他语言都从它平移。
 * 指向其他文档页面的所有链接都必须是&#x200B;**相对**&#x200B;链接；指向外部资源的所有链接都必须是&#x200B;**绝对**&#x200B;链接。
-* 使用Experience League的自定义扩展/gotcha在GitHub风格的Markdown中编写内容，记录在[此处](https://experienceleague.adobe.com/zh-hans/docs/contributor/contributor-guide/writing-essentials/markdown)。 具体内容请使用`write-experience-league-markdown`技能（如果存在）。
+* 使用Experience League的自定义扩展/gotcha在GitHub风格的Markdown中编写内容，记录在[此处](https://experienceleague.adobe.com/en/docs/contributor/contributor-guide/writing-essentials/markdown)。 在编辑`help/`下的页面之前，请先阅读`.agents/skills/write-experience-league-markdown/SKILL.md`；此外，请阅读`.agents/skills/generate-node-documentation/SKILL.md`以了解节点引用更改。
 * 每个提交的更改都会通过CI中的自动Lint检查和链接验证（请参阅下文） — 在假定应用了规则或链接需要修复之前，请检查`markdownlint_custom.json`和`linkcheckexclude.json`。
 
-&#x200B;# 验证/CI
+## 验证/CI
 
-* `.github/workflows/validate-articles.yml`在PR上运行并推送到`main`（并通过`retest`个PR注释），调用共享的`Adobe-Enterprise-Docs/workflows`可重用工作流以链接Markdown并验证链接。 此存储库中没有本地等效脚本 — CI是通过/失败的实际来源。
+* `.github/workflows/validate-articles.yml`在面向`main`的PR上运行，推送到`main`，手动发送和包含`retest`的PR注释，调用共享的`Adobe-Enterprise-Docs/workflows`可重用工作流来链接Markdown并验证链接。 此存储库中没有用于发布验证的本地等效脚本 — CI是这些检查的真值来源。
+* 对于示例生成器的更改，请从存储库根目录运行`python3 -m unittest discover -s tests -p 'test_generate_sample.py'`。 生成器及其测试需要PyYAML (`import yaml`)；没有依赖关系清单。 这些测试与文章验证工作流程是分开的。
 * `.github/workflows/mirror.yml`在推送时将`main`镜像到公共存储库；它是基础结构，而不是内容更改需要触及的内容。
 * `markdownlint_custom.json`扩展共享的`markdownlint.json`规则集并禁用多个与Experience League的自定义标记扩展（例如内联HTML、非标准强调）冲突的规则(MD005、MD007、MD018、MD032、MD033、MD034、MD037、MD040)。 不要“修复”内容以满足这些已禁用的规则。
 * `linkcheckexclude.json`将链接检查器应跳过的链接模式（当前为`example.com`/`example-end.com`）列入白名单。
 
-&#x200B;# 工作惯例
+## 工作惯例
 
 * 这是包含大量发行说明的文档 — 发行说明位于`help/release-notes/`下，每个版本有一个文件夹（例如，`version-16-0`），以及`all-changes`和`old-versions`聚合页面。 添加新版本时，请按照现有版本文件夹作为模板进行操作。
+* 若要使用该实用程序添加示例，请运行`python3 scripts/generate-sample.py <sample.yml>`。 YAML需要非空字符串字段`Title`、`File` （`.sbs`或`.zip`）、`Description`、`Illustration` （`.png`、`.jpg`或`.jpeg`）和`Minimum version` (`<int>.<int>.<int>`)。 资源路径是相对于YAML文件解析的。 在替换现有样本或资源之前，实用程序会提示。
+* 保持`help/_includes/snippets.md`中的示例定义、`help/learning-tutorials/all-samples/all-samples.md`中的引用及其`all-samples.resources/`目录中的资源同步。 保留`<!-- sample-item -->`插入标记。
