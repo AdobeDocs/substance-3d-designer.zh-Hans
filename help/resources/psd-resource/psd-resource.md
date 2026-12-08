@@ -1,10 +1,9 @@
 ---
-hold: true
 title: 导入Photoshop文件
 description: Designer >资源>导入Photoshop文件
-source-git-commit: 2b17a030b82d3a96f02aa4c0c1bef76c6526df65
+source-git-commit: 9df21860b983579a237f73a2de3cf3cec43f02e5
 workflow-type: tm+mt
-source-wordcount: '641'
+source-wordcount: '640'
 ht-degree: 0%
 ---
 
@@ -14,14 +13,14 @@ ht-degree: 0%
 <tr style="border: 0;">
 <td width="15%" style="border: 0;" valign="top">
 
-<img src="psd-resource.resources/psd-filetype-icon.png" alt="Adobe Illustrator文件图标">
+![Photoshop文件图标](psd-resource.resources/psd-filetype-icon.png){width="128"}
 
 </td>
 <td width="85%" style="border: 0;" valign="top">
 
 Designer支持将Adobe Photoshop文件(`.psd`)的画布和图层提取到[位图资源](../../resources/bitmap-resource/bitmap-resource.md)中。
 
-[图层](https://helpx.adobe.com/cn/photoshop/desktop/create-manage-layers/get-started-layers/layers-overview.html)是Photoshop文件中图稿的单个组件。 每个图层都被提取到一个单独的位图资源中。
+[图层](https://helpx.adobe.com/photoshop/desktop/create-manage-layers/get-started-layers/layers-overview.html)是Photoshop文件中图稿的单个组件。 每个图层都被提取到一个单独的位图资源中。
 
 </td>
 </tr>

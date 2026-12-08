@@ -1,10 +1,9 @@
 ---
-hold: true
 title: 导入Illustrator文件
 description: Designer >资源>导入Illustrator文件
-source-git-commit: 2b17a030b82d3a96f02aa4c0c1bef76c6526df65
+source-git-commit: 9df21860b983579a237f73a2de3cf3cec43f02e5
 workflow-type: tm+mt
-source-wordcount: '604'
+source-wordcount: '603'
 ht-degree: 0%
 ---
 
@@ -14,14 +13,14 @@ ht-degree: 0%
 <tr style="border: 0;">
 <td width="15%" style="border: 0;" valign="top">
 
-<img src="ai-artboard-resource.resources/ai-filetype-icon.png" alt="Adobe Illustrator文件图标">
+![Illustrator文件图标](ai-artboard-resource.resources/ai-filetype-icon.png){width="128"}
 
 </td>
 <td width="85%" style="border: 0;" valign="top">
 
 Designer支持将Adobe Illustrator文件(`.ai`)的画板提取到[位图资源](../../resources/bitmap-resource/bitmap-resource.md)中。
 
-[画板](https://helpx.adobe.com/cn/illustrator/desktop/create-manage-artboards/add-edit-artboards/introduction-to-artboards.html)是Illustrator文件中的各个画布。 每个画板都被提取到一个单独的位图资源中。
+[画板](https://helpx.adobe.com/illustrator/desktop/create-manage-artboards/add-edit-artboards/introduction-to-artboards.html)是Illustrator文件中的各个画布。 每个画板都被提取到一个单独的位图资源中。
 
 </td>
 </tr>
