@@ -88,7 +88,7 @@ ht-degree: 0%
 - [X]了解如何在不面向公众或包含在ToC中的情况下实时测试页面：
   - 页面：将`hold: true`添加到首页
   - ToC：在ToC项目上添加`{hide-from-toc}`标记
-- [X]浏览示例列表的筛选选项：微型网站？ （[示例](https://experienceleague.adobe.com/en/tools/campaign-error-codes)）
+- [X]浏览示例列表的筛选选项：微型网站？ （[示例](https://experienceleague.adobe.com/zh-hans/tools/campaign-error-codes)）
   - 评估是否有应用程序内库
 - [ ]自动生成示例项
   - [ ]从文件收录元数据(JSON、YAML、...) —>使用SBS信息(使用图形属性+元数据（如果存在）)

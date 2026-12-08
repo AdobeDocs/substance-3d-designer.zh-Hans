@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/substance-3d-designer/interface/preferences-window/project-settings.html"
+helpx_url: "https://helpx.adobe.com/cn/substance-3d-designer/interface/preferences-window/project-settings.html"
 breadcrumb-title: ""
 description: 在Substance 3D Designer首选项中配置项目设置以自定义默认项目行为。
 helpx_creative_field: ""
@@ -95,8 +95,8 @@ Substance 3D Designer允许您为每个项目&#x200B;*创建首选项*，并在�
 | <b>默认资源名称</b> | 此设置允许您设置将用于输出图像文件的默认&#x200B;**命名模板**。 此处也可以使用[烘焙窗口](../../../bakers/bakers.md)中可用的别名(即，*$(网格)*、*$（面包名称）*、*$(udim)*、*$（自定义）*)<br><br>*默认值： $(网格)\_$（面包名称）* |
 | <b>默认预设</b> | 打开[烘焙窗口](../../../bakers/bakers.md)时，您可以使用此选项指向预设&#x200B;*JSON*&#x200B;文件，使其&#x200B;**已配置**&#x200B;特定Baker和设置。 根据您的需要设置此文件后，可以从烘焙窗口中将其导出&#x200B;<br><br>*默认值：无* |
 | <b>名称筛选模式</b> | 用于匹配低多边形和高多边形场景对象的场景对象名称：<ul data-preserve-html="true"> <li data-preserve-html="true">几何名称：使用网格几何对象的名称</li> <li data-preserve-html="true">父级名称（旧版）：使用网格几何对象的父级名称（与Designer 14.1及更低版本中的名称相同）</li> </ul>*默认：几何名称* |
-| <b>资源名称宏</b> | 除了&#x200B;*$(bakername)*&#x200B;别名之外，您还可以对[每个Baker](https://experienceleague.adobe.com/en/docs/substance-3d/bakers/bakers-settings/bakers-settings)使用自己的字符串。  在任何Baker的输出图像名称中使用&#x200B;***$（自定义）***&#x200B;别名时，该别名将被替换为与列表中该Baker匹配的字符串。 如果与Baker对应的列表单元格留空，则&#x200B;*$（自定义）*&#x200B;别名将&#x200B;*不*&#x200B;被此Baker替换。示例：分配给“来自网格的弯曲图”Baker的“c-网格”值将自动将&#x200B;*t\_mymesh\_&#x200B;**$（自定义）***重命名为&#x200B;*t\_mymesh\_&#x200B;**c-网格***，以获得弯曲来自网格Baker *仅&#x200B;*<br><br>*的输出默认： None* |
-| <b>子网格名称筛选器</b> | 在[Baker](../../../bakers/bakers.md)中使用&#x200B;**按名称匹配**&#x200B;选项时，如果定义&#x200B;**后缀**&#x200B;之前的网格部分名称&#x200B;*相同*，则这些部分的低清版本和高清版本将&#x200B;*匹配*。 此设置允许您设置自己的后缀以适应您的特定工作流程。 网格的匹配部分可能会使烘焙操作中光线忽略不需要的几何形状。示例： *body.fbx*&#x200B;网格中的&#x200B;*body-torso&#x200B;**\_low***&#x200B;对象将与&#x200B;*body\_high.fbx，* *中的* body-torso **\_high***对象匹配*&#x200B;如果这些网格中存在这些对象&#x200B;*。**默认： \_low (低模网格) / \_high (高模网格)*同样，对于**&#x200B;背面&#x200B;**可*选择性地忽略*包含&#x200B;**&#x200B;忽略后台**选项<br><br>*&#x200B;默认： \_ignorebf *<br><br>*&#x200B;注意：* Ignore Backface和Low/高模网格后缀可以*按任何顺序*组合[的网格部分（例如，*body-torso\_low\_ignorebf*），其名称包含定义的&#x200B;**后缀**](https://experienceleague.adobe.com/en/docs/substance-3d/bakers/bakers-settings/bakers-settings) |
+| <b>资源名称宏</b> | 除了&#x200B;*$(bakername)*&#x200B;别名之外，您还可以对[每个Baker](https://experienceleague.adobe.com/zh-hans/docs/substance-3d/bakers/bakers-settings/bakers-settings)使用自己的字符串。  在任何Baker的输出图像名称中使用&#x200B;***$（自定义）***&#x200B;别名时，该别名将被替换为与列表中该Baker匹配的字符串。 如果与Baker对应的列表单元格留空，则&#x200B;*$（自定义）*&#x200B;别名将&#x200B;*不*&#x200B;被此Baker替换。示例：分配给“来自网格的弯曲图”Baker的“c-网格”值将自动将&#x200B;*t\_mymesh\_&#x200B;**$（自定义）***重命名为&#x200B;*t\_mymesh\_&#x200B;**c-网格***，以获得弯曲来自网格Baker *仅&#x200B;*<br><br>*的输出默认： None* |
+| <b>子网格名称筛选器</b> | 在[Baker](../../../bakers/bakers.md)中使用&#x200B;**按名称匹配**&#x200B;选项时，如果定义&#x200B;**后缀**&#x200B;之前的网格部分名称&#x200B;*相同*，则这些部分的低清版本和高清版本将&#x200B;*匹配*。 此设置允许您设置自己的后缀以适应您的特定工作流程。 网格的匹配部分可能会使烘焙操作中光线忽略不需要的几何形状。示例： *body.fbx*&#x200B;网格中的&#x200B;*body-torso&#x200B;**\_low***&#x200B;对象将与&#x200B;*body\_high.fbx，* *中的* body-torso **\_high***对象匹配*&#x200B;如果这些网格中存在这些对象&#x200B;*。**默认： \_low (低模网格) / \_high (高模网格)*同样，对于**&#x200B;背面&#x200B;**可*选择性地忽略*包含&#x200B;**&#x200B;忽略后台**选项<br><br>*&#x200B;默认： \_ignorebf *<br><br>*&#x200B;注意：* Ignore Backface和Low/高模网格后缀可以*按任何顺序*组合[的网格部分（例如，*body-torso\_low\_ignorebf*），其名称包含定义的&#x200B;**后缀**](https://experienceleague.adobe.com/zh-hans/docs/substance-3d/bakers/bakers-settings/bakers-settings) |
 
 ### 色彩管理
 

@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/substance-3d-designer/interface/the-main-toolbar.html"
+helpx_url: "https://helpx.adobe.com/cn/substance-3d-designer/interface/the-main-toolbar.html"
 breadcrumb-title: ""
 description: 了解Substance 3D Designer中的主工具栏，以访问工作流程的常用工具和命令。
 helpx_creative_field: ""
@@ -112,8 +112,8 @@ Designer主窗口顶部的主工具栏分为两部分：主菜单和快速访问
 | **登录/注销** \* | 用于登录/注销Adobe帐户。 |
 | **主屏幕** | 显示[主屏幕](../../interface/home-screen/home-screen.md)对话框。 |
 | **新增功能** | 显示一个屏幕，其中突出显示添加到Designer最新版本中的功能 |
-| **欢迎屏幕** \* | 显示一个屏幕，引导新用户了解Designer的用途及其在[Substance 3D生态系统](https://helpx.adobe.com/substance-3d.html)中的位置 |
+| **欢迎屏幕** \* | 显示一个屏幕，引导新用户了解Designer的用途及其在[Substance 3D生态系统](https://helpx.adobe.com/cn/substance-3d.html)中的位置 |
 | **合作伙伴** | 允许您访问Designer中我们的合作伙伴针对第三方集成的免责声明和声明。 |
 | **关于Substance 3D Designer** | 显示有关应用程序及其组件的信息，如版本号。 |
 
-\*：这些选项仅在通过[Adobe Creative Cloud桌面版](https://creativecloud.adobe.com/en/apps/download/creative-cloud)安装的Designer版本中可用，该版本需要[Substance 3D订阅](https://www.adobe.com/creativecloud/plans.html?amp%3Bplan=individual#filter=3dar)。
+\*：这些选项仅在通过[Adobe Creative Cloud桌面版](https://creativecloud.adobe.com/en/apps/download/creative-cloud)安装的Designer版本中可用，该版本需要[Substance 3D订阅](https://www.adobe.com/cn/creativecloud/plans.html?amp%3Bplan=individual#filter=3dar)。

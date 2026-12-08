@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/substance-3d-designer/interface/3d-view/material-properties.html"
+helpx_url: "https://helpx.adobe.com/cn/substance-3d-designer/interface/3d-view/material-properties.html"
 breadcrumb-title: ""
 description: 在3D视图中配置材料属性，以预览和调整Substance材料在3D对象上的显示方式。
 helpx_creative_field: ""
@@ -205,7 +205,7 @@ Adobe Standard Material(ASM)模型是在Designer 11.2中引入的，并且是Des
 虽然Designer已移至OpenPBR作为新的默认模型，但仍包含ASM，并且其属性也处于共享状态
 在栅格器、GPU路径跟踪器和OpenGL [3D渲染器](../3d-renderers/3d-renderers.md)之间。
 
-[此处](https://experienceleague.adobe.com/en/docs/substance-3d/general-knowledge/asm/adobe-standard-material)记录了该模型。
+[此处](https://experienceleague.adobe.com/zh-hans/docs/substance-3d/general-knowledge/asm/adobe-standard-material)记录了该模型。
 
 <a name="usdpreviewsurface"></a>
 

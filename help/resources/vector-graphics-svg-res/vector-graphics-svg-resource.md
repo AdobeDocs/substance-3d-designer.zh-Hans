@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/substance-3d-designer/resources/vector-graphics-svg-resource.html"
+helpx_url: "https://helpx.adobe.com/cn/substance-3d-designer/resources/vector-graphics-svg-resource.html"
 breadcrumb-title: ""
 description: 在Substance 3D Designer中导入SVG矢量图形并将其用作资源，以创建程序化材料。
 helpx_creative_field: ""
@@ -74,7 +74,7 @@ Substance 3D Designer通过矢量图形格式（可缩放矢量图形）支持�
 
 ### Adobe Illustrator
 
-如果您注意以下选项，[Adobe Illustrator](https://www.adobe.com/products/illustrator.html)允许对您的SVG导出进行最大程度的控制。
+如果您注意以下选项，[Adobe Illustrator](https://www.adobe.com/cn/products/illustrator.html)允许对您的SVG导出进行最大程度的控制。
 
 * **另存为**，*不是*“导出为”！
 * **描边**&#x200B;不受良好支持，请使用`Object > Path > Outline Stroke`以可靠地显示它们。
