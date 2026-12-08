@@ -58,7 +58,7 @@ ht-degree: 2%
 ## 曲面细分
 
 曲面细分涉及通过在其段上添加网格来细分单个脸部顶点，然后连接
-所有顶点的中心是新顶点，因此1个脸部将变为**6**。
+所有顶点的中心是新顶点，因此1个脸部将变为&#x200B;**6**。
 
 该参数定义应递归细分脸部的次数。
 
@@ -96,7 +96,7 @@ Height值或纹理。
 ### 光栅器/GPU路径跟踪器
 
 使用 <img src="../3d-view.resources/3d-view-scene-toolbar-render-settings.png" width="22" /> **渲染器设置**
- 按钮，然后在“Properties”（属性）停靠区中，转到**“Render settings”（渲染设置）>“Diagnostic mode”（诊断模式）**，然后选择&#x200B;**线框
+ 按钮，然后在“Properties”（属性）停靠区中，转到&#x200B;**“Render settings”（渲染设置）>“Diagnostic mode”（诊断模式）**，然后选择&#x200B;**线框
  (世界空间)**&#x200B;选项。
 
 ### OpenGL

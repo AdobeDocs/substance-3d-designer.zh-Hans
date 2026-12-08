@@ -66,7 +66,7 @@ ht-degree: 0%
 
 +++ 导航大头针
 
-您可以使用带有<b>F2键</b>的<b>导航大头针</b>跳转到图形的关键部分。 查看[下面的[图形项](#graph-items)。](../../interface/the-graph-view/graph-items/graph-items.md)
+您可以使用带有<b>F2键</b>的<b>导航大头针</b>跳转到图形的关键部分。 查看[&#128279;](../../interface/the-graph-view/graph-items/graph-items.md)下面的[图形项](#graph-items)。
 
 ![在图形视图中使用导航大头针](the-graph-view.resources/navigating-pins.gif "在图形视图中使用导航大头针"){width="512px" zoomable="yes"}
 
@@ -279,8 +279,8 @@ ht-degree: 0%
 | **将信息复制到剪贴板** | 将节点的唯一标识符(UID)复制到剪贴板。 |
 | **公开参数** | 显示此节点的[公开节点参数](../../compositing-graphs/manage-parameters/exposing-a-parameter/exposing-a-parameter.md)对话框。 |
 | **创建** | 为该节点的每个输入和/或输出创建输入和/或输出节点。<br><br>可用于[图形实例](../../compositing-graphs/creating-compositing-gra/graph-instances-sub-gra/graph-instances-sub-graphs.md)节点。 |
-| **打开引用** | 将此图形](../../compositing-graphs/creating-compositing-gra/graph-instances-sub-gra/graph-instances-sub-graphs.md)引用的[加载为单独的图形视图选项卡。<br><br>可用于[图形实例](../../compositing-graphs/creating-compositing-gra/graph-instances-sub-gra/graph-instances-sub-graphs.md)节点。 |
-| **在上下文中打开引用** | 在当前图形的上下文中将此图形](../../compositing-graphs/creating-compositing-gra/graph-instances-sub-gra/graph-instances-sub-graphs.md)引用的图形视图[加载为现有选项卡中的痕迹导航。在[首选项](../../interface/preferences-window/preferences-window.md)中选中&#x200B;**启用上下文编辑**&#x200B;后，<br><br>可用于[图形实例](../../compositing-graphs/creating-compositing-gra/graph-instances-sub-gra/graph-instances-sub-graphs.md)节点。 |
+| **打开引用** | 将此图形[&#128279;](../../compositing-graphs/creating-compositing-gra/graph-instances-sub-gra/graph-instances-sub-graphs.md)引用的加载为单独的图形视图选项卡。<br><br>可用于[图形实例](../../compositing-graphs/creating-compositing-gra/graph-instances-sub-gra/graph-instances-sub-graphs.md)节点。 |
+| **在上下文中打开引用** | 在当前图形的上下文中将此图形[&#128279;](../../compositing-graphs/creating-compositing-gra/graph-instances-sub-gra/graph-instances-sub-graphs.md)引用的图形视图加载为现有选项卡中的痕迹导航。在[首选项](../../interface/preferences-window/preferences-window.md)中选中&#x200B;**启用上下文编辑**&#x200B;后，<br><br>可用于[图形实例](../../compositing-graphs/creating-compositing-gra/graph-instances-sub-gra/graph-instances-sub-graphs.md)节点。 |
 | **从所选内容创建图形** | 将所选节点复制到新图形中。 |
 | **复制选区** | 将所选节点、连接和参数值复制到剪贴板。 |
 | **删除选区** | 删除所选节点。 |
