@@ -1,24 +1,24 @@
 ---
 title: 设置颜色
 description: 设置SDF材料的base color。
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: 12f97d696789296c9e85fc19a5926e72fc405fbf
 workflow-type: tm+mt
-source-wordcount: '89'
-ht-degree: 2%
+source-wordcount: '91'
+ht-degree: 4%
 ---
 
 # 设置颜色
 
 <table>
 <tr style="border: 0;">
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="30%" style="border: 0;" valign="top">
 
 ![设置颜色图标](set-color.png "设置颜色")
 
-<b>In：</b> 3D函数>材料
+**In：** 3D函数>材料
 
 </td>
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="70%" style="border: 0;" valign="top">
 
 ## 描述
 
@@ -32,14 +32,14 @@ ht-degree: 2%
 
 >[!INFO]
 > 
-> 要了解有关涉及SDF 函数的概念和工作流的更多信息，请转到专用页面： [使用SDF 函数](../../working-with-sdf-functions.md)
+> 要了解有关涉及SDF 函数的概念和工作流的更多信息，请转到专用页面： [使用SDF 函数](../../../../../../learning-tutorials/workflows/working-with-sdf-functions/working-with-sdf-functions.md)
 
 ## 输入
 
-|                            |                                  |
+| 名称 | 描述 |
 |----------------------------|----------------------------------|
-| <b>SDF场景</b> *Float* | 输入SDF场景。 |
-| <b>Base color</b> *Float3* | 要设置的base color值。 |
+| **SDF场景** *Float* | 输入SDF场景。 |
+| **Base color** *Float3* | 要设置的base color值。 |
 
 
 

@@ -10,7 +10,7 @@ helpx_tags: ""
 title: 版本 14.0
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: 6fd5e0c050832186f4395b8b2e99b252b47d6c4b
 workflow-type: tm+mt
 source-wordcount: '1626'
 ht-degree: 0%
@@ -129,11 +129,11 @@ ht-degree: 0%
 
 ## 生活质量改善
 
-* 在处理大型项目时，<b>性能</b>和<b>响应性</b>得到了改进。 例如，删除节点的速度最多可提高75倍。 对于引用了多次相同位图的图形，[烹饪](../../glossary/glossary.md)的时间也减少了。
-* <b>继承的参数</b>：当参数为[继承](../../glossary/glossary.md)时，我们不再显示默认值，而是显示继承的值，以便您了解当前使用的值。 在[此文档专用页面](../../compositing-graphs/inheritance-compositing/inheritance-in-substance-compositing-graphs.md)中了解有关继承的更多信息。
+* 在处理大型项目时，<b>性能</b>和<b>响应性</b>得到了改进。 例如，删除节点的速度最多可提高75倍。 对于引用了多次相同位图的图形，[烹饪](../../learning-tutorials/essentials/glossary/glossary.md#c)的时间也减少了。
+* <b>继承的参数</b>：当参数为[继承](../../learning-tutorials/essentials/glossary/glossary.md#i)时，我们不再显示默认值，而是显示继承的值，以便您了解当前使用的值。 在[此文档专用页面](../../compositing-graphs/inheritance-compositing/inheritance-in-substance-compositing-graphs.md)中了解有关继承的更多信息。
 * macOS上的<b>触控板支持</b>已彻底改良，更加自然，并与其他软件保持一致。 为了在所有操作系统间实现更流畅、更一致的移动图形视图到超出[节点](../../interface/the-graph-view/the-graph-view.md)的边界，也进行了重新思考。
 
-* <b>2D 视图： </b>在[2D 视图](../../interface/2d-view/2d-view.md)中启用拼贴显示时，现在即使不是原始拼贴上的像素，也可以获取值：这有助于更好地检查[取样](../../glossary/glossary.md)以及拼贴之间的值过渡。
+* <b>2D 视图： </b>在[2D 视图](../../interface/2d-view/2d-view.md)中启用拼贴显示时，现在即使不是原始拼贴上的像素，也可以获取值：这有助于更好地检查[取样](../../learning-tutorials/essentials/glossary/glossary.md#t)以及拼贴之间的值过渡。
 
 ![2d视图](version-14-0.resources/2dview.gif){width="320px" zoomable="yes"}
 
@@ -170,7 +170,7 @@ ht-degree: 0%
 
 请注意，这些更新会产生两大后果：
 
-* <b>Linux要求</b>已更改，Designer现在要求RHEL版本8或9（不再支持CentOS）。 在[系统要求](../../getting-started/system-requirements/system-requirements.md)页面中可以找到所有详细信息。
+* <b>Linux要求</b>已更改，Designer现在要求RHEL版本8或9（不再支持CentOS）。 在[系统要求](../../before-you-start/system-requirements/system-requirements.md)页面中可以找到所有详细信息。
 * <b>Designer的增效工具必须</b>更新，因为某些功能在Qt6中已弃用。 您将在[社区论坛](https://community.adobe.com/t5/substance-3d-designer-discussions/plugins-required-updates-in-designer-14-0/td-p/14768559)中找到更新插件所需的全部信息。
 
 ## 发行说明

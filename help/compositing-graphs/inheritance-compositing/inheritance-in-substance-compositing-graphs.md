@@ -10,25 +10,21 @@ helpx_tags: ""
 title: Substance 图形中的继承
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: 8822ab86999c970650785988f1fb7464fba9ae21
 workflow-type: tm+mt
-source-wordcount: '1681'
-ht-degree: 0%
+source-wordcount: '1668'
+ht-degree: 1%
 ---
 
 # Substance 图形中的继承
 
 此页面介绍如何在[Substance 3D Designer](https://www.adobe.com/cn/products/substance3d-designer.html)内的[Substance图形](../../compositing-graphs/substance-compositing-graphs.md)中应用继承，以及它对图形输出的影响。
 
-![继承的方法](inheritance-in-substance-compositing-graphs.resources/inheritance-overview-1.jpg "继承的方法"){width="1400px"}
+![继承的方法](inheritance-in-substance-compositing-graphs.resources/inheritance-overview-1.png "继承的方法"){zoomable="yes"}
 
 ## 概述
 
 图形中的所有节点都可以&#x200B;*继承*&#x200B;源中某些参数的值。 继承意味着更改源中的值将在继承该源的所有节点上&#x200B;*执行该更改*。 这是Substance 3D Designer生成参数化资源的能力所依据的基本概念之一。
-
->[!NOTE]
->
-> 在本文档的[示例图形](../../compositing-graphs/sample-compositing-graphs/sample-substance-compositing-graphs.md)部分中提供了演示继承的带批注的项目文件。
 
 ### 继承方法
 
@@ -36,7 +32,7 @@ ht-degree: 0%
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
-![“绝对”继承方法的图标](inheritance-in-substance-compositing-graphs.resources/ds-inheritance-absolute.png "“绝对”继承方法的图标"){width="128px"}
+![“绝对”继承方法的图标](inheritance-in-substance-compositing-graphs.resources/ds-inheritance-absolute.png "“绝对”继承方法的图标"){width="128"}
 
 <b>绝对</b>
 
@@ -45,7 +41,7 @@ ht-degree: 0%
 </td>
 <td style="border: 0;" valign="top">
 
-![“相对于输入”继承方法的图标](inheritance-in-substance-compositing-graphs.resources/ds-inheritance-relative-to-input.png "“相对于输入”继承方法的图标"){width="128px"}
+![“相对于输入”继承方法的图标](inheritance-in-substance-compositing-graphs.resources/ds-inheritance-relative-to-input.png "“相对于输入”继承方法的图标"){width="128"}
 
 <b>相对于输入</b>
 
@@ -54,7 +50,7 @@ ht-degree: 0%
 </td>
 <td style="border: 0;" valign="top">
 
-![“相对于父代”继承方法的图标](inheritance-in-substance-compositing-graphs.resources/ds-inheritance-relative-to-parent.png "“相对于父代”继承方法的图标"){width="128px"}
+![“相对于父代”继承方法的图标](inheritance-in-substance-compositing-graphs.resources/ds-inheritance-relative-to-parent.png "“相对于父代”继承方法的图标"){width="128"}
 
 <b>相对于父代</b>
 
@@ -64,7 +60,7 @@ ht-degree: 0%
 </tr>
 </table>
 
-![继承方法演示](inheritance-in-substance-compositing-graphs.resources/inheritance-overview.gif "继承方法演示")
+![继承方法演示](inheritance-in-substance-compositing-graphs.resources/inheritance-overview.gif "继承方法演示"){zoomable="yes"}
 
 对节点的[基参数](../../compositing-graphs/graph-parameters/graph-parameters.md)应用继承方法，该参数是所有节点都具有的、控制其行为的&#x200B;*基本方面*&#x200B;的公共参数集。 这些参数包括：
 
@@ -128,7 +124,7 @@ ht-degree: 0%
 >[!WARNING]
 >
 > 在将包发布到Substance 3D资源文件(SBSAR)时，父子关系是&#x200B;*按原样应用*。 这意味着将任何参数设置为&#x200B;*Absolute*&#x200B;继承方法将&#x200B;*将该参数锁定*，使其在发布资源中保持当前值。\
-> 尽管这对于[位图](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/bitmap/bitmap.md)节点或[优化目的](../../best-practices/performance-optimization/performance-optimization-guidelines.md)是必需的，例如，我们&#x200B;*强烈*&#x200B;建议在图形中工作时，使用&#x200B;*“相对于……”*&#x200B;继承方法，除非这样做有&#x200B;*清晰、深思熟虑的目的*。
+> 尽管这对于[位图](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/bitmap/bitmap.md)节点或[优化目的](../../learning-tutorials/essentials/best-practices/performance-optimization/performance-optimization-guidelines.md)是必需的，例如，我们&#x200B;*强烈*&#x200B;建议在图形中工作时，使用&#x200B;*“相对于……”*&#x200B;继承方法，除非这样做有&#x200B;*清晰、深思熟虑的目的*。
 
 ### IN-CONTEXT EDIT
 
@@ -144,7 +140,7 @@ ht-degree: 0%
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
-![“相对于输入”继承方法的图标](inheritance-in-substance-compositing-graphs.resources/ds-inheritance-relative-to-input.png "“相对于输入”继承方法的图标"){width="128px"}
+![“相对于输入”继承方法的图标](inheritance-in-substance-compositing-graphs.resources/ds-inheritance-relative-to-input.png "“相对于输入”继承方法的图标"){width="128"}
 
 <b>相对于输入</b>
 
@@ -153,7 +149,7 @@ ht-degree: 0%
 </td>
 <td style="border: 0;" valign="top">
 
-![“相对于父代”继承方法的图标](inheritance-in-substance-compositing-graphs.resources/ds-inheritance-relative-to-parent.png "“相对于父代”继承方法的图标"){width="128px"}
+![“相对于父代”继承方法的图标](inheritance-in-substance-compositing-graphs.resources/ds-inheritance-relative-to-parent.png "“相对于父代”继承方法的图标"){width="128"}
 
 <b>相对于父代</b>
 
@@ -172,24 +168,26 @@ ht-degree: 0%
 
 <table>
 <tr style="border: 0;">
-<td style="border: 0;" valign="top">
+<td width="60%" style="border: 0;" valign="top">
 
 <table>
 <tr style="border: 0;">
-<td style="border: 0;" valign="top">
+<td width="25%" style="border: 0;" valign="top">
 
-![主输入颜色/灰度](inheritance-in-substance-compositing-graphs.resources/inheritance-primary-input-both.png){width="48px"}
-
-</td>
-<td style="border: 0;" valign="top">
-
-![主输入颜色](inheritance-in-substance-compositing-graphs.resources/inheritance-primary-input-color.png){width="48px"}
+![主输入颜色/灰度](inheritance-in-substance-compositing-graphs.resources/inheritance-primary-input-both.png){width="64"}
 
 </td>
-<td style="border: 0;" valign="top">
+<td width="25%" style="border: 0;" valign="top">
 
-![主输入灰度](inheritance-in-substance-compositing-graphs.resources/inheritance-primary-input-grayscale.png){width="48px"}
+![主输入颜色](inheritance-in-substance-compositing-graphs.resources/inheritance-primary-input-color.png){width="64"}
 
+</td>
+<td width="25%" style="border: 0;" valign="top">
+
+![主输入灰度](inheritance-in-substance-compositing-graphs.resources/inheritance-primary-input-grayscale.png){width="64"}
+
+</td>
+<td width="25%" style="border: 0;" valign="top">
 </td>
 </tr>
 </table>
@@ -197,9 +195,9 @@ ht-degree: 0%
 通过在该[输入](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/input-color/input-color.md)图形上单击&#x200B;**人民币**，然后在上下文菜单中选择&#x200B;**设置为主要输入**&#x200B;选项，可以将其中一个输入设置为&#x200B;**主要输入**。
 
 </td>
-<td style="border: 0;" valign="top">
+<td width="40%" style="border: 0;" valign="top">
 
-![输入连接器类型](inheritance-in-substance-compositing-graphs.resources/inheritance-primary-input.jpg "输入连接器类型")
+![输入连接器类型](inheritance-in-substance-compositing-graphs.resources/inheritance-primary-input.png "输入连接器类型"){zoomable="yes"}
 
 </td>
 </tr>
@@ -216,51 +214,43 @@ ht-degree: 0%
 以下是一些涵盖不同继承案例的示例，以及以下行为者中设置的继承方法的相互作用（从上到下）：
 
 1. Application
-1. 主机图形
-1. 主机图形中的实例化
-1. 子图形 — 即实例化引用的图形
-1. 子图形中的节点
+2. 主机图形
+3. 主机图形中的实例化
+4. 子图形 — 即实例化引用的图形
+5. 子图形中的节点
 
 为演员设置的&#x200B;*继承方法*&#x200B;正上方以橙色显示。 *继承*&#x200B;到其源的流显示有橙色线。
 
 字母表示基本参数的&#x200B;*个单独集*，应有助于跟踪哪个操作者继承了哪些数据。
 
-<table>
-<tr style="border: 0;">
-<td style="border: 0;" valign="top">
++++ 示例A
 
-**示例A**
+![继承关系图A](inheritance-in-substance-compositing-graphs.resources/inheritance-schematic-a.png "继承关系图A"){zoomable="yes" align="center" width="60%"}
 
-![继承关系图A](inheritance-in-substance-compositing-graphs.resources/inheritance-schematic-a.png "继承关系图A"){zoomable="yes"}
++++
 
-</td>
-<td style="border: 0;" valign="top">
++++ 示例B
 
-**示例B**
+![继承关系图B](inheritance-in-substance-compositing-graphs.resources/inheritance-schematic-b.png "继承关系图B"){zoomable="yes" align="center" width="60%"}
 
-![继承关系图B](inheritance-in-substance-compositing-graphs.resources/inheritance-schematic-b.png "继承关系图B"){zoomable="yes"}
++++
 
-</td>
-</tr>
-</table>
++++ 示例C
 
-<table>
-<tr style="border: 0;">
-<td style="border: 0;" valign="top">
+![继承关系图C](inheritance-in-substance-compositing-graphs.resources/inheritance-schematic-c.png "继承关系图C"){zoomable="yes" align="center" width="60%"}
 
-**示例C**
++++
 
-![继承关系图C](inheritance-in-substance-compositing-graphs.resources/inheritance-schematic-c.png "继承关系图C"){zoomable="yes"}
++++ 示例D
 
-</td>
-<td style="border: 0;" valign="top">
+![继承关系图D](inheritance-in-substance-compositing-graphs.resources/inheritance-schematic-d.png "继承关系图D"){zoomable="yes" align="center" width="60%"}
 
-**示例D**
++++
 
-![继承关系图D](inheritance-in-substance-compositing-graphs.resources/inheritance-schematic-d.png "继承关系图D"){zoomable="yes"}
+## 样本项目
 
-</td>
-</tr>
+<table style="border: 0">
+{{sample-inheritance}}
 </table>
 
 ## 解决继承问题
@@ -293,6 +283,6 @@ ht-degree: 0%
 
 [混合](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/blend/blend.md)节点非常容易受此影响，因为它经常使用。 其<b>Background</b>输入是其主要输入。
 
-![输出大小继承](inheritance-in-substance-compositing-graphs.resources/inheritance-blend.jpg "输出大小继承"){width="512px"}
+![输出大小继承](inheritance-in-substance-compositing-graphs.resources/inheritance-blend.png "输出大小继承"){width="512px" zoomable="yes"}
 
 您需要注意混合两个输入的顺序：您希望在图形中保留的分辨率和精度的输入应连接到“背景”输入（如果所需的混合模式使其成为可能）。 如果不是，则可能需要调整混合节点的Base参数及其继承方法以进行补偿。

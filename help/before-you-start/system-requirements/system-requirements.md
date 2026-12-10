@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/cn/substance-3d-designer/getting-started/system-requirements.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/getting-started/system-requirements.html"
 breadcrumb-title: ""
 description: 查看Substance 3D Designer的系统要求，确保您的计算机满足必要的规格。
 helpx_creative_field: ""
@@ -10,8 +10,7 @@ helpx_tags: ""
 title: 系统要求
 user-guide-description: ""
 user-guide-title: ""
-hold: true
-source-git-commit: 9463bc7f8ff0056e1c1b958251f69a70873b2885
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
 source-wordcount: '873'
 ht-degree: 0%

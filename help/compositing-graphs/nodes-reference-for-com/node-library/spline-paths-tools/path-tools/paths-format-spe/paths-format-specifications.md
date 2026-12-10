@@ -1,6 +1,6 @@
 ---
 helpx_url: "https://helpx.adobe.com/cn/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/node-library/spline-paths-tools/path-tools/paths-format-specifications.html"
-breadcrumb-title: ''
+breadcrumb-title: ""
 description: 了解路径和样条节点使用的路径格式规范和数据结构。
 helpx_creative_field: ""
 helpx_description: Designer > Substance compositing graphs > Nodes reference for Substance compositing graphs > Node library > Spline  Path Tools > Path Tools > Paths Format Specifications
@@ -8,15 +8,13 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: 路径格式规范
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: f9ae596767e754b5c0f62ed6bdb6f16dd33bb799
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 7226507e2d8cca84ec61fb479e77ad998e3d27d9
 workflow-type: tm+mt
 source-wordcount: '2491'
 ht-degree: 0%
-
 ---
-
 
 # 路径格式规范
 
@@ -30,7 +28,7 @@ ht-degree: 0%
 
 本节介绍<b>路径文档</b>（或图像）如何编码：
 
-路径文档是路径列表，每个路径都描述以<b>32位浮点颜色纹理</b>编码的段列表。
+“路径”文档是路径列表，其中每个路径都描述以<b>32位浮点颜色纹理</b>编码的段列表。
 
 纹理被拆分为“顶部”(*$pos.y &lt; 0.5*)和“底部”(*$pos.y > 0.5*)部分。
 
@@ -49,7 +47,7 @@ ht-degree: 0%
 >
 > 路径数据需要32位的精度，使用较低的位深度会产生错误的结果。
 > 
-> 因此，请确保将生成路径数据的节点的“输出格式”参数设置为“HDR高精度(32F)”。
+> 因此，请确保将生成路径数据的节点的“输出格式”参数设置为“HDR High Precision (32F)”。
 
 让`*uv\_pos*`成为“顶部”部分的像素的2D地址（如&#x200B;*$pos*）。
 
@@ -77,7 +75,7 @@ top[uv\_pos]和bottom[uv\_pos]共同构成文档的语义单元U[uv\_pos]，由8
 
 此文档的像素大小（即，刚好`Float2(1,1) / $size`）。
 
-在从[像素处理器](../../../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/pixel-processor/pixel-processor.md)或[Fx-Map](../../../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/fx-map/fx-map.md)（例如，其输出大小不同）读取路径时，此功能非常有用。
+在从[路径](../../../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/pixel-processor/pixel-processor.md)或[Fx-Map](../../../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/fx-map/fx-map.md)读取像素处理器时（例如，其输出大小不同），此功能非常有用。
 
 <b>宽</b>
 
@@ -88,9 +86,9 @@ top[uv\_pos]和bottom[uv\_pos]共同构成文档的语义单元U[uv\_pos]，由8
 +++底部
 <b>XY</b>
 
-本文档中定义的最后一个顶点的地址。 这有助于附加新数据。
+本文档中定义的上一个顶点的地址。 这有助于附加新数据。
 
-因此，它实际上可以是比最后一个顶点的地址大（按扫描线顺序）的任何地址。 它必须位于&rbrack;0， 1[×]0，.5&lbrack;范围内
+因此，它实际上可以是任何大于（按扫描顺序）上一个顶点的地址。 它必须位于&rbrack;0， 1[×]0，.5&lbrack;范围内
 
 <b>ZW</b>
 
@@ -113,8 +111,8 @@ E.g. 如果文档中有3条路径，则它们将存储在U[(0,1)\*pixel\_size]�
 
 此路径中的顶点数。 必须位于[0， 16777216]范围内。
 
-如果闭合路径的开始和结束顶点位于同一位置，则它们仍然计为2个顶点。\
-但具有0顶点的路径仍然是有效的。
+如果闭合路径的起始路径和结束顶点位于同一位置，它们仍然计为2个顶点。\
+带有0顶点的路径仍然有效。
 
 <b>年</b>
 
@@ -147,38 +145,38 @@ E.g. 如果文档中有3条路径，则它们将存储在U[(0,1)\*pixel\_size]�
 
 ### 顶点信息
 
-可以在图像标题（文档或路径标题）后的任意位置找到顶点。 顶点可以是各种“类型”（“开始”、“中间”或“结束”），并且它们使用2个地址指针（“链接”）显式链接在一起。
+可以在图像标题（顶点或路径标题）后的任意位置找到文档。 顶点可以是各种“类型”（“开始”、“中间”或“结束”），并且它们是使用两个地址指针（“链接”）显式链接在一起的。
 
-<b>开始</b>和<b>结束</b>顶点在这方面是特殊的：为了允许表示闭合路径或链接在一起的任意路径网络，实际使用链接之一来形成表示相同顶点的其他所有开始或结束顶点的循环向前链接列表。 这种相互匹配的顶点称为“兄弟姐妹”。 [插图受到欢迎]
+<b>Start</b>和<b>End</b>顶点在这方面是特殊的：为了允许表示闭合路径或链接在一起的任意路径网络，实际使用其中一个链接来形成表示相同顶点的所有其他Start或End顶点的循环向前链接列表。 这种相互匹配的顶点称为“兄弟姐妹”。 [插图受到欢迎]
 
-形式上，地址`*vert\_addr*`的每个顶点的定义如下：
+形式上，地址`*vert\_addr*`上的每个顶点的定义如下：
 
 +++顶部
 <b>XY</b>
 
-顶点位置。 坐标可以是任何不是NaN或±inf的浮点值。 在这个层次没有拼贴的概念（它可以通过每个过滤器的实现来处理，也可以不处理），所以路径应该是在欧几里德平面上定义的。
+顶点位置。 坐标可以是任何不是NaN或±inf的浮点值。 在这个层面没有拼贴的概念（它可以通过每个过滤器的实现来处理，也可以不处理），所以路径应该是在欧氏平面上定义的。
 
 <b>Z</b>
 
-顶点路径索引。 一个顶点只能属于一个Path。 （如前所述，“开始”和“结束”顶点可以具有同级节点。） 路径索引可用于检索路径标题（请参阅上面的“部分路径标题”），因此请确保使其保持同步。
+顶点路径索引。 一个顶点只能属于一个Path。 （如前所述，“起始”和“结束”顶点也可以具有同级成员。） 路径索引可用于检索路径标题（请参阅上面的“部分路径标题”），因此请确保使其保持同步。
 
 <b>宽</b>
 
-顶点类型。 它在值的符号与其绝对值之间拆分：
+顶点类型。 它在值的符号和绝对值之间分配：
 
-在符号部分中，值为0表示实际上此处没有顶点（所有其他元件也都应为0）。 负值表示将顶点标记为“边角”；正值表示顶点“平滑”。 角点与平滑顶点是一个纯粹的隔离属性，对于其余路径编码没有影响或意义。
+在符号部分，值为0表示实际上此处没有顶点（所有其他组件也都应为0）。 负值表示顶点被标记为“边角”；正值表示顶点“平滑”。 角路径与平滑顶点是纯粹的隔离属性，对其余Paths编码没有影响或意义。
 
-在绝对值部分，对像素的类型（开始、中间或结束）和另一个标志(trivial\_link)进行编码：
+在绝对值部分，对像素的类型（开始、中间或结束）和另一个标记(trivial\_link)进行编码：
 
-* *0.125*：结束顶点（形状的最后一个顶点；始终是非普通链接，请参阅下文）
+* *0.125*：结束顶点（形状的最后一个顶点；始终是非简单的链接，请参阅下文）
 
-* *0.25*：起始顶点（形状的第一个顶点；始终是非平庸链接，请参阅下文）
+* *0.25*：启动顶点（形状的第一个顶点；始终是非简单的链接，请参阅下文）
 
-* *0.5*：带有非平凡链接的中间顶点
+* *0.5*：带有非普通链接的中间顶点
 
-* *1*：带有简单链接的中间顶点
+* *1*：包含简单链接的中间顶点
 
-“普通链接”是指上一个和下一个顶点（在当前路径的顶点列表中）分别存储在左侧(vert\_addr-(0，pixel\_size))和右侧(vert\_addr+(0，pixel\_size))的像素中，而“非普通链接”意味着其中至少一个顶点存储在其他位置。
+“普通链接”是指上一个和下一个顶点（在当前路径的顶点列表中）分别存储在左侧(vert\_addr-(0，pixel\_size))和右侧(vert\_addr+(0，pixel\_size))的像素中，而“非普通链接”意味着其中至少一个路径存储在其他位置。
 
 +++
 
@@ -187,12 +185,12 @@ E.g. 如果文档中有3条路径，则它们将存储在U[(0,1)\*pixel\_size]�
 
 <b>XY</b>
 
-此路径的上一个顶点的地址。 对于起始顶点，将指向下一个同级顶点。\
+此路径的上一个顶点的地址。 对于“开始”顶点，将指向下一个同级顶点。\
 如果 |top[vert\_addr].W| = 1，然后bottom[vert\_addr].XY = vert\_addr - (0，pixel\_size)
 
 <b>ZW</b>
 
-此路径的下一个顶点的地址。 对于“结束”顶点，将指向下一个同级顶点。\
+此路径的下一个顶点的地址。 对于最终顶点，此项指向下一个同级顶点。\
 如果 |top[vert\_addr].W| = 1，然后bottom[vert\_addr].ZW = vert\_addr + (0，pixel\_size)
 
 +++
@@ -201,7 +199,7 @@ E.g. 如果文档中有3条路径，则它们将存储在U[(0,1)\*pixel\_size]�
 
 如果您想创建自己的路径处理节点，您有多种工具。
 
-[路径顶点处理器](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-vertex-processor/paths-vertex-processor.md)和[路径顶点处理器简单](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-vertex-processor-1/paths-vertex-processor-simple.md)节点提供了基础知识，它们基本上可以用与[像素处理器](../../../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/pixel-processor/pixel-processor.md)相同的方法。
+[路径顶点处理器](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-vertex-processor/paths-vertex-processor.md)和[路径顶点处理器简单](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-vertex-processor-1/paths-vertex-processor-simple.md)节点提供了基础知识，它们基本上可以用与[像素处理器](../../../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/pixel-processor/pixel-processor.md)相同的方式使用。
 
 如果您需要超出“路径顶点处理器”节点所能提供的功能（更多输入纹理，或者更多先前或下一个顶点），则复制此图形的实现可能是一个很好的起点(假设您将<b>Get(“%perVertex”)</b>节点替换为自定义处理)。
 
@@ -273,7 +271,7 @@ E.g. 如果文档中有3条路径，则它们将存储在U[(0,1)\*pixel\_size]�
 
 
 
-![预览路径中sample_next的用例(path_trace)](paths-format-specifications.resources/paths-spec_fxmap-sample-next_01.png "预览路径中sample_next的用例(path_trace)")
+![路径预览中的sample_next的用例(path_trace)](paths-format-specifications.resources/paths-spec_fxmap-sample-next_01.png "路径预览中的sample_next的用例(path_trace)")
 
 
 
@@ -325,7 +323,7 @@ E.g. 如果文档中有3条路径，则它们将存储在U[(0,1)\*pixel\_size]�
 
 您需要先熟悉Fx-Map。 如果不是，请查看[特定文档](../../../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/fx-map/fx-map.md)。
 
-我们建议您查看&#x200B;<b>*路径\_trace.sbs*</b>&#x200B;中的[预览路径](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/preview-paths/preview-paths.md)和&#x200B;<b>*路径\_多边形.sbs*</b>&#x200B;中的[路径多边形](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-polygon/paths-polygon.md)的实现，以了解如何使用Fx-Map（分别）读写路径。
+我们建议您查看&#x200B;<b>*路径\_trace.sbs*</b>&#x200B;中的[路径预览](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/preview-paths/preview-paths.md)和&#x200B;<b>*路径\_polygon.sbs*</b>&#x200B;中的[路径多边形](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-polygon/paths-polygon.md)的实现，以了解如何使用Fx-Map（分别）读写路径。
 
 +++
 
@@ -334,8 +332,8 @@ E.g. 如果文档中有3条路径，则它们将存储在U[(0,1)\*pixel\_size]�
 
 我们不会透露详细信息，因为根据您的具体用例，我们将透露很多信息，但第一件事是检查您的位置：
 
-您是位于顶部($pos.y &lt; 0.5)还是底部($pos.y > 0.5)？ 我们建议记住，在专用变量（例如`*isTop*`）中，创建`*vert.addr*` Float2时，顶部的值为`*$pos*`，底部为`$pos - (0,0.5)`。
+您是位于顶部($pos.y &lt; 0.5)还是底部($pos.y > 0.5)？ 我们建议记住，在专用变量（例如`*isTop*`）中，创建一个`*vert.addr*`Float2，顶部的值为`*$pos*`，底部为`$pos - (0,0.5)`。
 
-*vert.addr*&#x200B;处是什么？ 对其取样并检查是否存在任何内容(W != 0)，如果存在，则确切地检查是否存在任何内容。 标题(W = 0.0625) （用`*Read/is\_header*`检查）或顶点（用`Read/is\_vertex`检查）？ 如果是页眉，那么它是文档页眉还是路径页眉？ （可使用`*Read/current\_pixel\_is\_document\_header*`检查这一点。） 使用一个或多个帮助函数来匹配您感兴趣的内容。
+*vert.addr*&#x200B;处是什么？ 对其取样并检查是否存在任何内容(W != 0)，如果存在，则确切地检查是否存在任何内容。 标题(W = 0.0625) （与`*Read/is\_header*`核对）或顶点（与`Read/is\_vertex`核对）？ 如果是页眉，那么它是文档页眉还是路径页眉？ （可使用`*Read/current\_pixel\_is\_document\_header*`检查这一点。） 可使用一个或多个助手函数来匹配您感兴趣的内容。
 
 +++

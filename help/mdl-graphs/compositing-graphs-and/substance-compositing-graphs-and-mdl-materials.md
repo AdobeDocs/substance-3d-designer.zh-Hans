@@ -1,6 +1,6 @@
 ---
 helpx_url: "https://helpx.adobe.com/substance-3d-designer/mdl-graphs/substance-compositing-graphs-and-mdl-materials.html"
-breadcrumb-title: ''
+breadcrumb-title: ""
 description: 了解Substance合成图形和MDL 材质如何在Substance 3D Designer中协同工作以创建材料。
 helpx_creative_field: ""
 helpx_description: Designer > MDL graphs > Substance graphs and MDL materials
@@ -8,15 +8,13 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: 图形和MDL 材质
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 2a6e26cc03e887569a518cadd171ae1b51ae6abd
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 6fd5e0c050832186f4395b8b2e99b252b47d6c4b
 workflow-type: tm+mt
 source-wordcount: '713'
 ht-degree: 1%
-
 ---
-
 
 # 图形和MDL 材质
 
@@ -52,7 +50,7 @@ ht-degree: 1%
 
 
 
-MDL 图&#x200B;*中[Substance 3D文件](../../getting-started/overview/overview.md) (SBS)的*[&#x200B; Substance图形](../../compositing-graphs/substance-compositing-graphs.md)实例
+MDL 图&#x200B;*中[Substance 3D文件](../../before-you-start/overview/overview.md) (SBS)的*[&#x200B; Substance图形](../../compositing-graphs/substance-compositing-graphs.md)实例
 
 +++
 
@@ -61,7 +59,7 @@ MDL 图&#x200B;*中[Substance 3D文件](../../getting-started/overview/overview.
 
 
 
-MDL 图&#x200B;*中[Substance 3D资源](../../getting-started/overview/overview.md) (SBSAR)的*[&#x200B; Substance图形](../../compositing-graphs/substance-compositing-graphs.md)实例
+MDL 图&#x200B;*中[Substance 3D资源](../../before-you-start/overview/overview.md) (SBSAR)的*[&#x200B; Substance图形](../../compositing-graphs/substance-compositing-graphs.md)实例
 
 +++
 

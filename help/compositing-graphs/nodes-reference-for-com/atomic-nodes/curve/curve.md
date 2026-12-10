@@ -10,10 +10,9 @@ helpx_tags: ""
 title: 曲线
 user-guide-description: ""
 user-guide-title: ""
-hold: true
-source-git-commit: dca782d34e74722a885501029add7863e005a53f
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
-source-wordcount: '611'
+source-wordcount: '608'
 ht-degree: 2%
 ---
 
@@ -79,31 +78,29 @@ ht-degree: 2%
 </td>
 <td style="border: 0;" valign="top">
 
-![](curve.resources/image2017-2-17-14-5-36.png)
+![](curve.resources/curvepointsmodes.gif){zoomable="yes"}
 
 </td>
 </tr>
 </table>
 
-![](curve.resources/image2017-2-17-14-13-27.png)将点模式重置为默认值。
+![](curve.resources/reset.png){width="20px"}将点模式重置为默认值。
 
-![](curve.resources/image2017-2-17-14-12-6.png)锁定/解锁2个贝塞尔曲线处理程序，以便用户可以一起或独立移动它们。
+![](curve.resources/lock.png){width="20px"}锁定/解锁2个贝塞尔曲线处理程序，以便用户可以一起或独立移动它们。
 
-![](curve.resources/image2017-2-17-14-14-0.png)点的两侧由贝塞尔曲线处理程序控制。
+![](curve.resources/bezier_both.png){width="20px"}点的两侧由贝塞尔曲线处理程序控制。
 
-![](curve.resources/image2017-2-17-14-16-22.png)点的右侧由贝塞尔曲线处理程序控制，而左侧保持平坦。
+![](curve.resources/bezier_r.png){width="20px"}点的右侧由贝塞尔曲线处理程序控制，而左侧保持平坦。
 
-![](curve.resources/image2017-2-17-14-18-25.png)点的左侧由贝塞尔曲线处理程序控制，而右侧保持平坦。
+![](curve.resources/bezier_l.png){width="20px"}点的左侧由贝塞尔曲线处理程序控制，而右侧保持平坦。
 
-![](curve.resources/image2017-2-17-14-19-32.png)点边保持平坦
-
-![](curve.resources/curvepointsmodes.gif)
+![](curve.resources/flat.png){width="20px"}点边保持平坦
 
 ### 显示输入直方图
 
-只需单击![](curve.resources/image2017-2-17-14-50-13.png)，即可显示/隐藏输入的直方图
+通过单击“![](curve.resources/histogram.png){width="20px"}”，可以显示/隐藏输入的直方图。
 
-![](curve.resources/image2017-2-17-14-48-35.png)
+![](curve.resources/input_histogram.png)
 
 ### 单独控制每个通道（颜色输入）
 
@@ -118,44 +115,26 @@ ht-degree: 2%
 </td>
 <td style="border: 0;" valign="top">
 
-![](curve.resources/image2017-2-17-14-52-43.png)
+![](curve.resources/channels_curves.png){zoomable="yes"}
 
 </td>
 </tr>
 </table>
 
-在“RGB曲线”模式下，可以通过按/按![](curve.resources/image2017-2-17-14-55-0.png)来隐藏/显示各个通道曲线：
+在“RGB曲线”模式下，单击“![](curve.resources/channels.png){width="20px"}”可切换各个声道曲线。
 
-![](curve.resources/image2017-2-17-14-55-38.png)
+
 
 ### 对齐、镜像和翻转
 
-<table>
-<tr style="border: 0;">
-<td style="border: 0;" valign="top">
-
 如果右键单击曲线视图，将会显示更多选项。
 
-<b>顶部对齐：</b>将所选点与最高的点水平对齐。
-
-<b>居中对齐：</b>将所选点水平对齐到选区的平均Height。
-
-<b>下对齐：</b>将所选点与最低点水平对齐。
-
-</td>
-<td width="50.00%" style="border: 0;" valign="top">
-
-![](curve.resources/image2017-6-27-16-11-9.png)
-
-</td>
-</tr>
-</table>
-
-<b>水平/垂直分布：</b>在所选轴上分布点
-
-<b>水平/垂直翻转：</b>根据所选轴翻转所选点。
-
-<b>水平/垂直镜像：</b>根据所选轴镜像整个曲线
+* **顶部对齐：**&#x200B;将所选点与最高的点水平对齐。
+* **居中对齐：**&#x200B;将所选点水平对齐到选区的平均Height。
+* **下对齐：**&#x200B;将所选点与最低点水平对齐。
+* **水平/垂直分布：**&#x200B;在所选轴上分布点
+* **水平/垂直翻转：**&#x200B;根据所选轴翻转所选点。
+* **水平/垂直镜像：**&#x200B;根据所选轴镜像整个曲线
 
 ### 键盘快捷键
 
@@ -170,7 +149,7 @@ ht-degree: 2%
 </td>
 <td style="border: 0;" valign="top">
 
-![](curve.resources/ctrl.gif)
+![](curve.resources/lmb_drag.gif){zoomable="yes" align="right"}
 
 </td>
 </tr>
@@ -187,7 +166,7 @@ ht-degree: 2%
 </td>
 <td style="border: 0;" valign="top">
 
-![](curve.resources/shift.gif)
+![](curve.resources/shift_drag.gif){zoomable="yes" align="right"}
 
 </td>
 </tr>
@@ -204,21 +183,33 @@ ht-degree: 2%
 </td>
 <td style="border: 0;" valign="top">
 
-![](curve.resources/altclick.gif)
+![](curve.resources/alt_lmb_drag.gif){zoomable="yes" align="right"}
 
 </td>
 </tr>
 </table>
 
+<table>
+<tr style="border: 0;">
+<td style="border: 0;" valign="top">
+
 ### 调整曲线的构图
 
 调整处理程序时，您可能会遇到一个处理程序越过曲线视图的情况。
 
-在这种情况下，可以使用![](curve.resources/image2017-2-20-19-11-53.png)按钮使大小适合内容。
+在这种情况下，可以使用![](curve.resources/fit.png){width="20px"}按钮使大小适合内容。
 
-![](curve.resources/image2017-2-20-19-12-45.png)按钮将缩放级别重置为1
+![](curve.resources/frame.png){width="20px"}按钮将缩放级别重置为1。
 
-![](curve.resources/viewzoom.gif)
+</td>
+<td style="border: 0;" valign="top">
+
+![](curve.resources/adjust_frame.gif){zoomable="yes" align="right"}
+
+</td>
+</tr>
+</table>
+
 
 ## 输入连接器
 

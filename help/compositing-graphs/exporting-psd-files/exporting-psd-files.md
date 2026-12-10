@@ -1,6 +1,6 @@
 ---
 helpx_url: "https://helpx.adobe.com/cn/substance-3d-designer/substance-compositing-graphs/exporting-psd-files.html"
-breadcrumb-title: ''
+breadcrumb-title: ""
 description: 了解如何将Substance合成图形导出为PSD文件，以便在Adobe Photoshop和其他图像编辑工作流程中使用。
 helpx_creative_field: ""
 helpx_description: Designer > Substance compositing graphs > Exporting PSD files
@@ -8,15 +8,13 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: 导出 PSD 文件
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 7e53313d3c368803a95ebb1f9eee712ae2a05817
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: fd0ab84ad4728e2c84c240df531fd6269e4c991e
 workflow-type: tm+mt
 source-wordcount: '471'
 ht-degree: 1%
-
 ---
-
 
 # 导出 PSD 文件
 
@@ -32,7 +30,7 @@ Substance 3D Designer允许将纹理导出为Adobe Photoshop文档或PSD文件�
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
-![用户界面PSD 导出器](exporting-psd-files.resources/psd-dialog.png "用户界面PSD 导出器")
+![用户界面PSD 导出器](exporting-psd-files.resources/psd-dialog.png "用户界面PSD 导出器"){zoomable="yes"}
 
 </td>
 <td style="border: 0;" valign="top">
@@ -51,8 +49,8 @@ Substance 3D Designer允许将纹理导出为Adobe Photoshop文档或PSD文件�
 
 由于Photoshop不直接支持多输出材料，因此有多种方式可设置您的PSD。 以下是常用方法的简述。
 
-* 为所有输出设置多个文件夹。 一个文件夹用于基色，一个文件夹用于普通，一个文件夹用于粗糙度等。
+* 为所有输出设置多个文件夹。 一个用于Basecolor的文件夹，一个用于Normal的文件夹，一个用于粗糙度的文件夹，等等。
 * 用鼠标右键将输出拖放到适当的组中。 如果要保持简单，可以只将PSD保留在此处。
-* 要展开PSD更多：可按您的方式返回到图表左侧，将图表的相关中间步骤拖放到相应的组中。 无法在输出/组之间共享图层。
+* 要展开PSD更多：逐步返回图形左侧，将图形的相关步骤放在相应组中。 无法在输出/组之间共享图层。
 
-在极少数情况下，PSD是更重要的输出，您可以构建图表以便只使用混合模式。 在这种情况下，应该有可能将图形的可编辑性更高的版本重新创建为分层文档。
+在少数情况下，PSD是更重要的输出，您可以构建图形以便只使用混合模式。 在这种情况下，应该有可能将该图形的可编辑性提高的版本重新创建为分层文档。

@@ -10,8 +10,7 @@ helpx_tags: ""
 title: SVG
 user-guide-description: ""
 user-guide-title: ""
-hold: true
-source-git-commit: dca782d34e74722a885501029add7863e005a53f
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
 source-wordcount: '425'
 ht-degree: 0%
@@ -75,7 +74,7 @@ ht-degree: 0%
 |  |  |
 | --- | --- |
 | <b>颜色模式</b> *布尔值* | 确定节点的输出类型，以返回彩色或灰度。 |
-| <b>背景颜色</b> *彩色/灰度* | 设置要在矢量形状未覆盖的区域中使用的输出图像的背景色。   *在连接该输入时被“[Background](#inputs)”输入覆盖。* |
+| <b>背景颜色</b> *彩色/灰度* | 设置要在矢量形状未覆盖的区域中使用的输出图像的背景色。   *在连接该输入时被“[Background](#input-connectors)”输入覆盖。* |
 | <b>PKG资源路径</b> *字符串* | 指向节点正在引用的[SVG资源](../../../../resources/vector-graphics-svg-res/vector-graphics-svg-resource.md)的路径。   建议不要手动键入资源，而是从资源管理器复制资源并将其粘贴到参数文本字段中，或者将位图资源直接从[节点](../../../../interface/the-explorer-window/the-explorer-window.md)拖放到资源管理器中的SVG图形上。 |
 
 ## 矢量编辑工具

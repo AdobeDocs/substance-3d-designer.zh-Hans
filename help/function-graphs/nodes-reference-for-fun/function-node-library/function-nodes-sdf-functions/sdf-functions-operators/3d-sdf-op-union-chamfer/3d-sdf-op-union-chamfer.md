@@ -1,24 +1,24 @@
 ---
 title: 联合倒角
 description: Designer >Substance合成图形>Substance合成图形的节点引用>节点库>SDF 函数>运算符>联合倒角
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: 12f97d696789296c9e85fc19a5926e72fc405fbf
 workflow-type: tm+mt
-source-wordcount: '101'
-ht-degree: 1%
+source-wordcount: '103'
+ht-degree: 3%
 ---
 
 # 联合倒角
 
 <table>
 <tr style="border: 0;">
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="30%" style="border: 0;" valign="top">
 
 ![联合倒角图标](./3d-sdf-op-union-chamfer.png "联合倒角")
 
-<b>In：</b>SDF 函数>运算符
+**In：** SDF 函数>运算符
 
 </td>
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="70%" style="border: 0;" valign="top">
 
 ## 描述
 
@@ -28,16 +28,14 @@ ht-degree: 1%
 </tr>
 </table>
 
-<a name='inputs'></a>
-
 >[!INFO]
 > 
-> 要了解有关涉及SDF 函数的概念和工作流的更多信息，请转到专用页面： [使用SDF 函数](../../working-with-sdf-functions.md)
+> 要了解有关涉及SDF 函数的概念和工作流的更多信息，请转到专用页面： [使用SDF 函数](../../../../../../learning-tutorials/workflows/working-with-sdf-functions/working-with-sdf-functions.md)
 
 ## 输入
 
-|  |  |
+| 名称 | 描述 |
 | :--- | :--- |
 | <b>SDF 1</b> *Float* | 第一个SDF形状。 |
 | <b>SDF 2</b> *Float* | 第二个SDF形状。 |
-| <b>半径</b> *Float* | 沿形状交叉点的边缘添加的体积的半径。<br><br><i>默认值： 0</i> |
+| **半径** *Float* | 沿形状交叉点的边缘添加的体积的半径。<br><br><i>默认值： 0</i> |

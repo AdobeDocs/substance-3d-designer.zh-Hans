@@ -1,41 +1,39 @@
 ---
 helpx_url: "https://helpx.adobe.com/cn/substance-3d-designer/bakers.html"
-breadcrumb-title: ''
-description: 了解如何使用Substance 3D Designer生成器将基于网格的信息计算到纹理文件中。
+breadcrumb-title: ""
+description: 了解如何使用Baker将基于网格的信息计算到纹理文件中。
 helpx_creative_field: ""
 helpx_description: Designer > Bakers
 helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: 烘焙
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 583588c4e12e3d0857c2b16200945e36ea523151
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: d570940b578528008f7924aa66dc339fb468e76a
 workflow-type: tm+mt
 source-wordcount: '597'
 ht-degree: 0%
-
 ---
-
 
 # 烘焙
 
-烘焙是指&#x200B;**将基于网格的信息传递到纹理**&#x200B;的操作。 然后，着色器和/或Substance滤镜读取这些信息，以生成更高级的效果或纹理。
+烘焙是指&#x200B;**将基于网格的信息传输到纹理**&#x200B;的操作。 然后，着色器和/或Substance过滤器读取这些信息，以生成更高级的效果或纹理。
 
 >[!NOTE]
 >
-> 要了解有关烘焙的更多信息，请参阅[烘焙文档](https://experienceleague.adobe.com/zh-hans/docs/substance-3d/bakers/home)。
+> 要了解有关烘焙的更多信息，请查看[烘焙文档](https://experienceleague.adobe.com/zh-hans/docs/substance-3d/bakers/home)。
 
 <table>
 <tr style="border: 0;">
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="70.00%" style="border: 0;" valign="top">
 
 可以通过[资源管理器](../interface/the-explorer-window/the-explorer-window.md)窗口中的网格文件访问烘焙窗口。 右键单击网格名称并选择“**烘焙模型信息**”以打开烘焙窗口。
 
 </td>
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="30.00%" style="border: 0;" valign="top">
 
-3D场景资源的上下文菜单中的![“烘焙模式信息”选项](bakers.resources/sd-mesh-right-click.png " 3D场景资源的上下文菜单中的“烘焙模式信息”选项")
+3D 场景资源的上下文菜单中的![“烘焙模式信息”选项](bakers.resources/sd-mesh-right-click.png "3D 场景资源的上下文菜单中的“烘焙模式信息”选项")
 
 </td>
 </tr>
@@ -45,17 +43,17 @@ ht-degree: 0%
 
 ## 概述
 
-烘烤窗分为若干面板，如下所述。
+的烘焙窗口分为几个面板，如下所述。
 
 <table>
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
-### 要烘焙的元素
+### 要烘焙元素
 
-此面板控制将使用低多边形网格的哪一部分进行烘焙。
+此面板控制将使用低多边形网格的哪个部分执行烘焙。
 
-它列出了在低多边形网格文件中找到的几何。 缺省情况下，该列表基于在文件中找到的单个材料，但在相关时可将其切换到子网格。 您可以取消选中在烘焙过程中应忽略的元素。
+它列出了在低多边形网格文件中找到的几何。 默认情况下，该列表基于在文件中找到的单个材料，但在相关时可切换至子网格。 您可以取消选中烘焙过程中应忽略的元素。
 
 </td>
 <td style="border: 0;" valign="top">
@@ -72,7 +70,7 @@ ht-degree: 0%
 
 ### 输出
 
-此面板控制烘焙纹理将位于何处。
+此面板用于控制纹理所在的位置。
 
 </td>
 <td style="border: 0;" valign="top">
@@ -85,7 +83,7 @@ ht-degree: 0%
 
 | *参数* | *描述* |
 | --- | --- |
-| **方法** | 控制烘焙纹理将与Substance包一起存储的方式。可能的值：<ul data-preserve-html="true"><li data-preserve-html="true"><strong>嵌入</strong> ：烘焙纹理存储在具有特定命名的Substance包旁边的子文件夹中。</li><li data-preserve-html="true"><strong>已链接</strong>（默认） ：烘焙的纹理存储在定义的文件夹中，然后引用到Substance包中。</li></ul> |
+| **方法** | 控制如何将烘焙的纹理与Substance包存储在一起。可能的值：<ul data-preserve-html="true"><li data-preserve-html="true"><strong>已嵌入</strong> ：烘焙的纹理存储在具有特定命名的Substance包旁边的子文件夹中。</li><li data-preserve-html="true"><strong>已链接</strong>（默认） ：烘焙的纹理存储在定义的文件夹中，然后引用到Substance包中。</li></ul> |
 | **文件夹** | 保存时烘焙的纹理的位置。 单击三点式按钮打开一个文件对话框并选择导出文件夹。右侧将显示一个复选标记，指示文件夹是否实际存在。 |
 | **名称** | 纹理的命名约定。 单击三点式按钮可打开下拉列表，并插入其他占位符(bakename、custom、材料、网格)。 |
 | **示例** | 模拟文件名以测试命名约定。 |

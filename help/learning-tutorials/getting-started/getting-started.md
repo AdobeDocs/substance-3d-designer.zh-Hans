@@ -1,8 +1,7 @@
 ---
 title: 快速入门
 description: 通过我们一系列专用的教程了解如何开始使用Substance 3D Designer并创建您的第一个Substance图形。
-hold: true
-source-git-commit: 275f2886ffb55c83739d20ddb5842b9edb1acab6
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
 source-wordcount: '66'
 ht-degree: 6%

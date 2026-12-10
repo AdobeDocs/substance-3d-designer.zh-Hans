@@ -10,9 +10,9 @@ helpx_tags: ""
 title: 首选项
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: 8822ab86999c970650785988f1fb7464fba9ae21
 workflow-type: tm+mt
-source-wordcount: '1973'
+source-wordcount: '1987'
 ht-degree: 1%
 ---
 
@@ -47,19 +47,19 @@ ht-degree: 1%
 
 |  |  |
 | --- | --- |
-| **选择应用程序的语言** *默认值：系统* | 此设置定义应用程序界面中使用的语言。 “*系统*”选项会自动从系统语言设置中检测语言。 可用语言列在我们的[系统要求](../../getting-started/system-requirements/system-requirements.md)中。  **注意：**&#x200B;只有在重新启动应用程序后，对此设置的更改才会生效。 |
+| **选择应用程序的语言** *默认值：系统* | 此设置定义应用程序界面中使用的语言。 “*系统*”选项会自动从系统语言设置中检测语言。 可用语言列在我们的[系统要求](../../before-you-start/system-requirements/system-requirements.md)中。  **注意：**&#x200B;只有在重新启动应用程序后，对此设置的更改才会生效。 |
 
 ### 视图
 
 |  |  |
 | --- | --- |
-| <b>反转放大视图</b>  *默认：未选中* | 如果选中，缩放控件将在[2D 视图](../../interface/2d-view/2d-view.md)、[3D 视图](../../interface/3d-view/3d-view.md)和[图形](../../interface/the-graph-view/the-graph-view.md)中反转。 |
+| <b>反转放大视图</b><br>默认：未选中 | 如果选中，缩放控件将在[2D 视图](../../interface/2d-view/2d-view.md)、[3D 视图](../../interface/3d-view/3d-view.md)和[图形](../../interface/the-graph-view/the-graph-view.md)中反转。 |
 
 ### 路径
 
 |  |  |
 | --- | --- |
-| <b>保存/导出路径</b>  *默认：最后路径* | 确定建议的保存/导出路径是您上次选择的路径，还是[SBS包](../../getting-started/overview/overview.md)的路径。 最后选定的路径将在各个会话中保存。 |
+| <b>保存/导出路径</b>  *默认：最后路径* | 确定建议的保存/导出路径是您上次选择的路径，还是[SBS包](../../before-you-start/overview/overview.md)的路径。 最后选定的路径将在各个会话中保存。 |
 | <b>临时文件夹</b>  *默认：路径取决于系统OS* | 当图形的图像数据超过分配的内存池（请参阅下面的<b>内存>图像缓存</b>）时，溢出数据将被写入磁盘。 通过此设置，可以定义溢出图像缓存数据被写入的位置。   此位置还用于存储当前打开的SBS包的副本，其中包含自上次手动保存以来进行的最新修改。 |
 
 ### 内存
@@ -73,10 +73,10 @@ ht-degree: 1%
 
 |  |  |
 | --- | --- |
-| <b>内存预算</b>  *默认：自动* | 此分配会自动计算到总系统内存池的大约75%。 若要手动设置此值，请选择“*自定义*”选项，然后在相邻的输入字段中设置一个值。 |
+| <b>内存预算</b><br>默认值：自动 | 此分配会自动计算到总系统内存池的大约75%。 若要手动设置此值，请选择“*自定义*”选项，然后在相邻的输入字段中设置一个值。 |
 
 请注意，写入磁盘比写入系统内存慢&#x200B;*个数量级*。 因此，由于溢出数据需要写入临时文件夹，图形渲染时间将&#x200B;*指数增长*。\
-为防止发生这种情况，我们建议在文档的[性能优化准则](../../best-practices/performance-optimization/performance-optimization-guidelines.md)部分中查看关于减少图形内存占用量的建议。
+为防止发生这种情况，我们建议在文档的[性能优化准则](../../learning-tutorials/essentials/best-practices/performance-optimization/performance-optimization-guidelines.md)部分中查看关于减少图形内存占用量的建议。
 
 #### 作业调度程序
 
@@ -85,7 +85,7 @@ ht-degree: 1%
 
 |  |  |
 | --- | --- |
-| <b>内存预算</b>  *默认：自动* | 此分配会自动计算为总系统内存池的大约10%。 若要手动设置此值，请选择“*自定义*”选项，然后在相邻的输入字段中设置一个值。 |
+| <b>内存预算</b><br>默认值：自动 | 此分配会自动计算为总系统内存池的大约10%。 若要手动设置此值，请选择“*自定义*”选项，然后在相邻的输入字段中设置一个值。 |
 
 ### 用户界面
 
@@ -109,7 +109,7 @@ ht-degree: 1%
 
 |  |  |
 | --- | --- |
-| <b>在发布到.sbsar或发送到其他应用程序时，始终保存.sbs文件</b>  *默认值： True* | 在[发布SBS包](../../compositing-graphs/publishing-asset-files/publishing-substance-3d-asset-files-sbsar.md)或将其发送到其他应用程序时，控制自动保存该包。 |
+| <b>在发布到.sbsar或发送到其他应用程序时，始终保存.sbs文件</b><br>默认值： True | 在[发布SBS包](../../compositing-graphs/publishing-asset-files/publishing-substance-3d-asset-files-sbsar.md)或将其发送到其他应用程序时，控制自动保存该包。 |
 
 ### 编译器
 
@@ -125,7 +125,7 @@ ht-degree: 1%
 
 >[!NOTE]
 >
-> 我们建议在文档的[性能优化准则](../../best-practices/performance-optimization/performance-optimization-guidelines.md)部分中查看关于减少图形内存占用量的建议。
+> 我们建议在文档的[性能优化准则](../../learning-tutorials/essentials/best-practices/performance-optimization/performance-optimization-guidelines.md)部分中查看关于减少图形内存占用量的建议。
 
 ## 项目
 
@@ -137,32 +137,33 @@ ht-degree: 1%
 
 |  |  |
 | --- | --- |
-| <b>Tab键显示节点菜单</b>  *默认值：已选中* | 如果选中，“Tab”键将打开<b>节点菜单</b>，并复制“空间”键的功能。 |
-| <b>通过单击拖动节点启用连接器创建</b>  *默认值：已选中* | 如果选中，当您单击任意连接器时，拖动光标并在图形空白空间中释放创建的链接以显示<b>节点菜单</b>。   菜单也将根据单击的连接器类型进行&#x200B;*过滤*。 这意味着只会显示与单击的连接器兼容的节点。 |
-| <b>打开图形时以3D视图查看输出</b>  *默认值：已选中* | 如果选中此选项，则在打开[3D 视图](../../interface/3d-view/3d-view.md)时，会自动应用所有图形输出该图形。   这还具有渲染所有节点的效果，这些节点是通向[输出](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/output/output.md)节点的流的一部分。 |
+| <b>Tab键显示节点菜单</b><br>默认：已选中 | 如果选中，“Tab”键将打开<b>节点菜单</b>，并复制“空间”键的功能。 |
+| <b>通过单击并拖动连接器启用节点创建</b><br>默认：选中 | 如果选中，当您单击任意连接器时，拖动光标并在图形空白空间中释放创建的链接以显示<b>节点菜单</b>。   菜单也将根据单击的连接器类型进行&#x200B;*过滤*。 这意味着只会显示与单击的连接器兼容的节点。 |
+| <b>打开图形时以3D视图查看输出</b><br>默认：选中 | 如果选中此选项，则在打开[3D 视图](../../interface/3d-view/3d-view.md)时，会自动应用所有图形输出该图形。   这还具有渲染所有节点的效果，这些节点是通向[输出](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/output/output.md)节点的流的一部分。 |
+| <b>创建新帧时使用随机颜色</b><br>默认：选中 | 如果选中，则任何图形中的每个新帧都将使用随机色相。 如果未选中，则使用默认的蓝色色相。 |
 
 ### Substance 合成图形
 
 |  |  |
 | --- | --- |
-| <b>打开图形时自动计算所有节点缩略图</b>  *默认值：已选中* | 如果选中此选项，则在加载图形时自动呈现所有节点缩略图。 |
-| <b>打开图形时在2D 视图中查看输出</b>  *默认值：已选中* | 如果选中此选项，则在打开第一个图形输出时，该图形会自动显示在[2D 视图](../../interface/2d-view/2d-view.md)中。 这还具有渲染所有节点的效果，这些节点是通向该[输出](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/output/output.md)节点的流的一部分。 |
-| <b>自动显示新创建的合成节点</b>  *默认值：已选中* | 如果选中，[2D 视图](../../interface/2d-view/2d-view.md)将自动更新以显示新创建的节点的输出。 |
-| <b>自动插入彩色/灰度转换节点</b>  *默认：未选中* | 如果选中此选项，则通过&#x200B;*放置特定节点*&#x200B;执行相应的转换来自动解决彩色/灰度连接类型不匹配问题。   将&#x200B;*灰度*&#x200B;输出（灰度连接器）连接到&#x200B;*彩色*&#x200B;输入（黄色连接器）时，将在两个连接器之间自动放置[渐变图](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/gradient-map/gradient-map.md)节点。   将&#x200B;*彩色*&#x200B;输出（黄色连接器）连接到&#x200B;*灰度*&#x200B;输入（灰度连接器）时，将在两个连接器之间自动放置[灰度转换](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/grayscale-conversion/grayscale-conversion.md)节点。 |
-| <b>在上下文中启用图形编辑</b>  *默认：未选中* | 默认情况下，在打开[实例化](../../compositing-graphs/creating-compositing-gra/graph-instances-sub-gra/graph-instances-sub-graphs.md)引用的图形时，右键单击该节点并选择<b>打开引用</b>，将单独加载和编辑该图形&#x200B;**。   如果选中此选项，则可以使用当前图形在实例&#x200B;*中传递的信息来编辑实例*&#x200B;引用的图形。 为此，请右键单击实例化并选择<b>在上下文中打开引用</b>，或使用Ctrl+E击键。   这意味着实例化图形可以在实例化图形的上下文中编辑。 这对于查看您正在使用的图形上的编辑效果非常有用。 请参阅以下示例。  &#x200B;** 注意：**&#x200B;使用上下文编辑时，[图形属性](../../compositing-graphs/graph-parameters/graph-parameters.md)中的<b>预览</b>和<b>预设</b>选项卡处于&#x200B;*禁用*&#x200B;状态。 |
+| <b>打开图形时自动计算所有节点缩略图</b><br>默认：选中 | 如果选中此选项，则在加载图形时自动呈现所有节点缩略图。 |
+| <b>打开图形时在2D 视图中查看输出</b><br>默认：选中 | 如果选中此选项，则在打开第一个图形输出时，该图形会自动显示在[2D 视图](../../interface/2d-view/2d-view.md)中。 这还具有渲染所有节点的效果，这些节点是通向该[输出](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/output/output.md)节点的流的一部分。 |
+| <b>自动显示新创建的合成节点</b><br>默认值：选中 | 如果选中，[2D 视图](../../interface/2d-view/2d-view.md)将自动更新以显示新创建的节点的输出。 |
+| <b>自动插入彩色/灰度转换节点</b><br>默认值：未选中 | 如果选中此选项，则通过&#x200B;*放置特定节点*&#x200B;执行相应的转换来自动解决彩色/灰度连接类型不匹配问题。   将&#x200B;*灰度*&#x200B;输出（灰度连接器）连接到&#x200B;*彩色*&#x200B;输入（黄色连接器）时，将在两个连接器之间自动放置[渐变图](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/gradient-map/gradient-map.md)节点。   将&#x200B;*彩色*&#x200B;输出（黄色连接器）连接到&#x200B;*灰度*&#x200B;输入（灰度连接器）时，将在两个连接器之间自动放置[灰度转换](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/grayscale-conversion/grayscale-conversion.md)节点。 |
+| <b>在上下文中启用图形编辑</b><br>默认：未选中 | 默认情况下，在打开[实例化](../../compositing-graphs/creating-compositing-gra/graph-instances-sub-gra/graph-instances-sub-graphs.md)引用的图形时，右键单击该节点并选择<b>打开引用</b>，将单独加载和编辑该图形&#x200B;**。   如果选中此选项，则可以使用当前图形在实例&#x200B;*中传递的信息来编辑实例*&#x200B;引用的图形。 为此，请右键单击实例化并选择<b>在上下文中打开引用</b>，或使用Ctrl+E击键。   这意味着实例化图形可以在实例化图形的上下文中编辑。 这对于查看您正在使用的图形上的编辑效果非常有用。 请参阅以下示例。  &#x200B;** 注意：**&#x200B;使用上下文编辑时，[图形属性](../../compositing-graphs/graph-parameters/graph-parameters.md)中的<b>预览</b>和<b>预设</b>选项卡处于&#x200B;*禁用*&#x200B;状态。 |
 
 <table>
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
-![已禁用上下文编辑](preferences-window.resources/substance3ddesigner_incontext_no.gif "已禁用上下文编辑")
+![已禁用上下文编辑](preferences-window.resources/in-context-editing-disabled.gif "已禁用上下文编辑")
 
 *打开引用*
 
 </td>
 <td style="border: 0;" valign="top">
 
-![已启用上下文编辑](preferences-window.resources/substance3ddesigner_incontext_yes.gif "已启用上下文编辑")
+![已启用上下文编辑](preferences-window.resources/in-context-editing-enabled.gif "已启用上下文编辑")
 
 *在上下文中打开引用*
 
@@ -176,8 +177,8 @@ ht-degree: 1%
 
 |  |  |
 | --- | --- |
-| <b>默认情况下隐藏环境</b>  *默认值：已选中* | 确定[环境](../../interface/3d-view/3d-view.md)默认可见性设置。 隐藏后，3D 视图的背景将替换为&#x200B;*纯色*。 |
-| <b>视口缩放</b>  *默认：自动* | 控制3D 视图使用显示缩放时系统渲染分辨率的缩放。<ul data-preserve-html="true"> <li data-preserve-html="true"><i>自动</i>：渲染分辨率基于<i>缩放</i>显示分辨率</li> <li data-preserve-html="true"><i>无</i>：渲染分辨率基于<i>本机</i>显示分辨率</li> </ul> |
+| <b>默认隐藏环境</b><br>默认：已选中 | 确定[环境](../../interface/3d-view/3d-view.md)默认可见性设置。 隐藏后，3D 视图的背景将替换为&#x200B;*纯色*。 |
+| <b>视口缩放</b><br>默认：自动 | 控制3D 视图使用显示缩放时系统渲染分辨率的缩放。<ul data-preserve-html="true"> <li data-preserve-html="true"><i>自动</i>：渲染分辨率基于<i>缩放</i>显示分辨率</li> <li data-preserve-html="true"><i>无</i>：渲染分辨率基于<i>本机</i>显示分辨率</li> </ul> |
 
 ### OpenGL
 
@@ -189,7 +190,7 @@ ht-degree: 1%
 
 |  |  |
 | --- | --- |
-| <b>GPU 射线追踪</b>  *默认值：已选中* | 如果选中，将在GPU上对[兼容Baker](https://experienceleague.adobe.com/zh-hans/docs/substance-3d/bakers/features/gpu-raytracing)执行射线追踪。   根据NVIDIA GPU体系结构，以下GPU 射线追踪后端将是默认的：<ul data-preserve-html="true"> <li data-preserve-html="true"><i>DXR</i>：图灵及更新版本</li> <li data-preserve-html="true"><i>Optix</i>：Pascal和Maxwell</li> </ul>  **注意：**&#x200B;有关GPU支持的Baker的更多信息，请参阅[Substance Bakers](https://experienceleague.adobe.com/zh-hans/docs/substance-3d/bakers/home)文档的[GPU 射线追踪](https://experienceleague.adobe.com/zh-hans/docs/substance-3d/bakers/features/gpu-raytracing)部分。  **提示：**&#x200B;启动应用程序时，可以使用以下&#x200B;*命令行参数*&#x200B;以&#x200B;*强制*&#x200B;使用其他GPU 射线追踪后端： <ul data-preserve-html="true"> <li data-preserve-html="true"><code>—force-optix</code> ：在Nvidia Turing或更新的GPU上强制使用Optix</li> <li data-preserve-html="true"><code>—force-dxr</code> ：强制在Nvidia Pascal GPU上使用DXR</li> </ul> |
+| <b>GPU 射线追踪</b><br>默认值：已选中 | 如果选中，将在GPU上对[兼容Baker](https://experienceleague.adobe.com/zh-hans/docs/substance-3d/bakers/features/gpu-raytracing)执行射线追踪。   根据NVIDIA GPU体系结构，以下GPU 射线追踪后端将是默认的：<ul data-preserve-html="true"> <li data-preserve-html="true"><i>DXR</i>：图灵及更新版本</li> <li data-preserve-html="true"><i>Optix</i>：Pascal和Maxwell</li> </ul>  **注意：**&#x200B;有关GPU支持的Baker的更多信息，请参阅[Substance Bakers](https://experienceleague.adobe.com/zh-hans/docs/substance-3d/bakers/home)文档的[GPU 射线追踪](https://experienceleague.adobe.com/zh-hans/docs/substance-3d/bakers/features/gpu-raytracing)部分。  **提示：**&#x200B;启动应用程序时，可以使用以下&#x200B;*命令行参数*&#x200B;以&#x200B;*强制*&#x200B;使用其他GPU 射线追踪后端： <ul data-preserve-html="true"> <li data-preserve-html="true"><code>—force-optix</code> ：在Nvidia Turing或更新的GPU上强制使用Optix</li> <li data-preserve-html="true"><code>—force-dxr</code> ：强制在Nvidia Pascal GPU上使用DXR</li> </ul> |
 
 ## 库
 

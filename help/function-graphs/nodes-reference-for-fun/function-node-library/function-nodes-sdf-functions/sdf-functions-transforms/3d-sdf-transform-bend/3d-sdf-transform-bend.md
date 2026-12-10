@@ -1,24 +1,24 @@
 ---
 title: 折弯（不精确）
 description: Designer >Substance合成图形>Substance合成图形的节点引用>节点库>SDF 函数>变换>折弯（不精确）
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: 12f97d696789296c9e85fc19a5926e72fc405fbf
 workflow-type: tm+mt
-source-wordcount: '172'
-ht-degree: 1%
+source-wordcount: '174'
+ht-degree: 2%
 ---
 
 # 折弯（不精确）
 
 <table>
 <tr style="border: 0;">
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="30%" style="border: 0;" valign="top">
 
 ![弯曲（不精确）图标](./3d-sdf-transform-bend.png "弯曲（不精确）")
 
-<b>进入：</b>SDF 函数>变换
+**进入：** SDF 函数>变换
 
 </td>
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="70%" style="border: 0;" valign="top">
 
 ## 描述
 
@@ -28,18 +28,16 @@ ht-degree: 1%
 </tr>
 </table>
 
-<a name='inputs'></a>
-
 >[!INFO]
 > 
-> 要了解有关涉及SDF 函数的概念和工作流的更多信息，请转到专用页面： [使用SDF 函数](../../working-with-sdf-functions.md)
+> 要了解有关涉及SDF 函数的概念和工作流的更多信息，请转到专用页面： [使用SDF 函数](../../../../../../learning-tutorials/workflows/working-with-sdf-functions/working-with-sdf-functions.md)
 
 ## 输入
 
-|  |  |
+| 名称 | 描述 |
 | :--- | :--- |
-| <b>SDF</b> *Float* | 输入SDF形状。 |
-| <b>角度</b> *Float* | 应用于折弯末端的旋转的角度。 |
-| <b>开始</b> *Float* | 弯曲开始处的Z轴上的世界位置。 下面的所有体积块都没有弯曲。 |
-| <b>结束</b> *Float* | Z轴上折弯结束处的世界位置。 以上所有体积均以指定角度均匀旋转。 |
-| <b>P</b> *Float3* | 变换的世界空间位置。 使用此输入可使用<b>偏移P</b>和<b>旋转P</b>节点来应用其他变换。<br><br><i>默认：未变换的世界空间位置。</i> |
+| **SDF** *Float* | 输入SDF形状。 |
+| **角度** *Float* | 应用于折弯末端的旋转的角度。 |
+| **启动** *Float* | 弯曲开始处的Z轴上的世界位置。 下面的所有体积块都没有弯曲。 |
+| **结束** *Float* | Z轴上折弯结束处的世界位置。 以上所有体积均以指定角度均匀旋转。 |
+| **P** *Float3* | 变换的世界空间位置。 使用此输入可使用<b>偏移P</b>和<b>旋转P</b>节点来应用其他变换。<br><br><i>默认：未变换的世界空间位置。</i> |

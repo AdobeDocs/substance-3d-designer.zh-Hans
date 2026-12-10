@@ -10,8 +10,7 @@ helpx_tags: ""
 title: 渐变映射
 user-guide-description: ""
 user-guide-title: ""
-hold: true
-source-git-commit: dca782d34e74722a885501029add7863e005a53f
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
 source-wordcount: '1160'
 ht-degree: 2%
@@ -63,19 +62,16 @@ ht-degree: 2%
 可以通过以下方式从渐变图节点的<b>属性</b>中打开它：
 
 * 单击<b>渐变编辑器</b>按钮上的LMB；
-* 双击渐变栏中大头针上的LMB。 然后，将在“渐变编辑器”中自动选择所单击的大头针，以便您可以直接编辑其值。
+* 双击渐变栏中大头针上的LMB。 然后，所单击的大头针将在渐变编辑器中自动被选中，以便您可以直接编辑其值。
 
-![渐变编辑器](gradient-map.resources/image2017-2-17-16-13-5.png "渐变编辑器")
+![渐变编辑器](gradient-map.resources/gradient_editor.png "渐变编辑器")
 
 ### 编辑渐变大头针
 
 渐变中的颜色及其位置由渐变条沿线放置的大头针控制。
 
-每个大头针都会在其渐变上的位置设置一种颜色。
-
+每个大头针都会在其渐变上的位置设置一种颜色。\
 第一个颜色和最后一个颜色之前和之后的渐变部分分别设置为这些大头针的大头针。
-
-![渐变编辑器 — 渐变视图](gradient-map.resources/image2017-2-17-17-27-46.png "渐变编辑器 — 渐变视图")
 
 以下控件可用于编辑大头针：
 
@@ -92,7 +88,7 @@ ht-degree: 2%
 </td>
 <td style="border: 0;" valign="top">
 
-![渐变编辑器 — 添加大头针](gradient-map.resources/move-pin.gif "渐变编辑器 — 添加大头针")
+![渐变编辑器 — 添加大头针](gradient-map.resources/insertpin.gif "渐变编辑器 — 添加大头针")
 
 </td>
 </tr>
@@ -108,12 +104,12 @@ ht-degree: 2%
 
 也可以通过选择大头针的位置并使用<b>位置</b>参数来设置具有数值的路径的位置。 位置是[0；1]范围内的值，其中0是渐变的开始，1是渐变的结束。
 
-![渐变编辑器 — 大头针位置参数](gradient-map.resources/image2015-8-27-13-56-2.png "渐变编辑器 — 大头针位置参数")
+![渐变编辑器 — 大头针位置参数](gradient-map.resources/pinposition.png "渐变编辑器 — 大头针位置参数")
 
 </td>
 <td style="border: 0;" valign="top">
 
-![渐变编辑器 — 移动大头针](gradient-map.resources/movepin2.gif "渐变编辑器 — 移动大头针")
+![渐变编辑器 — 移动大头针](gradient-map.resources/movepin.gif "渐变编辑器 — 移动大头针")
 
 </td>
 </tr>
@@ -152,7 +148,7 @@ ht-degree: 2%
 </td>
 <td style="border: 0;" valign="top">
 
-![渐变编辑器：反转位置](gradient-map.resources/invert.gif "渐变编辑器：反转位置")
+![渐变编辑器 — 反转位置](gradient-map.resources/invert.gif "渐变编辑器 — 反转位置")
 
 </td>
 </tr>
@@ -169,7 +165,7 @@ ht-degree: 2%
 </td>
 <td style="border: 0;" valign="top">
 
-![渐变编辑器 — 全部清除](gradient-map.resources/remove.gif "渐变编辑器 — 全部清除")
+![渐变编辑器 — 全部清除](gradient-map.resources/clearall.gif "渐变编辑器 — 全部清除")
 
 </td>
 </tr>
@@ -186,6 +182,8 @@ ht-degree: 2%
 ### 插值模式
 
 设置大头针后，您可以使用可用的插值模式控制颜色从一种大头针过渡到另一种颜色的方式：
+
+![渐变编辑器 — 插值模式](gradient-map.resources/interpolationmodes.gif "渐变编辑器 — 插值模式")
 
 +++线性
 默认插值模式：在每个大头针之间应用简单的线性插值，以便渐变均匀进行。
@@ -217,7 +215,7 @@ ht-degree: 2%
 
 ### 拾色器
 
-![渐变编辑器 — 拾色器](gradient-map.resources/image2017-2-17-18-21-29.png "渐变编辑器 — 拾色器")
+![渐变编辑器 — 拾色器](gradient-map.resources/colorpicker.png "渐变编辑器 — 拾色器")
 
 拾色器允许您通过多种方式设置颜色：
 
@@ -251,7 +249,7 @@ ht-degree: 2%
   </td>
   <td style="border: 0;" valign="top">
 
-  ![拾色器 — RGB、HSV和Alpha滑块](gradient-map.resources/image2017-2-17-18-31-41.png "拾色器 — RGB、HSV和Alpha滑块")
+  ![拾色器 — RGB、HSV和Alpha滑块](gradient-map.resources/sliders.png "拾色器 — RGB、HSV和Alpha滑块")
 
   </td>
   </tr>
@@ -284,7 +282,7 @@ ht-degree: 2%
 </td>
 <td width="16.67%" style="border: 0;" valign="top">
 
-![拾色器 — 还原颜色](gradient-map.resources/image2015-8-27-14-40-39.png "拾色器 — 还原颜色")
+![拾色器 — 还原颜色](gradient-map.resources/revertcolor.png "拾色器 — 还原颜色")
 
 </td>
 </tr>
@@ -313,7 +311,7 @@ ht-degree: 2%
 </td>
 <td width="25.00%" style="border: 0;" valign="top">
 
-![拾色器 — 按钮](gradient-map.resources/invert2.gif "拾色器 — 按钮")
+![拾色器 — 按钮](gradient-map.resources/colorthumb_buttons.gif "拾色器 — 按钮")
 
 </td>
 </tr>
@@ -323,7 +321,7 @@ ht-degree: 2%
 
 “渐变”吸管是此节点提供的最有用的功能之一，因为只需在参考图片上绘制一条线即可创建复杂的渐变。
 
-![渐变编辑器 — 渐变拾色器](gradient-map.resources/pickgradient.gif "渐变编辑器 — 渐变拾色器")
+![渐变编辑器 — 渐变拾色器](gradient-map.resources/gradient_eyedropper.gif "渐变编辑器 — 渐变拾色器")
 
 <b>精度</b>滑块将通过增加或减少键数帮助您调整新创建的渐变：键值越小，渐变与所选值的匹配越精确。
 

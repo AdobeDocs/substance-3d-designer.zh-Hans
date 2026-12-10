@@ -1,6 +1,6 @@
 ---
 helpx_url: "https://helpx.adobe.com/cn/substance-3d-designer/interface/the-library/managing-custom-content-and-filters.html"
-breadcrumb-title: ''
+breadcrumb-title: ""
 description: 了解如何在Substance 3D Designer Library中管理自定义内容和过滤器，以便有条不紊地访问资源。
 helpx_creative_field: ""
 helpx_description: Designer > Interface > The Library > Managing custom content and filters
@@ -8,15 +8,13 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: 管理自定义内容和过滤器
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 2a6e26cc03e887569a518cadd171ae1b51ae6abd
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 6fd5e0c050832186f4395b8b2e99b252b47d6c4b
 workflow-type: tm+mt
 source-wordcount: '912'
 ht-degree: 0%
-
 ---
-
 
 # 管理自定义内容和过滤器
 
@@ -42,7 +40,7 @@ ht-degree: 0%
 
 ## 图形属性
 
-可以使用图形属性[属性](../../../compositing-graphs/graph-parameters/graph-parameters.md)部分中的数据集，在图形库中[SBS](../../../getting-started/overview/overview.md)和[SBSAR](../../../getting-started/overview/overview.md)文件中包含的数据集&#x200B;*进行过滤和搜索*。 也可以在某些其他[资源类型](../../../resources/resources.md)上设置其中一些属性。
+可以使用图形属性[属性](../../../compositing-graphs/graph-parameters/graph-parameters.md)部分中的数据集，在图形库中[SBS](../../../before-you-start/overview/overview.md)和[SBSAR](../../../before-you-start/overview/overview.md)文件中包含的数据集&#x200B;*进行过滤和搜索*。 也可以在某些其他[资源类型](../../../resources/resources.md)上设置其中一些属性。
 
 ## 自定义筛选器和文件夹
 
@@ -78,9 +76,9 @@ Filters是简单的布尔型(True/False)搜索参数，当选择<b>Filter</b>时
 
 ![自定义筛选器版本](managing-custom-content-and-filters.resources/library-filters-edit.png "自定义筛选器版本")
 
-**筛选器**&#x200B;通常需要设置&#x200B;*条件*&#x200B;才能达到其筛选目的。 可使用以下条件配置这些条件：
+**筛选器**&#x200B;通常需要设置&#x200B;*条件*&#x200B;才能实现其筛选目的。 可使用以下条件配置这些条件：
 
-* **资源类型**：设置特定的[资源类型](../../../resources/resources.md)，如[图表](../../../compositing-graphs/substance-compositing-graphs.md)
+* **资源类型**：设置特定的[资源类型](../../../resources/resources.md)，例如[图形](../../../compositing-graphs/substance-compositing-graphs.md)
 * **属性**&#x200B;将条件应用于 — 请参阅上面的列表
 * **条件逻辑**：允许筛选器包含正匹配、负匹配、部分匹配和完全匹配的结果
 * **条件关键字：**&#x200B;用来测试&#x200B;**属性**&#x200B;和&#x200B;**条件逻辑**&#x200B;条件的字符串。 如果留空，则包含与这两个条件匹配的任何资源

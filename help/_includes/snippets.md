@@ -1,5 +1,5 @@
 ---
-source-git-commit: 6327072f1c7ba5ef620b4feacd7df766f133adff
+source-git-commit: 4ca3aaa4c93c8923641a521ebb09d596e59a7b7c
 workflow-type: tm+mt
 source-wordcount: '813'
 ht-degree: 1%
@@ -63,7 +63,7 @@ ht-degree: 1%
     </td>
     <td style="border: 0">
         <h3>装饰性织物</h3>
-        <p>在我们的<a href="../getting-started/getting-started.md">“入门”教程系列</a>中使用的此项目演示了如何使用各种技术创建具有装饰性图案的结构材料。<br>图案是在<a href="/help/learning-tutorials/essentials/glossary/glossary.md#s">子图</a>中生成的。</p>
+        <p>在我们的<a href="/help/learning-tutorials/getting-started/getting-started.md">“入门”教程系列</a>中使用的此项目演示了如何使用各种技术创建具有装饰性图案的结构材料。<br>图案是在<a href="/help/learning-tutorials/essentials/glossary/glossary.md#s">子图</a>中生成的。</p>
         <p><i>最低版本：13.0.0</i></p>
     </td>
     <td style="border: 0; vertical-align: top; padding-top: 30px" width="92">

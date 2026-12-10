@@ -1,6 +1,6 @@
 ---
 helpx_url: "https://helpx.adobe.com/cn/substance-3d-designer/technical-issues/application-does-not-start.html"
-breadcrumb-title: ''
+breadcrumb-title: ""
 description: 解决阻止Substance 3D Designer启动的问题，并找到启动该应用程序的解决方案。
 helpx_creative_field: ""
 helpx_description: Designer > Technical issues > Application does not start
@@ -8,25 +8,23 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: 应用程序不启动
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 734525cdd187aac666168f8a9e1f9e49f3dad03e
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 4ca3aaa4c93c8923641a521ebb09d596e59a7b7c
 workflow-type: tm+mt
 source-wordcount: '828'
 ht-degree: 1%
-
 ---
-
 
 # 应用程序不启动
 
 本页列出了Substance 3D Designer无法正确启动的常见原因，并针对每个原因提供了按操作系统分组的故障排除步骤：
 
-[Designer 15.0及更高版本](#version-15-0)
+[Designer 15.0及更高版本](#designer-150-and-higher)
 
-[Windows 10/11](#windows-10-11)
+[Windows 10/11](#windows-1011)
 
-[Windows 7/8/8.1](#windows-7-8)
+[Windows 7/8/8.1](#windows-7881)
 
 [Linux](#linux)
 
@@ -61,7 +59,7 @@ Substance 3D Designer在使用Windows 10或Windows 11的系统上无法启动。
 >
 > 不支持的配置
 > 
-> 不支持Windows 10。 您可以在[系统要求](../../getting-started/system-requirements/system-requirements.md)页面上了解更多信息。
+> 不支持Windows 10。 您可以在[系统要求](../../before-you-start/system-requirements/system-requirements.md)页面上了解更多信息。
 > 
 > 不支持维护期之外的Designer版本。 如果对系统进行了重大更改（例如操作系统升级），这些版本可能无法再可靠地运行。
 
@@ -82,7 +80,7 @@ Substance 3D Designer在使用Windows 7、Windows 8或Windows 8.1的系统上无
 >
 > 不支持的配置
 > 
-> 请注意，Windows 7、Windows 8和Windows 8.1 *未正式受支持*。 您可以在[系统要求](../../getting-started/system-requirements/system-requirements.md)页面上了解更多信息。
+> 请注意，Windows 7、Windows 8和Windows 8.1 *未正式受支持*。 您可以在[系统要求](../../before-you-start/system-requirements/system-requirements.md)页面上了解更多信息。
 
 ## Linux
 
@@ -210,4 +208,4 @@ progl <designer-application-path>
 
 >[!WARNING]
 >
-> 请注意，基于Arch的Linux发行版&#x200B;*不受支持*。 您可以在[系统要求](../../getting-started/system-requirements/system-requirements.md)页面上了解更多信息。
+> 请注意，基于Arch的Linux发行版&#x200B;*不受支持*。 您可以在[系统要求](../../before-you-start/system-requirements/system-requirements.md)页面上了解更多信息。

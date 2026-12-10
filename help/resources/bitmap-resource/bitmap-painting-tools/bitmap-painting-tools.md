@@ -1,6 +1,6 @@
 ---
 helpx_url: "https://helpx.adobe.com/cn/substance-3d-designer/resources/bitmap-resource/bitmap-painting-tools.html"
-breadcrumb-title: ''
+breadcrumb-title: ""
 description: 使用Substance 3D Designer中的位图绘画工具直接绘画在位图资源上进行纹理编辑。
 helpx_creative_field: ""
 helpx_description: Designer > Resources > Bitmap resource > Bitmap painting tools
@@ -8,15 +8,13 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: 位图绘画工具
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 9b772dfaab124991f6c6420f451179304d2731cd
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 4ca3aaa4c93c8923641a521ebb09d596e59a7b7c
 workflow-type: tm+mt
 source-wordcount: '1964'
 ht-degree: 0%
-
 ---
-
 
 # 位图绘画工具
 
@@ -69,19 +67,19 @@ ht-degree: 0%
 
 ## 工具栏
 
-绘画工具和选项排列在[2D视图](../../../interface/2d-view/2d-view.md)面板的&#x200B;*工具栏*&#x200B;中。 这些工具栏可以重新定位到面板的&#x200B;*任意一侧*，或者作为&#x200B;*浮动工具栏*，方法是单击并按住其&#x200B;*手柄* <b>LMB</b> — 显示为三连线 — 然后在所需位置释放<b>LMB</b>。
+绘画工具和选项排列在[2D 视图](../../../interface/2d-view/2d-view.md)面板的&#x200B;*工具栏*&#x200B;中。 这些工具栏可以重定位到面板的&#x200B;*任何一侧*，也可以作为&#x200B;*浮动工具栏*，方法是单击并按住其&#x200B;*手柄* <b>LMB</b> — 显示为三连线 — 然后在所需位置释放<b>LMB</b>。
 
-启用绘画工具后，将显示两个工具栏： [工具选择工具栏](#bitmappaintingtools-toolselectiontoolbar)和工具选项工具栏，如下所述。
+启用绘画工具后，将显示两个工具栏： [工具选择工具栏](#tool-selection-toolbar)和工具选项工具栏，如下所述。
 
 ## 工具选择工具栏
 
-可在&#x200B;**工具选择工具栏**&#x200B;中找到绘画工具，默认情况下，该工具栏放置在[2D视图](../../../interface/2d-view/2d-view.md)面板的&#x200B;*左侧*&#x200B;上。 键盘快捷键可让您快速访问这些工具，并且标记在工具/函数名称后的括号之间：
+可在&#x200B;**工具选择工具栏**&#x200B;中找到绘画工具，默认情况下，该工具栏放置在[2D 视图](../../../interface/2d-view/2d-view.md)面板的&#x200B;*左侧*&#x200B;上。 键盘快捷键可让您快速访问这些工具，并且标记在工具/函数名称后的括号之间：
 
 ![](bitmap-painting-tools.resources/2dview-paintingtools-icon-colors-primary.png)![](bitmap-painting-tools.resources/2dview-paintingtools-icon-colors-secondary.png) <b>颜色选择</b> <b>缩略图：</b>用于定义&#x200B;*主要*&#x200B;和&#x200B;*次要*&#x200B;颜色。 单击其中任一缩览图以显示<b>颜色编辑器</b>窗口并定义颜色。 工具将使用&#x200B;*主要*&#x200B;颜色。 可以随时&#x200B;*交换* (<b>X</b>)
 
 ![](bitmap-painting-tools.resources/2dview-paintingtools-icon-brush.png) <b>画笔工具(B)：</b>使用工具选项工具栏中定义的选项，在按下笔提示或<b>LMB</b>按钮时在光标位置应用&#x200B;*原色*&#x200B;颜色
 
-![](bitmap-painting-tools.resources/2dview-paintingtools-icon-clone.png) <b>图章工具(T)：</b>允许您将图像的一部分盖印到另一部分上。 您可以通过按住<b>Alt</b>键并单击<b>LMB</b>来定义应盖印的&#x200B;*源*。 然后，使用“工具选项”工具栏中定义的选项按住笔尖或<b>LMB</b>按钮时，图像的此区域将印在光标位置处的&#x200B;*目标*&#x200B;区域上。 请注意，源将&#x200B;*跟踪*&#x200B;目标的移动，并且&#x200B;*源*&#x200B;区域的大小将&#x200B;*匹配*&#x200B;画笔&#x200B;*的大小*
+![](bitmap-painting-tools.resources/2dview-paintingtools-icon-clone.png) <b>图章工具(T)：</b>允许您将图像的一部分盖印到另一部分上。 您可以通过按住<b>Alt</b>键并单击<b>LMB</b>来定义应盖印的&#x200B;*源*。 然后，使用“笔选项”工具栏中定义的选项按下“工具提示”或“<b>LMB</b>”按钮时，图像的此区域将印在光标位置处的&#x200B;*目标*&#x200B;区域上。 请注意，源将&#x200B;*跟踪*&#x200B;目标的移动，并且&#x200B;*源*&#x200B;区域的大小将&#x200B;*匹配*&#x200B;画笔&#x200B;*的大小*
 
 ![](bitmap-painting-tools.resources/2dview-paintingtools-clone-alignment.png) <b>启用对齐方式（图章工具选项）：</b>用于定义在新图章开始时，源是应&#x200B;*保持在原位*，还是应&#x200B;*相对于新图章位置重定位*
 
@@ -89,7 +87,7 @@ ht-degree: 0%
 
 ## 工具选项工具栏
 
-可在“工具选项”工具栏中找到[工具选择工具栏](#bitmappaintingtools-toolselectiontoolbar)中可用工具的选项，默认情况下，该工具栏位于[2D视图](../../../interface/2d-view/2d-view.md)面板的&#x200B;*顶部*。
+可在“工具选项”工具栏中找到[工具选择工具栏](#tool-selection-toolbar)中可用工具的选项，默认情况下，该工具栏位于[2D 视图](../../../interface/2d-view/2d-view.md)面板的&#x200B;*顶部*。
 
 <table>
 <tr style="border: 0;">
@@ -97,7 +95,7 @@ ht-degree: 0%
 
 ### 画笔选区
 
-![](bitmap-painting-tools.resources/2dview-paintingtools-brush-thumb.png) <b>画笔选区</b>允许您从可用画笔&#x200B;*预设*&#x200B;中选择&#x200B;*预配置*&#x200B;画笔，设置其<b>大小</b>和<b>硬度</b> *（*&#x200B;请参阅画笔编辑器的<b>形状</b>部分），并显示画笔描边的*预览*。
+![](bitmap-painting-tools.resources/2dview-paintingtools-brush-thumb.png) <b>画笔选择</b>允许您从可用的画笔&#x200B;*预设*&#x200B;中选择&#x200B;*预配置的*&#x200B;画笔，设置其<b>大小</b>和<b>硬度</b> *（*&#x200B;请参阅画笔编辑器的<b>形状</b>部分），并显示画笔描边的*预览*。
 
 可以在画笔编辑器中创建和编辑笔刷预设，并在&#x200B;*库*&#x200B;中排列。 将显示在此面板中的笔刷预设是所有加载的笔刷预设库的&#x200B;*和*。 可通过访问![](bitmap-painting-tools.resources/2dview-paintingtools-brushpresets-library.png) <b>画笔库</b>菜单来管理这些库（请参阅画笔编辑器的<b>预设</b>部分）
 
@@ -216,9 +214,9 @@ ht-degree: 0%
 
 <b>纹理文件： </b>定义应用作画笔纹理的位图的&#x200B;*路径*。 您可以使用输入字段旁边的![](bitmap-painting-tools.resources/2dview-paintingtools-brusheditor-selecttexture.png)按钮，通过系统文件浏览器选择位图
 
-纹理&#x200B;*仅*&#x200B;替换了画笔的基本平面颜色，这意味着&#x200B;*上面列出的所有画笔属性仍可以使用*，并且按所述运行
+纹理&#x200B;*仅*&#x200B;替换了画笔的基本平面颜色，这意味着&#x200B;*上面列出的所有画笔属性仍可以使用*，并像所述的那样工作
 
-纹理的颜色向&#x200B;*设置主色*&#x200B;偏移&#x200B;*色相*，这意味着如果设置的主色为白色，则纹理颜色可以按原样使用。 设置的主色越饱和，纹理颜色的色相向它偏移的程度就越高
+纹理的颜色为&#x200B;*色相偏移*&#x200B;至&#x200B;*设置原色*，这意味着如果设置的原色为白色，则纹理颜色可以按原样使用。 设置的主色饱和度越高，纹理的色相越向原色偏移
 
 +++
 
@@ -238,15 +236,15 @@ ht-degree: 0%
 
 ### 拼贴模式
 
-画笔、图章和橡皮擦工具还允许您设置其![](bitmap-painting-tools.resources/2dview-paintingtools-icon-tiling.png) <b>拼贴模式</b>，这定义了当描边影响图像边界之外的区域时，这些工具能够&#x200B;*环绕*&#x200B;到图像另一侧的能力：
+画笔、图章和橡皮擦工具还允许您设置它们的![](bitmap-painting-tools.resources/2dview-paintingtools-icon-tiling.png) <b>拼贴模式</b>，这定义了当描边影响图像边界之外的区域时，这些工具能够&#x200B;*环绕*&#x200B;到图像另一侧的能力：
 
-<b>平铺X和Y</b>：画笔描边平铺&#x200B;*水平和垂直*
+<b>拼贴X和Y</b>：画笔描边平铺&#x200B;*水平和垂直*
 
-<b>拼贴X</b>：画笔描边拼贴&#x200B;*仅限水平方向*
+<b>拼贴X</b>：画笔描边平铺&#x200B;*仅水平*
 
-<b>拼贴Y</b>：画笔描边拼贴&#x200B;*仅垂直*
+<b>拼贴Y</b>：画笔描边平铺&#x200B;*仅垂直*
 
-<b>无拼贴</b>：画笔描边&#x200B;*不拼贴*
+<b>无拼贴</b>：画笔描边&#x200B;*不平铺*
 
 </td>
 <td width="25.00%" style="border: 0;" valign="top">

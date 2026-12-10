@@ -10,9 +10,9 @@ helpx_tags: ""
 title: 后期效果
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: 8c00de634e31b4f71866b51f65904f33d032fe70
 workflow-type: tm+mt
-source-wordcount: '726'
+source-wordcount: '727'
 ht-degree: 4%
 ---
 
@@ -22,9 +22,9 @@ ht-degree: 4%
 
 在相机属性中，您可以启用后期效果来增强渲染效果或检查特定材料属性。
 
-这些效果在内部开发，仅适用于光栅化器和GPU 路径追踪[渲染器](../../../../interface/3d-view/3d-renderers/3d-renderers.md)。
+这些效果在内部开发，仅适用于光栅器和GPU路径跟踪器[渲染器](../../../../interface/3d-view/3d-renderers/3d-renderers.md)。
 
-保存[3D 场景资源](../../../../resources/3d-scene-resource/3d-scene-resource.md)或[场景状态文件](../../../../working-with-3d-scenes/working-with-3d-scenes.md)时启用的任何帖子效果都将作为场景状态的一部分保存。
+保存[3D 场景资源](../../../../resources/3d-scene-resource/3d-scene-resource.md)或[场景状态文件](../../../../learning-tutorials/workflows/working-with-3d-scenes/working-with-3d-scenes.md)时启用的任何帖子效果都将作为场景状态的一部分保存。
 
 ## 色调映射
 

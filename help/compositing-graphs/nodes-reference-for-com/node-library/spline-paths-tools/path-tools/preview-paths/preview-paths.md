@@ -1,24 +1,22 @@
 ---
 helpx_url: "https://helpx.adobe.com/cn/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/node-library/spline-paths-tools/path-tools/preview-paths.html"
-breadcrumb-title: ''
-description: 使用“预览路径”节点在2D视图中可视化路径数据以进行调试和验证。
+breadcrumb-title: ""
+description: 使用“路径”预览节点在2D 视图中可视化路径数据以进行调试和验证。
 helpx_creative_field: ""
-helpx_description: Designer > Substance compositing graphs > Nodes reference for Substance compositing graphs > Node library > Spline  Path Tools > Path Tools > Preview Paths
+helpx_description: Designer > Substance compositing graphs > Nodes reference for Substance compositing graphs > Node library > Spline  Path Tools > Path Tools > Paths preview
 helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
-title: 预览路径
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: f9ae596767e754b5c0f62ed6bdb6f16dd33bb799
+title: 路径预览
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 7226507e2d8cca84ec61fb479e77ad998e3d27d9
 workflow-type: tm+mt
 source-wordcount: '169'
 ht-degree: 2%
-
 ---
 
-
-# 预览路径
+# 路径预览
 
 <table>
 <tr style="border: 0;">
@@ -57,8 +55,8 @@ ht-degree: 2%
 |  |  |
 |:---|:---|
 | <b>显示转角</b> <i>布尔值</i> | 在每个顶点上显示一个标记为“拐角”（叠加混合）的正方形。 |
-| <b>显示顶点</b> <i>布尔值</i> | 在每个顶点上显示圆形形状（叠加混合）。 角仍显示为正方形。 |
-| <b>段Thickness(px)</b> <i>浮动</i> | 调整渲染段的Thickness（以像素为单位）。 |
+| <b>显示顶点</b> <i>布尔值</i> | 在每个顶点上显示一个圆形（叠加混合）。 角仍显示为正方形。 |
+| <b>段Thickness(px)</b> <i>Float</i> | 调整渲染段的Thickness（以像素为单位）。 |
 
 ## 示例
 
