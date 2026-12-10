@@ -250,7 +250,7 @@ ht-degree: 1%
 ## 样本项目
 
 <table style="border: 0">
-{{sample-继承}}
+{{sample-inheritance}}
 </table>
 
 ## 解决继承问题
