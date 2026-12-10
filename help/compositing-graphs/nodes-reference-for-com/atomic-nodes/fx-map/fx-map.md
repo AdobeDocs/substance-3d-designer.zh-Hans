@@ -88,13 +88,13 @@ FX-Map可以反复复制和细分输入的图像或图案，并借助参数和�
 ## 示例项目
 
 <table style="border: 0">
-{{sample-fx-maps-网格}}
-{{sample-fx-maps-噪声}}
+{{sample-fx-maps-grid}}
+{{sample-fx-maps-noise}}
 </table>
 
 ## 示例项目
 
 <table style="border: 0">
-{{sample-fx-maps-网格}}
-{{sample-fx-maps-噪声}}
+{{sample-fx-maps-grid}}
+{{sample-fx-maps-noise}}
 </table>
