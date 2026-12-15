@@ -10,15 +10,35 @@ helpx_tags: ""
 title: 所有更改
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 16afd1130a180f5332750922621e8efa87981a4e
+source-git-commit: 8bbaab9bd3f9f1e38e695dca991e5eba9837041c
 workflow-type: tm+mt
-source-wordcount: '32856'
+source-wordcount: '32988'
 ht-degree: 0%
 ---
 
 # 所有更改
 
 ## 版本16
+
+### 16.1.1
+
+*（2026年12月15日发布）*
+
+**已添加：**
+
+* [引擎]将Substance 引擎更新至版本9.8.0
+* [导出]&#x200B;[MaterialX]拼合导出的图形结构以简化第三方应用程序中的编辑
+
+**已修复：**
+
+* [3D 视图]&#x200B;[MacOS]使用栅格器或GPU纹理跟踪器更新路径时出现内存泄漏
+* [导出]&#x200B;[MaterialX]导出的图形中缺少位移比例输出
+* [Export]&#x200B;[MaterialX]法线图节点使用不正确的输入类型
+* [库]仅在源文件导入包后出现Illustrator画板
+* [库]对于包含某些非规范Unicode字符的文件名，不会刷新缩略图
+* [属性]对图形实例上的枚举参数的连续编辑不会单独记录在撤消历史记录中
+* [资源]无法导入文件名中包含特殊字符的Photoshop文件
+* [资源]无法导入文件名中包含特殊字符的Illustrator文件
 
 ### 16.1.0
 

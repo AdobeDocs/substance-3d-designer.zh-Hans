@@ -3,9 +3,9 @@ user-guide-title: Substance 3D Designer
 breadcrumb-title: Substance 3D Designer
 user-guide-description: Substance 3D Designer
 nudge: true
-source-git-commit: fe331e1b99159b82d9a0acfb1690e63576a54960
+source-git-commit: ecd72308aa1df983eddc763e74098fdde45ff70f
 workflow-type: tm+mt
-source-wordcount: '1926'
+source-wordcount: '1922'
 ht-degree: 22%
 ---
 
@@ -103,7 +103,6 @@ ht-degree: 22%
   + [依赖项中的警告](/help/resources/warnings-from-dep/warnings-from-dependencies.md)
 + Substance 图形{#substance-graphs}
   + [Substance 图形](/help/compositing-graphs/substance-compositing-graphs.md)
-  + [Substance 图形关键概念](/help/compositing-graphs/compositing-graph-key-con/substance-compositing-graph-key-concepts.md)
   + 创建 Substance 图形{#creating-a-substance-graph}
     + [创建 Substance 图形](/help/compositing-graphs/creating-compositing-gra/creating-a-substance-compositing-graph.md)
     + [素材示例](/help/compositing-graphs/creating-compositing-gra/material-samples/material-samples.md)

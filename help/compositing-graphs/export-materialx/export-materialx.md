@@ -1,9 +1,9 @@
 ---
 title: 导出为 MaterialX
 description: Designer >Substance合成图形>导出到MaterialX
-source-git-commit: 9df21860b983579a237f73a2de3cf3cec43f02e5
+source-git-commit: 6f3e9950e0e1c167d959d40cd07d9994c03c0f8a
 workflow-type: tm+mt
-source-wordcount: '1243'
+source-wordcount: '1372'
 ht-degree: 1%
 ---
 
@@ -164,30 +164,39 @@ MaterialX标准用于以可移植的、可交换的格式描述表面或体积�
 
 Designer使用MaterialX **版本1.38**。
 
-使用“材料”`surfacematerial`和“曲面”`surfaceshader`作为输入来定义材料。\
-该着色器有一个专用的`SurfaceGraph`作为输入，其中包含导出的输出。
+材料在`surfacematerial`根元素的`surfaceshader`分支中定义。
+
+该分支使用`SurfaceShader_ND_open_pbr_surface_surfaceshader`节点来描述材料。\
+位移是在同一`surfacematerial`根元素[的专用`displacementshader`分支中定义的，请参阅下文](#displacement)。
+
++++ 曲面材料根示例
+
+```
+<surfacematerial name="Material" type="material">
+  <input name="surfaceshader" type="surfaceshader" nodename="SurfaceShader_ND_open_pbr_surface_surfaceshader" />
+  <input name="displacementshader" type="displacementshader" nodename="geometry_height_displacement" />
+</surfacematerial>
+```
+
++++
 
 ### 纹理和价值
 
-对于每个图形输出，`input`将添加到`surfaceshader`中并根据材料属性键入。
+图形的输出根据其[用法](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/output/output.md#attributes)连接到该节点的输入。 （请参阅[此页面](../../interface/3d-view/material-properties/material-properties.md#openpbr)，获取使用实例和材料属性之间的映射列表。）
 
 如果为图形输出提供了&#x200B;*纹理*，则该输入将连接到引用该纹理的`SurfaceShader_ND_open_pbr_surface_surfaceshader`子图中的`UsdUVTexture`节点。
 
 +++ 纹理输入示例
 
 ```
-<open_pbr_surface name="Surface" type="surfaceshader">
-    <input name="base_color" type="color3" output="base_color_rgb" nodegraph="SurfaceShader_ND_open_pbr_surface_surfaceshader" />
+<open_pbr_surface name="SurfaceShader_ND_open_pbr_surface_surfaceshader" type="surfaceshader" nodedef="ND_open_pbr_surface_surfaceshader">
+  <input name="base_color" type="color3" output="rgb" nodename="base_color_ImageTexture" />
+  <input name="base_metalness" type="float" output="r" nodename="base_metalness_ImageTexture" />
+  <input name="geometry_coat_tangent" type="vector3" nodename="geometry_coat_tangent_tangentmap" />
+  <input name="geometry_normal" type="vector3" nodename="geometry_normal_normalmap" />
+  <input name="geometry_tangent" type="vector3" nodename="geometry_tangent_tangentmap" />
+  <input name="specular_roughness" type="float" output="r" nodename="specular_roughness_ImageTexture" />
 </open_pbr_surface>
-<nodegraph name="SurfaceShader_ND_open_pbr_surface_surfaceshader">
-<UsdUVTexture name="base_color_ImageTexture" type="multioutput" nodedef="ND_UsdUVTexture_23">
-    <input name="file" type="filename" value="openpbr_coat/baseColor.png" />
-    <input name="st" type="vector2" nodename="base_color_PrimvarReader" />
-</UsdUVTexture>
-<geompropvalue name="base_color_PrimvarReader" type="vector2" nodedef="ND_geompropvalue_vector2">
-    <input name="geomprop" type="string" value="st" />
-</geompropvalue>
-<output name="base_color_rgb" type="color3" output="rgb" nodename="base_color_ImageTexture" />
 ```
 
 +++
@@ -197,8 +206,9 @@ Designer使用MaterialX **版本1.38**。
 +++ 值输入示例
 
 ```
-<open_pbr_surface name="Surface" type="surfaceshader">
-    <input name="base_metalness" type="float" value="0.65" />
+<open_pbr_surface name="SurfaceShader_ND_open_pbr_surface_surfaceshader" type="surfaceshader" nodedef="ND_open_pbr_surface_surfaceshader">
+  <input name="base_metalness" type="float" value="0.65" />
+  <input name="geometry_coat_normal" type="vector3" value="0.5, 0.5, 1" />
 </open_pbr_surface>
 ```
 
@@ -206,41 +216,50 @@ Designer使用MaterialX **版本1.38**。
 
 ### 位移
 
-如果图形的输出具有`height`用法，且其值为&#x200B;*纹理*，则“材料”`surfacematerial`将具有额外的“几何”`displacementshader`输入。\
-该着色器有一个专用的`DisplacementGraph`作为输入，其中包含使用`height`的导出输出。
+如果图形的输出具有`height`用法，且其值为&#x200B;*纹理*，则“材料”`surfacematerial`将使用其`displacementshader`输入来描述位移。
 
-+++ DisplacementGraph示例
+该输入已连接到`geometry_height_displacement`节点（定义： `ND_displacement_float`），它提供图形的&#x200B;**Height** （用法： `height`）和&#x200B;**Height缩放** （用法： `heightScale`）输出。
+这些输出分别连接到节点的`displacement`和`scale`输入。
+
++++ 位移输入示例
 
 ```
-  <displacement name="Geometry" type="displacementshader" nodedef="ND_displacement_float">
-    <input name="displacement" type="float" output="displacement_out" nodegraph="DisplacementGraph" />
-  </displacement>
-  <nodegraph name="DisplacementGraph">
-    <subtract name="geometry_height_subtract" type="float" nodedef="ND_subtract_float">
-      <input name="in2" type="float" value="0.5" />
-      <input name="in1" type="float" output="r" nodename="geometry_height_ImageTexture" />
-    </subtract>
-    <UsdUVTexture name="geometry_height_ImageTexture" type="multioutput" nodedef="ND_UsdUVTexture_23">
-      <input name="file" type="filename" value="openpbr_coat/height.png" />
-      <input name="st" type="vector2" nodename="geometry_height_Place2d" />
-    </UsdUVTexture>
-    <place2d name="geometry_height_Place2d" type="vector2" nodedef="ND_place2d_vector2">
-      <input name="offset" type="vector2" value="0, 0" />
-      <input name="pivot" type="vector2" value="0, 0" />
-      <input name="rotate" type="float" value="0" />
-      <input name="scale" type="vector2" value="1, 1" />
-      <input name="texcoord" type="vector2" nodename="geometry_height_PrimvarReader" />
-    </place2d>
-    <texcoord name="geometry_height_PrimvarReader" type="vector2" nodedef="ND_texcoord_vector2" />
-    <output name="displacement_out" type="float" nodename="geometry_height_subtract" />
-  </nodegraph>
+<displacement name="geometry_height_displacement" type="displacementshader" nodedef="ND_displacement_float">
+  <input name="displacement" type="float" nodename="geometry_height_subtract" />
+  <input name="scale" type="float" value="2.5" />
+</displacement>
 ```
 
 +++
 
->[!NOTE]
+`displacement`输入(纹理)已连接到`geometry_height_subtract`节点（定义： `ND_subtract_float`），这会将图形的&#x200B;**Height级别** （用法： `heightLevel`）输出减去Height纹理。
+如果图形中不存在具有该用法的输出，则使用默认值0.5。
+
++++ Height减法示例
+
+```
+<subtract name="geometry_height_subtract" type="float" nodedef="ND_subtract_float">
+  <input name="in1" type="float" output="r" nodename="geometry_height_ImageTexture" />
+  <input name="in2" type="float" value="0.5" />
+</subtract>
+```
+
++++
+
+>[!INFO]
+> 
+> 只要图形具有“Height”输出，`displacementshader`分支就会出现在MaterialX文件中。
+> 
+> 但是，“Height比例”和“Height级别”输出&#x200B;*不是要导出的位移所必需的*。\
+> 在以下情况下，将分别使用默认值1.0和0.5：
 >
->材料的`Height scale`属性（用于控制位移效果的强度）当前未导出到MaterialX，请参阅下面的[限制](#limitations)。
+> * 图形没有使用`heightScale` / `heightLevel`的输出。
+> * 图形具有预期用途的输出，但其值为&#x200B;*纹理*，当前不支持该值。
+
+以下是图形输出通过`height`、`heightScale`和`heightLevel`用法显式设置位移设置的示例：
+
+![materialx-export-Height-outputs.png](export-materialx.resources/materialx-export-height-outputs.png){align="center" width="80%" zoomable="yes"}\
+*请注意，`heightScale`用法是在“Height缩放”输出上设置的。*
 
 ### 色彩管理
 
@@ -293,11 +312,3 @@ Designer使用MaterialX **版本1.38**。
 |:--|:--|:--|:--|
 | **旧版** | `lin_rec709_scene` | `raw` | `srgb_rec709_scene` |
 | **OCIO** | 从配置文件 | `raw` | 从配置文件 |
-
-
-### 限制
-
-**Height缩放**
-
-如果图形定义使用`heightScale`的输出，则Designer当前无法将此值导出为“Geometry”`displacementshader`的`scale`输入。\
-因此，目前应在文件或使用文件的MaterialX图形编辑器中手动设置此值。

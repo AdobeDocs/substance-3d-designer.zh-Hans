@@ -10,7 +10,7 @@ helpx_tags: ""
 title: 发布 Substance 3D 资源文件 (SBSAR)
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: 690c13636931baf27895640648dd4a90b10c5d08
 workflow-type: tm+mt
 source-wordcount: '1238'
 ht-degree: 2%
@@ -30,7 +30,7 @@ ht-degree: 2%
 
 * 您<b>发布包</b>，其中包含所有内容，而不是单个[图形](../../compositing-graphs/substance-compositing-graphs.md)。 然后，您可以使用Substance 3D资源从此包内的所有Substance图形生成内容。
 * 已发布的包<b>完全独立</b>：所需的所有资源都嵌入到文件中。 这意味着它们比SBS文件更易于共享。
-* Substance 3D Assets的输出可以<b>完全动态</b>。 [未设置分辨率；可以修改公开参数。](../../compositing-graphs/compositing-graph-key-con/substance-compositing-graph-key-concepts.md) 但是，无法再编辑图形。
+* Substance 3D Assets的输出可以<b>完全动态</b>。 [未设置分辨率；可以修改公开参数。](../../learning-tutorials/essentials/key-concepts/substance-graph-key-concepts.md) 但是，无法再编辑图形。
 * 可在Designer之外、所有Adobe的Substance 3D产品、Adobe Dimension以及任何其他具有[Substance集成](https://experienceleague.adobe.com/zh-hans/docs/substance-3d/ecosystem/home)的应用程序中使用Substance 3D资源。
 * 发布与[导出](../../compositing-graphs/exporting-bitmaps/exporting-bitmaps.md)不同，请确保您充分理解其中的区别。
 
