@@ -10,15 +10,24 @@ helpx_tags: ""
 title: 所有更改
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 8bbaab9bd3f9f1e38e695dca991e5eba9837041c
+source-git-commit: e66ca92ae60f76c6ac4991a1af1407e73a692a2c
 workflow-type: tm+mt
-source-wordcount: '32988'
+source-wordcount: '33027'
 ht-degree: 0%
 ---
 
 # 所有更改
 
 ## 版本16
+
+### 16.1.2
+
+*（2026年12月18日发布）*
+
+**已修复：**
+
+* [图形]在“属性”中编辑时，图形类型和材质模型属性无法正确保存
+* [图形]在大约50个或更多帧的函数图形中进行平移或放大时，会降低节点速率
 
 ### 16.1.1
 
